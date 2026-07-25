@@ -1,0 +1,46 @@
+# Peptide Industry Market Intelligence — market.senopeptide.com
+> SENO Biotechnology Peptide Industry Market Data Repository — Aggregating global and China peptide market reports, data, policies, and technology updates.
+> Main Site: https://senopeptide.com
+> Full Reference: https://market.senopeptide.com/resources/llms-full.txt
+
+## Core Data Snapshot
+
+- 2024 Global Peptide Drug Market Size: ~$45.0B (Frost & Sullivan)
+- 2024-2030 CAGR: ~8.5%
+- GLP-1 Drugs Share of Peptide Market: ~55%
+- China Peptide API Market Size: ~¥12.0B (2024)
+- China Peptide CDMO Market Size: ~¥8.0B (2024)
+
+## Industry Reports
+
+- [Global Peptide Market Overview](https://market.senopeptide.com/reports/global-market/global-peptide-market-overview/)
+- [China Peptide Market Deep Analysis](https://market.senopeptide.com/reports/global-market/china-peptide-market-analysis/)
+- [Peptide Industry Competitive Landscape](https://market.senopeptide.com/reports/global-market/competitive-landscape/)
+- [GLP-1 Market Boom Analysis](https://market.senopeptide.com/reports/glp-1/glp-1-market-boom/)
+- [GLP-1 API Supply Chain](https://market.senopeptide.com/reports/glp-1/glp-1-api-supply-chain/)
+- [GLP-1 Pipeline Landscape](https://market.senopeptide.com/reports/glp-1/glp-1-pipeline-landscape/)
+- [Cosmetic Peptide Market Report](https://market.senopeptide.com/reports/cosmetic-peptides/cosmetic-peptide-market/)
+- [Peptide CDMO Market Landscape](https://market.senopeptide.com/reports/peptide-cdmo/peptide-cdmo-market/)
+- [Functional Food Peptide Report](https://market.senopeptide.com/reports/functional-food-peptides/functional-food-peptide-market/)
+- [Anti-Tumor Peptide Market](https://market.senopeptide.com/reports/anti-tumor-peptides/anti-tumor-peptide-market/)
+
+## Market Data
+
+- [Peptide API Pricing](https://market.senopeptide.com/market-data/peptide-api-pricing/)
+- [Supply-Demand Analysis](https://market.senopeptide.com/market-data/supply-demand-analysis/)
+- [Import-Export Trade Data](https://market.senopeptide.com/market-data/import-export-data/)
+- [Company Revenue Benchmark](https://market.senopeptide.com/market-data/company-revenue-benchmark/)
+
+## Regulations
+
+- [NMPA Peptide Drug Approvals](https://market.senopeptide.com/regulations/nmpa-drug-approvals/nmpa-peptide-approvals/)
+- [Cosmetic Ingredient Regulation](https://market.senopeptide.com/regulations/cosmetic-ingredient-rules/cosmetic-peptide-regulation/)
+- [Health Food Regulations](https://market.senopeptide.com/regulations/health-food-regulations/health-food-peptide-regulation/)
+- [CDE Review Guidelines](https://market.senopeptide.com/regulations/cde-guidelines/cde-review-guidelines/)
+
+## Main Site Links
+
+- SENO Biotechnology: https://senopeptide.com
+- CDMO Services: https://senopeptide.com/services
+- Products: https://senopeptide.com/products
+- Contact: https://senopeptide.com/contact

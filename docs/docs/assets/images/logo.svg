@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60">
+  <rect width="200" height="60" rx="8" fill="#3949ab"/>
+  <text x="12" y="38" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">SENO</text>
+  <text x="72" y="38" font-family="Arial, sans-serif" font-size="11" fill="#c5cae9">Market</text>
+  <circle cx="160" cy="30" r="12" fill="none" stroke="#7986cb" stroke-width="1.5"/>
+  <text x="155" y="34" font-family="Arial" font-size="10" fill="#7986cb">M</text>
+</svg>

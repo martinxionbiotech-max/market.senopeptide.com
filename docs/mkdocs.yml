@@ -1,0 +1,118 @@
+site_name: Peptide Market Intelligence — market.senopeptide.com
+site_description: Global and China peptide industry market reports, pricing data, regulatory analysis, product profiles, technology frontiers, and company intelligence — SENO Biotechnology Market Intelligence Hub
+site_url: https://market.senopeptide.com
+site_author: SENO Biotechnology
+copyright: © 2026 Zhangjiakou SENO Biotechnology Co., Ltd.
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  features:
+    - navigation.top
+    - navigation.sections
+    - navigation.indexes
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  logo: assets/images/logo.svg
+  favicon: assets/images/favicon.png
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.critic
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://senopeptide.com
+      name: SENO Biotechnology Official Website
+  tags:
+    report: Industry Report
+    market-data: Market Data
+    glp1: GLP-1
+    cosmetic: Cosmetic Peptides
+    cdmo: CDMO
+    regulation: Policy & Regulation
+    enterprise: Company Intelligence
+    technology: Technology Frontier
+    product: Product Analysis
+
+nav:
+  - Home: index.md
+  - Industry Reports:
+    - Global Market: reports/global-market/index.md
+    - Global Peptide Market Overview: reports/global-market/global-peptide-market-overview.md
+    - China Peptide Market Analysis: reports/global-market/china-peptide-market-analysis.md
+    - Competitive Landscape: reports/global-market/competitive-landscape.md
+    - GLP-1 Special Report:
+      - GLP-1 Market Boom: reports/glp-1/glp-1-market-boom.md
+      - GLP-1 API Supply Chain: reports/glp-1/glp-1-api-supply-chain.md
+      - GLP-1 Pipeline Landscape: reports/glp-1/glp-1-pipeline-landscape.md
+    - Cosmetic Peptide Market: reports/cosmetic-peptides/cosmetic-peptide-market.md
+    - Peptide CDMO Market: reports/peptide-cdmo/peptide-cdmo-market.md
+    - Functional Food Peptide Market: reports/functional-food-peptides/functional-food-peptide-market.md
+    - Anti-Tumor Peptide Market: reports/anti-tumor-peptides/anti-tumor-peptide-market.md
+  - Market Data:
+    - Overview: market-data/index.md
+    - Peptide API Pricing: market-data/peptide-api-pricing.md
+    - Supply & Demand Analysis: market-data/supply-demand-analysis.md
+    - Import & Export Data: market-data/import-export-data.md
+    - Company Revenue Benchmark: market-data/company-revenue-benchmark.md
+  - Policy & Regulations:
+    - Overview: regulations/index.md
+    - NMPA Peptide Drug Approvals: regulations/nmpa-drug-approvals/nmpa-peptide-approvals.md
+    - Cosmetic Ingredient Regulation: regulations/cosmetic-ingredient-rules/cosmetic-peptide-regulation.md
+    - Health Food Regulation: regulations/health-food-regulations/health-food-peptide-regulation.md
+    - CDE Review Guidelines: regulations/cde-guidelines/cde-review-guidelines.md
+  - Product Profiles:
+    - Overview: products/index.md
+    - GLP-1 Agonist Profiles: products/glp-1-agonists/glp-1-drug-profiles.md
+    - Cosmetic Peptide Ingredients: products/cosmetic-peptides/cosmetic-peptide-ingredients.md
+    - Functional Peptide Profiles: products/functional-peptides/functional-peptide-profiles.md
+    - Antimicrobial Peptide Advances: products/antimicrobial-peptides/antimicrobial-peptide-advances.md
+    - Peptide-Drug Conjugates (PDC): products/pdc-drugs/pdc-drug-landscape.md
+  - Technology Frontiers:
+    - Overview: technology/index.md
+    - Peptide Synthesis Technologies: technology/synthesis-technologies/peptide-synthesis-tech.md
+    - Oral Peptide Delivery: technology/oral-delivery/oral-peptide-delivery.md
+    - Cyclic Peptide Technology: technology/cyclic-peptides/cyclic-peptide-technology.md
+    - Global R&D Pipeline: technology/r-and-d-pipeline/global-peptide-pipeline.md
+  - Company Intelligence:
+    - Overview: companies/index.md
+    - Top Peptide Players: companies/top-players/top-peptide-players.md
+    - CDMO Capacity Landscape: companies/cdmo-landscape/cdmo-capacity-landscape.md
+    - Startup Funding: companies/startup-funding/peptide-startup-funding.md
+    - Supply Chain Analysis: companies/supply-chain/peptide-supply-chain.md
+  - News: news/index.md
+  - FAQ: faq/index.md
+  - Resources:
+    - Glossary: resources/glossary.md
+
+extra_css:
+  - assets/css/custom.css

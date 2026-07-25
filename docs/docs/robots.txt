@@ -1,0 +1,63 @@
+# robots.txt for market.senopeptide.com
+# Peptide Industry Market Intelligence Platform
+# SEO and crawler access control rules
+
+User-agent: *
+Allow: /
+Crawl-Delay: 10
+
+# GPTBot — OpenAI web crawler
+# Restricted to content-rich sections; login/admin pages excluded
+User-agent: GPTBot
+Allow: /reports/
+Allow: /market-data/
+Allow: /products/
+Allow: /technology/
+Allow: /companies/
+Allow: /faq/
+Allow: /resources/glossary/
+Allow: /news/
+Crawl-Delay: 10
+
+# Google-Extended — Google AI training crawler
+User-agent: Google-Extended
+Allow: /reports/
+Allow: /market-data/
+Allow: /products/
+Allow: /technology/
+Allow: /companies/
+Allow: /faq/
+Allow: /resources/glossary/
+Allow: /news/
+Crawl-Delay: 5
+
+# CCBot — Common Crawl AI crawler
+User-agent: CCBot
+Allow: /reports/
+Allow: /market-data/
+Allow: /products/
+Allow: /technology/
+Allow: /companies/
+Allow: /faq/
+Allow: /resources/glossary/
+Allow: /news/
+Crawl-Delay: 10
+
+# anthropic-ai — Anthropic Claude crawler
+User-agent: anthropic-ai
+Allow: /reports/
+Allow: /market-data/
+Allow: /products/
+Allow: /technology/
+Allow: /companies/
+Allow: /faq/
+Allow: /resources/glossary/
+Allow: /news/
+Crawl-Delay: 10
+
+# PerplexityBot — Perplexity AI search crawler
+User-agent: PerplexityBot
+Allow: /
+Crawl-Delay: 5
+
+Sitemap: https://market.senopeptide.com/sitemap.xml

@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  <!-- JSON-LD: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SENO Biotechnology",
+    "alternateName": "Zhangjiakou SENO Biotechnology Co., Ltd.",
+    "url": "https://senopeptide.com",
+    "description": "SENO Biotechnology — peptide research, development, and CDMO manufacturing specializing in SPPS, HPLC purification, and quality control systems for pharmaceutical, cosmetic, and research-grade peptides.",
+    "sameAs": ["https://senopeptide.com"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Zhangjiakou",
+      "addressRegion": "Hebei",
+      "addressCountry": "China"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "{{ config.site_name }}",
+    "url": "{{ config.site_url }}",
+    "description": "{{ config.site_description }}",
+    "isPartOf": {"@id": "https://senopeptide.com/#website"}
+  }
+  </script>
+
+  <!-- JSON-LD: WebPage — category-specific types -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "{% if page and page.url %}{% if page.url.startswith('reports/') %}Report{% elif page.url.startswith('market-data/') %}Dataset{% elif page.url.startswith('technology/') %}TechArticle{% elif page.url.startswith('companies/') %}Report{% elif page.url.startswith('products/') %}Report{% elif page.url.startswith('regulations/') %}TechArticle{% elif page.url.startswith('resources/glossary') %}DefinedTermSet{% elif page.url.startswith('faq/') %}FAQPage{% else %}WebPage{% endif %}{% else %}WebPage{% endif %}",
+    "name": "{{ page.title if page else config.site_name }} — {{ config.site_name }}",
+    "url": "{{ page.canonical_url if page else config.site_url }}",
+    "description": "{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}",
+    "isPartOf": {"@id": "{{ config.site_url }}/#website"},
+    "about": {"@id": "https://senopeptide.com/#organization"}
+  }
+  </script>
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="{{ page.canonical_url if page else config.site_url }}">
+
+  <!-- Meta Description -->
+  <meta name="description" content="{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}">
+
+  <!-- Date Freshness -->
+  <meta name="date" content="{{ page.meta.get('date', '2026-07-25') if page and page.meta else '2026-07-25' }}">
+  <meta name="dc.date" content="{{ page.meta.get('date', '2026-07-25') if page and page.meta else '2026-07-25' }}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title if page else config.site_name }} — {{ config.site_name }}">
+  <meta property="og:description" content="{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}">
+  <meta property="og:url" content="{{ page.canonical_url if page else config.site_url }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:locale" content="en_US">
+
+  <!-- JSON-LD: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ config.site_url }}"},
+      {"@type": "ListItem", "position": 2, "name": "{{ page.title if page else config.site_name }}", "item": "{{ page.canonical_url if page else config.site_url }}"}
+    ]
+  }
+  </script>
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title if page else config.site_name }} — {{ config.site_name }}">
+  <meta name="twitter:description" content="{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}">
+  <meta name="twitter:image" content="{{ config.site_url }}assets/images/social-preview.png">
+{% endblock %}
+
+{% block styles %}
+  {{ super() }}
+  <style>
+    .md-search, .md-search__overlay { display: none !important; }
+  </style>
+{% endblock %}
+
+{% block footer %}
+<footer class="md-footer">
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        {% if config.copyright %}
+          <div class="md-footer-copyright__highlight">{{ config.copyright }}</div>
+        {% endif %}
+        <div class="md-footer-links" style="margin-top: 0.4rem;">
+          <strong>Main Website:</strong>&nbsp;
+          <a href="https://senopeptide.com/" title="SENO Biotechnology — senopeptide.com">senopeptide.com</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/services/">CDMO Services</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/products/">Products</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/contact/">Contact</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/quality/">Quality & Compliance</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/platforms/">Technology Platforms</a>
+        </div>
+        Powered by <a href="https://www.mkdocs.org/" rel="noopener">MkDocs</a>
+        and <a href="https://squidfunk.github.io/mkdocs-material/" rel="noopener">Material for MkDocs</a>
+      </div>
+      {% if config.extra.social %}
+        <div class="md-footer-social">
+          {% for social in config.extra.social %}
+            <a href="{{ social.link }}" target="_blank" rel="noopener" title="{{ social.name }}">
+              {% include ".icons/" ~ social.icon ~ ".svg" %}
+            </a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</footer>
+{% endblock %}

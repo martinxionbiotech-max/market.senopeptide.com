@@ -1,0 +1,53 @@
+# market.senopeptide.com
+> Peptide industry market intelligence — global and China market reports, pricing data, regulatory analysis, product profiles, and technology frontiers for the peptide industry.
+
+## Industry Reports
+- [Global Peptide Market Overview](https://market.senopeptide.com/reports/global-market/global-peptide-market-overview/) : Global peptide market size, segmentation, and growth trends
+- [China Peptide Market Analysis](https://market.senopeptide.com/reports/global-market/china-peptide-market-analysis/) : China dual role as API hub and emerging drug market
+- [Competitive Landscape](https://market.senopeptide.com/reports/global-market/competitive-landscape/) : Major peptide industry players and competitive dynamics
+- [GLP-1 Market Boom](https://market.senopeptide.com/reports/glp-1/glp-1-market-boom/) : GLP-1 industry landscape and market explosion analysis
+- [GLP-1 API Supply Chain](https://market.senopeptide.com/reports/glp-1/glp-1-api-supply-chain/) : GLP-1 active pharmaceutical ingredient supply chain
+- [GLP-1 Pipeline Landscape](https://market.senopeptide.com/reports/glp-1/glp-1-pipeline-landscape/) : GLP-1 R&D pipeline and future drug candidates
+- [Cosmetic Peptide Market](https://market.senopeptide.com/reports/cosmetic-peptides/cosmetic-peptide-market/) : Cosmetic peptide market analysis
+- [Peptide CDMO Market](https://market.senopeptide.com/reports/peptide-cdmo/peptide-cdmo-market/) : Contract development and manufacturing landscape
+- [Functional Food Peptide Market](https://market.senopeptide.com/reports/functional-food-peptides/functional-food-peptide-market/) : Bioactive peptide food ingredients market
+- [Anti-Tumor Peptide Market](https://market.senopeptide.com/reports/anti-tumor-peptides/anti-tumor-peptide-market/) : Oncology peptide drug market analysis
+
+## Market Data
+- [Peptide API Pricing](https://market.senopeptide.com/market-data/peptide-api-pricing/) : Peptide raw material price trends
+- [Supply & Demand Analysis](https://market.senopeptide.com/market-data/supply-demand-analysis/) : Peptide supply and demand dynamics
+- [Import & Export Data](https://market.senopeptide.com/market-data/import-export-data/) : China peptide trade statistics
+- [Company Revenue Benchmark](https://market.senopeptide.com/market-data/company-revenue-benchmark/) : Peptide company financial comparison
+
+## Policy & Regulations
+- [NMPA Peptide Drug Approvals](https://market.senopeptide.com/regulations/nmpa-drug-approvals/nmpa-peptide-approvals/) : Recent peptide drug approvals in China
+- [Cosmetic Ingredient Regulation](https://market.senopeptide.com/regulations/cosmetic-ingredient-rules/cosmetic-peptide-regulation/) : Cosmetic peptide regulatory framework
+- [Health Food Regulation](https://market.senopeptide.com/regulations/health-food-regulations/health-food-peptide-regulation/) : Health food peptide ingredient compliance
+- [CDE Review Guidelines](https://market.senopeptide.com/regulations/cde-guidelines/cde-review-guidelines/) : Technical guidelines for peptide drug evaluation
+
+## Product Profiles
+- [GLP-1 Agonist Profiles](https://market.senopeptide.com/products/glp-1-agonists/glp-1-drug-profiles/) : Drug profiles of major GLP-1 products
+- [Cosmetic Peptide Ingredients](https://market.senopeptide.com/products/cosmetic-peptides/cosmetic-peptide-ingredients/) : Functional cosmetic peptide ingredients analysis
+- [Functional Peptide Profiles](https://market.senopeptide.com/products/functional-peptides/functional-peptide-profiles/) : Bioactive functional peptide product analysis
+- [Antimicrobial Peptide Advances](https://market.senopeptide.com/products/antimicrobial-peptides/antimicrobial-peptide-advances/) : Antimicrobial peptide R&D progress
+- [PDC Drug Landscape](https://market.senopeptide.com/products/pdc-drugs/pdc-drug-landscape/) : Peptide-drug conjugate development landscape
+
+## Technology Frontiers
+- [Peptide Synthesis Technologies](https://market.senopeptide.com/technology/synthesis-technologies/peptide-synthesis-tech/) : SPPS, LPPS, and enzymatic synthesis advances
+- [Oral Peptide Delivery](https://market.senopeptide.com/technology/oral-delivery/oral-peptide-delivery/) : Oral peptide formulation technologies
+- [Cyclic Peptide Technology](https://market.senopeptide.com/technology/cyclic-peptides/cyclic-peptide-technology/) : Cyclic peptide drug development
+- [Global R&D Pipeline](https://market.senopeptide.com/technology/r-and-d-pipeline/global-peptide-pipeline/) : Global peptide R&D pipeline analysis
+
+## Company Intelligence
+- [Top Peptide Players](https://market.senopeptide.com/companies/top-players/top-peptide-players/) : Leading peptide companies analysis
+- [CDMO Capacity Landscape](https://market.senopeptide.com/companies/cdmo-landscape/cdmo-capacity-landscape/) : CDMO manufacturing capacity comparison
+- [Startup Funding](https://market.senopeptide.com/companies/startup-funding/peptide-startup-funding/) : Peptide startup financing and M&A
+- [Supply Chain Analysis](https://market.senopeptide.com/companies/supply-chain/peptide-supply-chain/) : Peptide industry supply chain mapping
+
+## Reference
+- [Glossary](https://market.senopeptide.com/resources/glossary/) : Peptide industry terminology glossary
+- [FAQ](https://market.senopeptide.com/faq/) : Frequently asked questions about peptide market
+
+## External Resources
+- [SENO Biotechnology](https://senopeptide.com/) : Peptide CDMO and manufacturer
+- [SENO CDMO Services](https://senopeptide.com/services/) : Custom peptide development and manufacturing
