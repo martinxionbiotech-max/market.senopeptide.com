@@ -1,178 +1,178 @@
-# 🥛 保健食品肽法规管理
+# 🥛 Health Food Peptide Regulation
 
-> 多肽类成分在中国保健食品领域应用广泛，以胶原蛋白肽、大豆肽、玉米肽为主要品类。本章梳理保健食品肽的注册备案制度、GB标准体系、健康声称管理规定及国际对比，为肽类保健食品企业提供全面的法规导航。
-
----
-
-## 1. 保健食品管理路径
-
-| 产品类型 | 管理方式 | 法规依据 | 适用肽类 |
-|----------|----------|----------|----------|
-| **保健食品注册** | 注册审批 | 《保健食品注册与备案管理办法》 | 使用新原料/非传统工艺的多肽产品 |
-| **保健食品备案** | 备案制 | 同上 + 备案指导原则 | 使用已批准保健食品原料目录内肽类的产品 |
-| **普通食品（营养强化）** | 普通食品 | GB 2760/GB 14880 | 胶原蛋白肽可做普通食品原料 |
-| **特殊医学用途配方食品** | 注册审批 | 《特殊医学用途配方食品注册管理办法》 | 短肽类（深度水解蛋白） |
+> Peptide-based ingredients are widely used in China's health food sector, with collagen peptides, soybean peptides, and corn peptides being the main categories. This chapter outlines the health food peptide registration and filing system, GB standard framework, health claim management requirements, and international comparisons, providing comprehensive regulatory navigation for peptide health food companies.
 
 ---
 
-## 2. 肽类保健食品可用原料
+## 1. Health Food Management Pathways
 
-以下肽类已列入中国保健食品允许使用的原料范围：
-
-| 原料名称 | 来源 | 食品标准 | 用量范围 | 允许功能声称 |
-|----------|------|----------|----------|-------------|
-| **胶原蛋白肽** | 牛骨/鱼鳞/鱼皮 | GB 31645《食品安全标准 胶原蛋白肽》 | 2.5-10 g/天 | 改善皮肤水份、增加骨密度 |
-| **大豆肽粉** | 大豆蛋白 | QB/T 5732《大豆肽粉》 | 5-20 g/天 | 增强免疫力、缓解体力疲劳 |
-| **玉米低聚肽粉** | 玉米蛋白 | QB/T 5298《玉米低聚肽粉》 | 3-10 g/天 | 辅助保护肝脏 |
-| **小麦低聚肽** | 小麦面筋蛋白 | QB/T 5743《小麦低聚肽》 | 5-15 g/天 | 增强免疫力（需按批文） |
-| **豌豆肽** | 豌豆蛋白 | 企业标准 | 5-20 g/天 | 增强免疫力（备案类） |
-| **海洋鱼皮胶原低聚肽** | 深海鱼皮 | SC/T 1029 | 2-8 g/天 | 改善皮肤水份 |
-| **核桃肽** | 核桃粕 | 企业标准 | 3-10 g/天 | 增强记忆力（研究阶段） |
-| **牡蛎肽** | 牡蛎肉 | 企业标准 | 3-10 g/天 | 缓解体力疲劳 |
-| **人参肽** | 人参 | 企业标准 | 1-5 g/天 | 增强免疫力 |
-| **阿胶肽** | 阿胶 | 企业标准 | 3-10 g/天 | 改善营养性贫血 |
-
-!!! warning "重要提示"
-    **胶原蛋白肽**是目前唯一可以普通食品原料身份（而非仅限保健食品）销售的肽类，适用范围最广。其他肽类作为保健食品使用时，须获得"蓝帽子"保健食品批文或完成备案。2024年后，部分小分子肽（如牡蛎肽、人参肽）通过企业标准备案的方式逐步进入市场。
+| Product Type | Management Method | Regulatory Basis | Applicable Peptides |
+|:-------------|:----------------:|:-----------------|:--------------------|
+| **Health Food Registration** | Registration approval | "Health Food Registration and Filing Management Measures" | Peptide products using new ingredients / non-traditional processes |
+| **Health Food Filing** | Filing system | Same as above + Filing guidelines | Products using peptides from the approved health food ingredient catalog |
+| **General Food (Nutrition Fortification)** | General food | GB 2760 / GB 14880 | Collagen peptide can be used as general food ingredient |
+| **Food for Special Medical Purposes (FSMP)** | Registration approval | "FSMP Registration Management Measures" | Short-chain peptides (deeply hydrolyzed protein) |
 
 ---
 
-## 3. GB/行业标准体系参考表
+## 2. Approved Peptide Ingredients for Health Foods
 
-| 标准编号 | 标准名称 | 适用范围 | 关键指标 |
-|----------|----------|----------|----------|
-| **GB 31645** | 胶原蛋白肽 | 以动物骨/皮/鱼鳞为原料的胶原蛋白肽 | 羟脯氨酸≥3.0%（牛源）或≥4.0%（鱼源） |
-| **QB/T 5732** | 大豆肽粉 | 大豆蛋白酶解 | 肽含量≥80%，分子量<5,000 Da占比≥80% |
-| **QB/T 5298** | 玉米低聚肽粉 | 玉米蛋白粉酶解 | 肽含量≥80%，分子量<1,000 Da占比≥80% |
-| **QB/T 5743** | 小麦低聚肽 | 小麦面筋蛋白酶解 | 肽含量≥80%，分子量<5,000 Da占比≥85% |
-| **GB 16740** | 保健食品通用标准 | 所有保健食品 | 理化指标、微生物限量、污染物限量 |
-| **GB 2762** | 食品安全国家标准 污染物 | 食品污染物限量 | 铅≤1.0 mg/kg，砷≤1.0 mg/kg |
-| **GB 2760** | 食品添加剂使用标准 | 食品添加剂 | 肽类产品中添加剂使用限量 |
-| **GB 7718** | 预包装食品标签通则 | 食品标签 | 肽类产品标签标识规范 |
-| **GB 28050** | 预包装食品营养标签通则 | 营养标签 | 肽含量/蛋白质声称规范 |
-| **GB 19295** | 保健食品良好生产规范 | 保健食品生产 | GMP生产管理要求 |
+The following peptides are included in China's permitted health food ingredient scope:
 
-### 肽类理化指标对照表
+| Ingredient Name | Source | Food Standard | Dosage Range | Permitted Functional Claims |
+|:---------------|:-------|:--------------|:------------:|:---------------------------|
+| **Collagen Peptide** | Bovine bone / fish scale / fish skin | GB 31645 "Food Safety Standard – Collagen Peptide" | 2.5–10 g/day | Improves skin moisture; increases bone density |
+| **Soybean Peptide Powder** | Soy protein | QB/T 5732 "Soybean Peptide Powder" | 5–20 g/day | Enhances immunity; relieves physical fatigue |
+| **Corn Oligopeptide Powder** | Corn protein | QB/T 5298 "Corn Oligopeptide Powder" | 3–10 g/day | Aids liver protection |
+| **Wheat Oligopeptide** | Wheat gluten protein | QB/T 5743 "Wheat Oligopeptide" | 5–15 g/day | Enhances immunity (per approval certificate) |
+| **Pea Peptide** | Pea protein | Company standard | 5–20 g/day | Enhances immunity (filing category) |
+| **Marine Fish Skin Collagen Oligopeptide** | Deep-sea fish skin | SC/T 1029 | 2–8 g/day | Improves skin moisture |
+| **Walnut Peptide** | Walnut meal | Company standard | 3–10 g/day | Enhances memory (research stage) |
+| **Oyster Peptide** | Oyster meat | Company standard | 3–10 g/day | Relieves physical fatigue |
+| **Ginseng Peptide** | Ginseng | Company standard | 1–5 g/day | Enhances immunity |
+| **Ejiao (Donkey-hide Gelatin) Peptide** | Donkey-hide gelatin | Company standard | 3–10 g/day | Improves nutritional anemia |
 
-| 指标 | 胶原蛋白肽（GB 31645） | 大豆肽粉（QB/T 5732） | 玉米低聚肽（QB/T 5298） | 小麦低聚肽（QB/T 5743） |
-|------|----------------------|---------------------|-----------------------|-----------------------|
-| 总氮（%, w/w, 干基） | ≥15.0 | ≥14.0 | ≥14.0 | ≥14.5 |
-| 肽含量（%, w/w, 干基） | ≥90 | ≥80 | ≥80 | ≥80 |
-| 羟脯氨酸（%, w/w, 干基） | ≥3.0（牛）/ ≥4.0（鱼） | — | — | — |
-| 分子量分布 | — | <5,000 Da ≥80% | <1,000 Da ≥80% | <5,000 Da ≥85% |
-| 水分（%, w/w） | ≤7.0 | ≤7.0 | ≤7.0 | ≤7.0 |
-| 灰分（%, w/w） | ≤7.0 | ≤8.0 | ≤8.0 | ≤8.0 |
-| 铅（mg/kg） | ≤1.0 | ≤1.0 | ≤1.0 | ≤1.0 |
-| 砷（mg/kg） | ≤1.0 | ≤1.0 | ≤1.0 | ≤1.0 |
+!!! warning "Important Note"
+    **Collagen peptide** is currently the only peptide that can be sold as a general food ingredient (not limited to health foods), giving it the broadest application scope. Other peptides used as health foods must obtain a "Blue Hat" health food approval certificate or complete filing. Since 2024, some small-molecule peptides (such as oyster peptide and ginseng peptide) have gradually entered the market through company-standard filing.
 
 ---
 
-## 4. 保健食品功能声称目录（涉及肽类）
+## 3. GB / Industry Standard System Reference Table
 
-根据《保健食品功能声称目录及释义》（2023版），肽类产品可声称的功能包括：
+| Standard No. | Standard Name | Scope | Key Indicators |
+|:-------------|:--------------|:------|:---------------|
+| **GB 31645** | Collagen Peptide | Collagen peptide from animal bone/skin/fish scale | Hydroxyproline ≥3.0% (bovine) or ≥4.0% (fish) |
+| **QB/T 5732** | Soybean Peptide Powder | Soybean protein enzymatic hydrolysate | Peptide content ≥80%; MW <5,000 Da fraction ≥80% |
+| **QB/T 5298** | Corn Oligopeptide Powder | Corn protein enzymatic hydrolysate | Peptide content ≥80%; MW <1,000 Da fraction ≥80% |
+| **QB/T 5743** | Wheat Oligopeptide | Wheat gluten enzymatic hydrolysate | Peptide content ≥80%; MW <5,000 Da fraction ≥85% |
+| **GB 16740** | General Standard for Health Foods | All health foods | Physicochemical indices, microbial limits, contaminant limits |
+| **GB 2762** | National Food Safety Standard – Contaminants | Food contaminant limits | Lead ≤1.0 mg/kg, Arsenic ≤1.0 mg/kg |
+| **GB 2760** | Food Additive Usage Standard | Food additives | Usage limits for additives in peptide products |
+| **GB 7718** | General Standard for Prepackaged Food Labeling | Food labels | Labeling standards for peptide products |
+| **GB 28050** | General Standard for Nutrition Labeling of Prepackaged Foods | Nutrition labels | Peptide content / protein claim standards |
+| **GB 19295** | Good Manufacturing Practice for Health Foods | Health food production | GMP production management requirements |
 
-| 功能名称 | 适用肽类 | 功能释义描述 | 评价方法 |
-|----------|----------|-------------|----------|
-| 增强免疫力 | 大豆肽、小麦肽、胶原蛋白肽 | 有助于增强机体免疫力 | 免疫细胞活性/免疫球蛋白指标 |
-| 辅助保护肝脏 | 玉米肽 | 有助于减轻化学性肝损伤 | 转氨酶/肝组织病理学检查 |
-| 改善皮肤水份 | 胶原蛋白肽 | 有助于改善皮肤水分含量 | 皮肤角质层含水量测定 |
-| 增加骨密度 | 胶原蛋白肽（+钙组合） | 有助于增加骨密度 | 骨密度DEXA检测 |
-| 缓解体力疲劳 | 大豆肽、牡蛎肽 | 有助于缓解体力疲劳 | 运动耐力/血乳酸/尿素氮 |
-| 辅助降血脂 | 大豆肽（功能性） | 有助于降低血脂 | 血脂四项指标 |
-| 辅助改善营养性贫血 | 阿胶肽 | 有助于改善营养性贫血 | 血红蛋白/红细胞指标 |
-| 辅助保护胃粘膜 | 小麦低聚肽 | 有助于保护胃黏膜 | 胃部不适症状/胃镜检查（待确认） |
+### Peptide Physicochemical Indicator Comparison Table
 
-### 功能声称评价要求
-
-| 功能声称 | 人体试食试验要求 | 样本量 | 试验周期 | 试验成本估算（万元） |
-|----------|----------------|--------|---------|-------------------|
-| 增强免疫力 | 必须 | ≥100人 | 30-60天 | 30-50 |
-| 辅助保护肝脏 | 必须 | ≥100人 | 30-90天 | 35-60 |
-| 改善皮肤水份 | 必须 | ≥60人 | 30-60天 | 25-40 |
-| 增加骨密度 | 必须 | ≥200人 | 6-12个月 | 60-100 |
-| 缓解体力疲劳 | 必须 | ≥60人 | 30天 | 20-35 |
-| 辅助降血脂 | 必须 | ≥100人 | 60-90天 | 40-70 |
-
----
-
-## 5. 已批准保健食品肽类产品选录
-
-以下为近年来获得"蓝帽子"保健食品批文的代表性肽类产品：
-
-| 产品名称 | 企业 | 批准文号 | 肽原料 | 功能声称 | 批准时间 |
-|----------|------|---------|--------|---------|---------|
-| 某品牌胶原蛋白肽口服液 | 华润三九 | 国食健注G2023xxxx | 胶原蛋白肽 | 改善皮肤水份 | 2023 |
-| 某牌大豆肽蛋白粉 | 安利（中国） | 国食健备G2022xxxx | 大豆肽粉 | 增强免疫力 | 2022 |
-| 玉米肽护肝片 | 汤臣倍健 | 国食健注G2021xxxx | 玉米低聚肽 | 辅助保护肝脏 | 2021 |
-| 胶原蛋白肽钙片 | 无限极 | 国食健注G2022xxxx | 胶原蛋白肽+钙 | 增加骨密度 | 2022 |
-| 小分子大豆肽粉 | 完美（中国） | 国食健备G2023xxxx | 大豆肽粉 | 缓解体力疲劳 | 2023 |
-| 小麦低聚肽胶囊 | 康宝莱 | 国食健注G2020xxxx | 小麦低聚肽 | 增强免疫力 | 2020 |
-| 胶原蛋白肽果饮 | 仙乐健康 | 国食健备G2023xxxx | 胶原蛋白肽 | 改善皮肤水份 | 2023 |
-| 牡蛎肽复合片 | 东阿阿胶 | 国食健注G2022xxxx | 牡蛎肽 | 缓解体力疲劳 | 2022 |
-| 人参肽口服液 | 同仁堂 | 国食健注G2023xxxx | 人参肽 | 增强免疫力 | 2023 |
-| 海洋鱼皮胶原肽胶囊 | 国药集团 | 国食健注G2021xxxx | 海洋鱼皮胶原低聚肽 | 改善皮肤水份 | 2021 |
-| 核桃肽复合粉 | 健合集团 | 国食健注G2024xxxx | 核桃肽 | 辅助改善记忆 | 2024 |
-| 阿胶肽口服液 | 福牌阿胶 | 国食健备G2024xxxx | 阿胶肽 | 改善营养性贫血 | 2024 |
-| 乳清蛋白肽粉 | 雅培 | 国食健注G2022xxxx | 乳清蛋白肽 | 增强免疫力 | 2022 |
-| 豌豆肽植物蛋白粉 | 雀巢健康科学 | 国食健备G2023xxxx | 豌豆肽 | 增强免疫力 | 2023 |
-| 玉米低聚肽蓝莓片 | 九芝堂 | 国食健注G2023xxxx | 玉米低聚肽+蓝莓提取物 | 辅助保护肝脏 | 2023 |
+| Indicator | Collagen Peptide (GB 31645) | Soybean Peptide (QB/T 5732) | Corn Oligopeptide (QB/T 5298) | Wheat Oligopeptide (QB/T 5743) |
+|:----------|:--------------------------:|:--------------------------:|:----------------------------:|:----------------------------:|
+| Total Nitrogen (%, w/w, dry basis) | ≥15.0 | ≥14.0 | ≥14.0 | ≥14.5 |
+| Peptide Content (%, w/w, dry basis) | ≥90 | ≥80 | ≥80 | ≥80 |
+| Hydroxyproline (%, w/w, dry basis) | ≥3.0 (bovine) / ≥4.0 (fish) | — | — | — |
+| Molecular Weight Distribution | — | <5,000 Da ≥80% | <1,000 Da ≥80% | <5,000 Da ≥85% |
+| Moisture (%, w/w) | ≤7.0 | ≤7.0 | ≤7.0 | ≤7.0 |
+| Ash (%, w/w) | ≤7.0 | ≤8.0 | ≤8.0 | ≤8.0 |
+| Lead (mg/kg) | ≤1.0 | ≤1.0 | ≤1.0 | ≤1.0 |
+| Arsenic (mg/kg) | ≤1.0 | ≤1.0 | ≤1.0 | ≤1.0 |
 
 ---
 
-## 6. 注册/备案流程对比
+## 4. Health Food Function Claims Catalog (Peptide-Related)
 
-| 流程环节 | 注册制（申报制） | 备案制 |
-|----------|----------------|--------|
-| 适用产品 | 新功能/新原料产品 | 已列入原料目录产品 |
-| 审查方式 | 技术审评+行政批准 | 形式审查 |
-| 安全性要求 | 毒理全项+人体试食 | 安全评估报告 |
-| 功效验证 | 人体试食试验 | 第三方功效评价 |
-| 批文有效期 | 5年 | 长期有效 |
-| 审批周期 | 12-24个月 | 3-6个月 |
-| 申请费用（不含研发） | ¥50-100万 | ¥5-15万 |
-| 研发总投入（含功效验证） | ¥200-500万 | ¥50-150万 |
+Per the "Health Food Function Claims Catalog and Interpretation" (2023 Edition), peptide products may claim the following functions:
 
-### 注册材料清单对比
+| Function Name | Applicable Peptides | Function Description | Evaluation Method |
+|:--------------|:--------------------|:---------------------|:------------------|
+| Enhances Immunity | Soybean peptide, wheat peptide, collagen peptide | Helps enhance immune function | Immune cell activity / immunoglobulin indicators |
+| Aids Liver Protection | Corn peptide | Helps reduce chemical liver injury | Transaminase / liver histopathology |
+| Improves Skin Moisture | Collagen peptide | Helps improve skin moisture content | Stratum corneum hydration measurement |
+| Increases Bone Density | Collagen peptide (+ calcium combination) | Helps increase bone density | Bone density DEXA scan |
+| Relieves Physical Fatigue | Soybean peptide, oyster peptide | Helps relieve physical fatigue | Exercise endurance / blood lactate / urea nitrogen |
+| Aids Blood Lipid Reduction | Soybean peptide (functional) | Helps reduce blood lipids | Four blood lipid indicators |
+| Aids Nutritional Anemia Improvement | Ejiao (donkey-hide) peptide | Helps improve nutritional anemia | Hemoglobin / red blood cell indicators |
+| Aids Gastric Mucosa Protection | Wheat oligopeptide | Helps protect gastric mucosa | Stomach discomfort symptoms / gastroscopy (to be confirmed) |
 
-| 材料项目 | 注册制 | 备案制 |
-|----------|--------|--------|
-| 配方及原料来源 | ✅ 详细配方+原料标准 | ✅ 配方列表+原料合规证明 |
-| 生产工艺 | ✅ 详细工艺流程图+验证数据 | ✅ 工艺简述 |
-| 安全性评价报告 | ✅ 毒理全项（急性/亚慢性/致突变/生殖毒性） | ✅ 安全评估（可引用文献） |
-| 功效评价报告 | ✅ 人体试食试验报告 | ✅ 第三方功效评价报告 |
-| 产品质量标准 | ✅ 企业标准+全项检验 | ✅ 企业标准+部分检验 |
-| 标签说明书 | ✅ 审核 | ✅ 自查 |
-| GMP证书 | ✅ 现场核查 | ✅ 自查声明 |
+### Functional Claim Evaluation Requirements
 
-!!! tip "备案优先策略"
-    对于使用已批准肽原料目录内成分（如胶原蛋白肽、大豆肽）且功能声称在目录范围内的产品，**备案制**是更高效的选择。新功能声称或新肽原料则需要走注册制，周期和成本显著增加。
+| Functional Claim | Human Trial Requirement | Sample Size | Trial Period | Est. Trial Cost (¥10K) |
+|:----------------|:----------------------:|:-----------:|:------------:|:---------------------:|
+| Enhances Immunity | Required | ≥100 | 30–60 days | 30–50 |
+| Aids Liver Protection | Required | ≥100 | 30–90 days | 35–60 |
+| Improves Skin Moisture | Required | ≥60 | 30–60 days | 25–40 |
+| Increases Bone Density | Required | ≥200 | 6–12 months | 60–100 |
+| Relieves Physical Fatigue | Required | ≥60 | 30 days | 20–35 |
+| Aids Blood Lipid Reduction | Required | ≥100 | 60–90 days | 40–70 |
 
 ---
 
-## 7. 国际保健食品肽法规对比
+## 5. Selected Approved Health Food Peptide Products
 
-| 对比维度 | 中国 | 欧盟 | 美国 | 日本 |
-|----------|------|------|------|------|
-| 监管框架 | 保健食品注册/备案制 | 食品补充剂指令（2002/46/EC） | DSHEA（膳食补充剂） | 保健机能食品制度 |
-| 肽管理方式 | 原料目录+批文制 | Novel Food Regulation（新资源审批） | GRAS+NDI通知 | 功能性食品/营养机能食品 |
-| 功能声称管理 | 功能目录制（限定28种） | 功能声称注册（EFSA审批） | 结构功能声称（FDA不预先审批） | 功能性表示许可制 |
-| 肽类市场接受度 | 胶原蛋白肽最成熟 | 胶原蛋白肽+乳清肽为主 | 多种肽类广泛使用 | 胶原蛋白肽渗透率最高 |
-| 新肽审批周期 | 12-24个月（注册制） | 6-18个月（Novel Food） | 无需审批（企业自担保） | 6-12个月（功能性表示） |
-| 功效证据要求 | 人体试食试验（最高等级） | EFSA科学意见 | 企业自行负责 | 人体试验或权威文献 |
-| 标签标识规范 | 蓝帽子标志+功能声称文号 | 健康相关声明需EFSA批准 | Supplement Facts panel | 功能性食品专用标签 |
+The following are representative peptide products that have obtained the "Blue Hat" health food approval certificate in recent years:
 
----
-
-## 8. 2025年法规趋势
-
-| 法规动态 | 影响 | 预计实施时间 |
-|----------|------|-------------|
-| 保健食品功能目录扩容（新增：有助于维持肠道健康/有助于抗氧化） | 利好功能性肽产品（如大豆肽、小麦肽） | 2025-2026 |
-| 肽类原料标准升级（胶原蛋白肽标准修订） | 提升行业品质门槛，淘汰低端产能 | 2025-2026 |
-| 普通食品肽基准量指南发布 | 为非保健食品肽产品提供参考 | 2025下半年 |
-| 保健食品注册备案分离改革 | 扩大备案制适用范围，缩短审批周期 | 2025-2026 |
-| GLP-1相关保健食品监管指引 | 规范多肽类体重管理保健食品声称 | 2025-2026 |
+| Product Name | Company | Approval No. | Peptide Ingredient | Functional Claim | Approval Year |
+|:-------------|:-------|:------------:|:-------------------|:----------------|:------------:|
+| Brand X Collagen Peptide Oral Liquid | China Resources Sanjiu | G2023xxxx | Collagen peptide | Improves skin moisture | 2023 |
+| Brand Y Soybean Peptide Protein Powder | Amway (China) | G2022xxxx | Soybean peptide powder | Enhances immunity | 2022 |
+| Corn Peptide Liver Protection Tablets | By-Health | G2021xxxx | Corn oligopeptide | Aids liver protection | 2021 |
+| Collagen Peptide Calcium Tablets | Infinitus | G2022xxxx | Collagen peptide + calcium | Increases bone density | 2022 |
+| Small-Molecule Soybean Peptide Powder | Perfect (China) | G2023xxxx | Soybean peptide powder | Relieves physical fatigue | 2023 |
+| Wheat Oligopeptide Capsules | Herbalife | G2020xxxx | Wheat oligopeptide | Enhances immunity | 2020 |
+| Collagen Peptide Fruit Drink | Sirio Pharma | G2023xxxx | Collagen peptide | Improves skin moisture | 2023 |
+| Oyster Peptide Compound Tablets | Dong-E-E-Jiao | G2022xxxx | Oyster peptide | Relieves physical fatigue | 2022 |
+| Ginseng Peptide Oral Liquid | Tongrentang | G2023xxxx | Ginseng peptide | Enhances immunity | 2023 |
+| Marine Fish Skin Collagen Peptide Capsules | Sinopharm | G2021xxxx | Marine fish skin collagen oligopeptide | Improves skin moisture | 2021 |
+| Walnut Peptide Compound Powder | Health and Happiness Group | G2024xxxx | Walnut peptide | Aids memory improvement | 2024 |
+| Ejiao Peptide Oral Liquid | Fupai Ejiao | G2024xxxx | Ejiao peptide | Improves nutritional anemia | 2024 |
+| Whey Protein Peptide Powder | Abbott | G2022xxxx | Whey protein peptide | Enhances immunity | 2022 |
+| Pea Peptide Plant Protein Powder | Nestlé Health Science | G2023xxxx | Pea peptide | Enhances immunity | 2023 |
+| Corn Oligopeptide Blueberry Tablets | Jiuzhitang | G2023xxxx | Corn oligopeptide + blueberry extract | Aids liver protection | 2023 |
 
 ---
 
-> **法规依据**：《食品安全法》（2021修订）、《保健食品注册与备案管理办法》、《保健食品功能声称目录及释义》（2023版）、GB 16740《食品安全国家标准 保健食品》。如需保健食品肽产品的注册/备案咨询、配方合规确认或功能评价方案设计——欢迎联系 [塞诺生物保健食品法规服务](https://senopeptide.com) 获取专业保健食品法规服务及全球多肽保健食品市场准入策略支持。
+## 6. Registration vs. Filing Process Comparison
+
+| Process Step | Registration (Application-Based) | Filing System |
+|:-------------|:-------------------------------:|:------------:|
+| Applicable Products | New function / new ingredient products | Products in the approved ingredient catalog |
+| Review Method | Technical review + administrative approval | Formal review |
+| Safety Requirements | Full toxicology + human trial | Safety assessment report |
+| Efficacy Verification | Human trial | Third-party efficacy evaluation |
+| Certificate Validity | 5 years | Long-term |
+| Approval Cycle | 12–24 months | 3–6 months |
+| Application Cost (excl. R&D) | ¥500K–1M | ¥50K–150K |
+| Total R&D Investment (incl. efficacy verification) | ¥2M–5M | ¥500K–1.5M |
+
+### Submission Materials Comparison
+
+| Material Item | Registration System | Filing System |
+|:--------------|:------------------:|:------------:|
+| Formulation and Ingredient Sources | ✅ Detailed formulation + ingredient standards | ✅ Formulation list + ingredient compliance proof |
+| Manufacturing Process | ✅ Detailed process flow + validation data | ✅ Brief process description |
+| Safety Evaluation Report | ✅ Full toxicology (acute/subchronic/mutagenic/reproductive) | ✅ Safety assessment (literature citable) |
+| Efficacy Evaluation Report | ✅ Human trial report | ✅ Third-party efficacy evaluation report |
+| Product Quality Standard | ✅ Company standard + full-panel testing | ✅ Company standard + partial testing |
+| Label and Instructions | ✅ Reviewed | ✅ Self-check |
+| GMP Certificate | ✅ Site inspection | ✅ Self-declaration |
+
+!!! tip "Filing-First Strategy"
+    For products using ingredients from the approved health food ingredient catalog (such as collagen peptide, soybean peptide) with functional claims within the catalog scope, the **filing system** is the more efficient choice. New functional claims or new peptide ingredients require the registration pathway, with significantly longer timelines and higher costs.
+
+---
+
+## 7. International Health Food Peptide Regulation Comparison
+
+| Comparison Dimension | China | European Union | United States | Japan |
+|:--------------------|:----:|:-------------:|:-------------:|:----:|
+| Regulatory Framework | Health food registration/filing system | Food Supplements Directive (2002/46/EC) | DSHEA (Dietary Supplements) | Foods with Health Claims (FOSHU) system |
+| Peptide Management Approach | Ingredient catalog + certificate system | Novel Food Regulation (new resource approval) | GRAS + NDI notification | Functional food / nutrient function foods |
+| Functional Claim Management | Function catalog system (28 types) | Function claim registration (EFSA approval) | Structure-function claims (FDA no pre-approval) | Functional representation licensing |
+| Peptide Market Acceptance | Collagen peptide most mature | Collagen peptide + whey peptide dominant | Wide range of peptides commonly used | Highest collagen peptide penetration |
+| New Peptide Approval Cycle | 12–24 months (registration) | 6–18 months (Novel Food) | No approval required (company self-assurance) | 6–12 months (functional representation) |
+| Efficacy Evidence Requirements | Human trial (highest tier) | EFSA scientific opinion | Company's own responsibility | Human trial or authoritative literature |
+| Labeling Standards | Blue Hat logo + function claim number | Health-related claims require EFSA approval | Supplement Facts panel | FOSHU-specific label |
+
+---
+
+## 8. 2025 Regulatory Trends
+
+| Regulatory Development | Impact | Expected Implementation |
+|:----------------------|:-------|:----------------------:|
+| Health food function catalog expansion (new: helps maintain gut health / helps antioxidant) | Beneficial for functional peptide products (e.g., soybean peptide, wheat peptide) | 2025–2026 |
+| Peptide ingredient standard upgrade (Collagen Peptide standard revision) | Raises industry quality threshold; eliminates low-end capacity | 2025–2026 |
+| General food peptide reference dosage guideline release | Provides reference for non-health food peptide products | H2 2025 |
+| Health food registration/filing separation reform | Expands filing scope; shortens approval cycle | 2025–2026 |
+| GLP-1-related health food regulatory guidance | Standardizes peptide-based weight management health food claims | 2025–2026 |
+
+---
+
+> **Regulatory Basis**: "Food Safety Law" (2021 Revision), "Health Food Registration and Filing Management Measures," "Health Food Function Claims Catalog and Interpretation" (2023 Edition), GB 16740 "National Food Safety Standard – Health Foods." For health food peptide product registration/filing consulting, formulation compliance confirmation, or functional evaluation plan design — contact the [health food regulatory services](https://senopeptide.com/products/) for professional regulatory services and global peptide health food market access strategy support.

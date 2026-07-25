@@ -1,188 +1,188 @@
-# ⚗️ 多肽合成技术深度分析
+# ⚗️ Peptide Synthesis Technology — In-Depth Analysis
 
-> 固相合成（SPPS）、液相合成（LPPS）与酶促合成三大技术路线的原理、工艺参数、工业化适用性对比及绿色发展趋势。
-
----
-
-## 1. 固相合成（SPPS）
-
-固相多肽合成（Solid-Phase Peptide Synthesis, SPPS）由 Bruce Merrifield 于1963年提出，荣获 **1984年诺贝尔化学奖**。至今仍是工业界最主流的多肽合成方法，占商业化生产的 **72%** 以上。
-
-### 1.1 Fmoc/tBu 方案 vs Boc 方案
-
-| 对比维度 | Fmoc/tBu 方案 | Boc 方案 |
-|----------|---------------|----------|
-| 保护基 | 9-芴甲氧羰基（Fmoc）+ 叔丁基（tBu） | 叔丁氧羰基（Boc）+ 苄基（Bzl） |
-| 脱保护条件 | 哌啶/DMF（弱碱，温和） | TFA（强酸） |
-| 最终裂解 | TFA 裂解液（95% TFA） | HF 或 TFMSA（剧毒/强腐蚀） |
-| **设备要求** | 标准多肽合成仪即可 | **需 HF 耐压设备**（安全隐患大） |
-| **环境安全** | ✅ 较安全，无需 HF | ❌ HF 剧毒，废液处理成本高 |
-| **适用范围** | 修饰肽、磷酸化肽、C-端酰胺肽 | 短肽、非修饰序列 |
-| **工业占比** | ~**85%**（绝对主流） | ~**15%**（逐步替代中） |
-| **推荐度** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
-
-!!! note "行业趋势"
-    全球主要 CDMO（药明康德、诺泰生物、圣诺生物）已全面转向 **Fmoc/tBu 方案**。Boc 方案仅用于少数特定序列（如含色氨酸/半胱氨酸的复杂肽段）及学术研究场景。Fmoc 方案在 **原子经济性** 和 **操作安全性** 上具备压倒性优势。
-
-### 1.2 树脂类型选择
-
-| 树脂类型 | 基质材料 | 载量（mmol/g） | 适用策略 | 特性 |
-|----------|---------|---------------|---------|------|
-| Wang 树脂 | 聚苯乙烯（PS） | 0.3–1.2 | Fmoc → 羧酸 C-端 | 酸敏感，TFA 裂解 |
-| 2-CTC 树脂 | PS | 0.5–1.5 | Fmoc → 羧酸 C-端 | 防止消旋，温和裂解 |
-| Rink Amide 树脂 | PS | 0.3–0.8 | Fmoc → 酰胺 C-端 | 用于 C-端酰胺化肽 |
-| Sieber 树脂 | PS | 0.4–0.7 | Fmoc → 侧链保护片段 | 保护片段合成 |
-| NovaPEG 树脂 | PEG-PS | 0.2–0.5 | Fmoc/Boc 通用 | 减少聚集，适合长肽 |
-| Tentagel 树脂 | PEG-PS | 0.2–0.4 | 微波辅助SPPS | 热稳定性好 |
-
-### 1.3 偶联试剂
-
-| 偶联试剂类型 | 代表试剂 | 消旋风险 | 偶联效率 | 成本 | 工业常用度 |
-|-------------|---------|---------|---------|------|-----------|
-| 碳二亚胺类 | DIC, EDC | 中 | 高 | 低 | ⭐⭐⭐⭐⭐ |
-| 脲/胍盐类 | HBTU, HATU, PyBOP | 低 | 很高 | 中-高 | ⭐⭐⭐⭐ |
-| 磷盐类 | PyBOP, BOP | 低 | 很高 | 高 | ⭐⭐⭐ |
-| 鎓盐类 | COMU, TCTU | 低 | 高 | 中 | ⭐⭐⭐⭐ |
-| 酶催化法 | 木瓜蛋白酶、嗜热菌蛋白酶 | 极低 | 中 | 中 | ⭐⭐ |
-
-### 1.4 微波辅助合成
-
-微波辅助 SPPS 利用 **极性分子在微波场中的快速振动加热**，将偶联时间从传统 **30–60 min** 缩短至 **5–15 min**，并将每个循环时间从 2–3 小时降至 20–30 分钟。
-
-**关键优势：**
-
-- **速度提升 5-10 倍**：一条 30 aa 肽段传统需 2-3 天，微波辅助仅需 8-12 小时
-- **纯度提升**：快速偶联减少副反应，粗品纯度可提高 **5-15%**
-- **降低聚集**：高温破坏链间氢键，适合困难序列
-- **减少过量投料**：氨基酸投料比从 5 倍降至 2-3 倍，经济性提升
-
-**代表设备：**
-
-| 制造商 | 设备型号 | 微波模式 | 规模 | 特点 |
-|--------|---------|---------|------|------|
-| CEM (美国) | Liberty Blue™ | 单模 | mg–100g | 自动进样，温控精准 |
-| Biotage (瑞典) | Initiator+ Alstra™ | 单模 | mg–50g | 预置方法库 |
-| CEM | Liberty PRO™ | 单模 | mg–kg | GMP 级 cfg |
+> A comparative analysis of three major technology routes — solid-phase peptide synthesis (SPPS), liquid-phase peptide synthesis (LPPS), and enzymatic synthesis — covering principles, process parameters, industrial applicability, and green development trends.
 
 ---
 
-## 2. 液相合成（LPPS）
+## 1. Solid-Phase Peptide Synthesis (SPPS)
 
-液相多肽合成（Liquid-Phase Peptide Synthesis, LPPS）采用 **均相反应体系**，适合 **公斤至吨级** 的生产规模。LPPS 在多肽 CDMO 中占约 **20%** 的合成份额。
+Solid-phase peptide synthesis (SPPS) was pioneered by Bruce Merrifield in 1963, earning him the **1984 Nobel Prize in Chemistry**. It remains the most widely used peptide synthesis method in industry, accounting for **over 72%** of commercial production.
 
-### 2.1 片段缩合策略
+### 1.1 Fmoc/tBu Strategy vs Boc Strategy
 
-将目标序列分为多个保护片段（5–15 aa），分别通过 SPPS 合成后，在液相中进行 **片段缩合**：
+| Comparison Dimension | Fmoc/tBu Strategy | Boc Strategy |
+|---------------------|:-----------------:|:------------:|
+| Protecting Groups | 9-Fluorenylmethoxycarbonyl (Fmoc) + tert-Butyl (tBu) | tert-Butyloxycarbonyl (Boc) + Benzyl (Bzl) |
+| Deprotection Conditions | Piperidine/DMF (mild base) | TFA (strong acid) |
+| Final Cleavage | TFA cleavage cocktail (95% TFA) | HF or TFMSA (highly toxic/corrosive) |
+| **Equipment Requirements** | Standard peptide synthesizer | **HF-resistant pressure equipment** (safety hazard) |
+| **Environmental Safety** | ✅ Safe, no HF required | ❌ HF is highly toxic, costly waste treatment |
+| **Applicable Scope** | Modified peptides, phosphopeptides, C-terminal amide peptides | Short peptides, unmodified sequences |
+| **Industry Share** | ~**85%** (absolute mainstream) | ~**15%** (being phased out) |
+| **Recommendation** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
+
+!!! note "Industry Trend"
+    Major global CDMOs (WuXi AppTec, Nuotai Bio, Shengnuo Bio) have fully transitioned to the **Fmoc/tBu strategy**. The Boc strategy is only used for a few specific sequences (e.g., complex peptides containing tryptophan/cysteine) and academic research. The Fmoc strategy offers overwhelming advantages in **atom economy** and **operational safety**.
+
+### 1.2 Resin Type Selection
+
+| Resin Type | Matrix Material | Loading (mmol/g) | Suitable Strategy | Characteristics |
+|------------|:--------------:|:----------------:|:-----------------:|-----------------|
+| Wang Resin | Polystyrene (PS) | 0.3–1.2 | Fmoc → Carboxylic C-terminus | Acid-sensitive, TFA cleavage |
+| 2-CTC Resin | PS | 0.5–1.5 | Fmoc → Carboxylic C-terminus | Prevents racemization, mild cleavage |
+| Rink Amide Resin | PS | 0.3–0.8 | Fmoc → Amide C-terminus | For C-terminal amidated peptides |
+| Sieber Resin | PS | 0.4–0.7 | Fmoc → Side-chain protected fragments | Protected fragment synthesis |
+| NovaPEG Resin | PEG-PS | 0.2–0.5 | Fmoc/Boc universal | Reduces aggregation, suitable for long peptides |
+| Tentagel Resin | PEG-PS | 0.2–0.4 | Microwave-assisted SPPS | Good thermal stability |
+
+### 1.3 Coupling Reagents
+
+| Coupling Reagent Type | Representative Reagent | Racemization Risk | Coupling Efficiency | Cost | Industrial Commonality |
+|-----------------------|:----------------------:|:-----------------:|:------------------:|:----:|:---------------------:|
+| Carbodiimides | DIC, EDC | Medium | High | Low | ⭐⭐⭐⭐⭐ |
+| Uronium/Guanidinium Salts | HBTU, HATU, PyBOP | Low | Very High | Mid–High | ⭐⭐⭐⭐ |
+| Phosphonium Salts | PyBOP, BOP | Low | Very High | High | ⭐⭐⭐ |
+| Oxonium Salts | COMU, TCTU | Low | High | Medium | ⭐⭐⭐⭐ |
+| Enzymatic Catalysis | Papain, Thermolysin | Very Low | Medium | Medium | ⭐⭐ |
+
+### 1.4 Microwave-Assisted Synthesis
+
+Microwave-assisted SPPS uses **rapid oscillatory heating of polar molecules in a microwave field**, reducing coupling time from the conventional **30–60 min** to **5–15 min**, and cutting each cycle from 2–3 hours to 20–30 minutes.
+
+**Key Advantages:**
+
+- **5–10× Speed Improvement**: A 30 aa peptide conventionally takes 2–3 days; microwave-assisted requires only 8–12 hours
+- **Improved Purity**: Rapid coupling reduces side reactions; crude purity can increase by **5–15%**
+- **Reduced Aggregation**: High temperature disrupts inter-chain hydrogen bonds, suitable for difficult sequences
+- **Reduced Excess Input**: Amino acid input ratio reduced from 5× to 2–3×, improving economy
+
+**Representative Equipment:**
+
+| Manufacturer | Model | Microwave Mode | Scale | Features |
+|--------------|:-----:|:--------------:|:----:|----------|
+| CEM (USA) | Liberty Blue™ | Single-mode | mg–100g | Autosampler, precise temperature control |
+| Biotage (Sweden) | Initiator+ Alstra™ | Single-mode | mg–50g | Preloaded method library |
+| CEM | Liberty PRO™ | Single-mode | mg–kg | GMP-grade configuration |
+
+---
+
+## 2. Liquid-Phase Peptide Synthesis (LPPS)
+
+Liquid-phase peptide synthesis (LPPS) employs a **homogeneous reaction system** suitable for **kg-to-ton-scale** production. LPPS accounts for approximately **20%** of synthesis share in the peptide CDMO market.
+
+### 2.1 Fragment Condensation Strategy
+
+Target sequences are divided into several protected fragments (5–15 aa), each synthesized via SPPS, then subjected to **fragment condensation** in the liquid phase:
 
 ```
-[片段 A] — COOH + H₂N — [片段 B] → [片段 A] — CO — NH — [片段 B]
+[Fragment A] — COOH + H₂N — [Fragment B] → [Fragment A] — CO — NH — [Fragment B]
 ```
 
-| 策略 | 片段数 | 总收率 | 适合序列长度 | 典型案例 |
-|------|-------|-------|-------------|---------|
-| 逐步延伸 | 1 次/aa | 30–60% | ≤15 aa | 短肽API |
-| 2+2 片段缩合 | 2–4 | 15–30% | 16–40 aa | 利拉鲁肽 |
-| 3+3 片段缩合 | 4–8 | 8–20% | 30–80 aa | 司美格鲁肽 |
+| Strategy | Number of Fragments | Total Yield | Suitable Length | Typical Case |
+|----------|:-------------------:|:-----------:|:--------------:|--------------|
+| Stepwise Extension | 1 per aa | 30–60% | ≤15 aa | Short peptide APIs |
+| 2+2 Fragment Condensation | 2–4 | 15–30% | 16–40 aa | Liraglutide |
+| 3+3 Fragment Condensation | 4–8 | 8–20% | 30–80 aa | Semaglutide |
 
-### 2.2 混合（Hybrid）策略
+### 2.2 Hybrid Strategy
 
-!!! tip "工业主流方法"
-    混合法组合 SPPS（片段合成）和 LPPS（片段缩合），是 **>30 aa 长链多肽** 经济化生产的首选策略：
+!!! tip "Industrial Mainstream Method"
+    The hybrid method combines SPPS (fragment synthesis) and LPPS (fragment condensation) and is the preferred strategy for economical production of **>30 aa long-chain peptides**:
 
-    1. **SPPS 合成保护片段**：每个片段 5–15 aa，Fmoc 方案，Rink/Wang 树脂
-    2. **液相片段缩合**：DIC/Oxyma 或 HATU 作为缩合剂
-    3. **整体脱保护**：TFA/TIPS/H₂O 裂解
-    4. **纯化**：制备型 RP-HPLC
+    1. **SPPS synthesis of protected fragments**: each fragment 5–15 aa, Fmoc strategy, Rink/Wang resin
+    2. **Liquid-phase fragment condensation**: DIC/Oxyma or HATU as condensing agent
+    3. **Global deprotection**: TFA/TIPS/H₂O cleavage
+    4. **Purification**: Preparative RP-HPLC
 
-**混合法 vs 纯 SPPS（40 aa 序列对比）：**
+**Hybrid Method vs Pure SPPS (40 aa sequence comparison):**
 
-| 指标 | 纯 SPPS | 混合法 |
-|------|---------|--------|
-| 总合成步数 | ~160 步 | ~80 步 |
-| 总耗时 | ∼5 天 | ∼3 天 |
-| 粗品纯度 | 60–70% | 75–85% |
-| 总收率 | 8–12% | 15–22% |
-| 溶剂消耗 | ~200 L/kg | ~120 L/kg |
-| 成本指数 | 1.0x | 0.6–0.7x |
-
----
-
-## 3. 酶促合成
-
-酶促多肽合成利用 **逆向水解酶**（逆蛋白酶）在水/有机混合溶剂中催化肽键形成。2024年全球酶促合成服务市场规模约 **$1.2亿**，年增长率 **15%**。
-
-| 酶类 | 底物选择性 | 适用氨基酸 | 反应条件 | 工业案例 |
-|------|-----------|-----------|---------|---------|
-| 木瓜蛋白酶 | 亲水性残基 | Phe, Tyr, Arg | pH 6–8, 40°C | 二肽合成 |
-| 嗜热菌蛋白酶 | 疏水残基 | Leu, Phe, Val | pH 6–7, 60°C | 阿斯巴甜 |
-| α-糜蛋白酶 | 芳香族残基 | Phe, Tyr, Trp | pH 7–8, 37°C | 短肽片段 |
-| 枯草杆菌蛋白酶 | 宽谱 | 多种 | pH 7–9, 50°C | 修饰肽 |
+| Parameter | Pure SPPS | Hybrid Method |
+|-----------|:---------:|:-------------:|
+| Total Synthesis Steps | ~160 steps | ~80 steps |
+| Total Time | ~5 days | ~3 days |
+| Crude Purity | 60–70% | 75–85% |
+| Total Yield | 8–12% | 15–22% |
+| Solvent Consumption | ~200 L/kg | ~120 L/kg |
+| Cost Index | 1.0× | 0.6–0.7× |
 
 ---
 
-## 4. 综合对比表
+## 3. Enzymatic Synthesis
 
-| 指标 | 固相合成（SPPS） | 液相合成（LPPS） | 酶促合成 | 混合法 |
-|------|:---------------:|:---------------:|:--------:|:------:|
-| **可合成长度** | 2–50 aa | 2–30 aa | 2–20 aa | 10–80 aa |
-| **量产规模** | mg–100 kg | kg–吨级 | mg–10 kg | kg–吨级 |
-| **粗品纯度** | 60–90% | 85–98% | 90–98% | 75–90% |
-| **最终纯度（HPLC）** | ≥98% | ≥99% | ≥95% | ≥98% |
-| **成本（$/aa/g）** | 中-高（5–50） | 低-中（2–20） | 高（20–100） | 中（3–30） |
-| **环境足迹** | ⚠️ 高溶剂消耗 | 🟡 中等 | 🟢 极低 | 🟡 中等 |
-| **工艺开发周期** | 快（1–2周） | 中（2–4周） | 慢（4–8周） | 中（2–4周） |
-| **技术壁垒** | 低 | 中 | 高 | 中-高 |
-| **工业占比** | **72%** | **20%** | **5%** | ✳️ 计入上两类 |
-| **未来趋势** | 微波辅助+自动化 | 连续流 | 工业化放大 | 主流方向 |
+Enzymatic peptide synthesis uses **reverse hydrolases** (reverse proteases) to catalyze peptide bond formation in water/organic mixed solvents. The global enzymatic synthesis service market in 2024 was approximately **$0.12B**, with an annual growth rate of **15%**.
+
+| Enzyme | Substrate Selectivity | Suitable Amino Acids | Reaction Conditions | Industrial Case |
+|:------:|:---------------------:|:-------------------:|:------------------:|:--------------:|
+| Papain | Hydrophilic residues | Phe, Tyr, Arg | pH 6–8, 40°C | Dipeptide synthesis |
+| Thermolysin | Hydrophobic residues | Leu, Phe, Val | pH 6–7, 60°C | Aspartame |
+| α-Chymotrypsin | Aromatic residues | Phe, Tyr, Trp | pH 7–8, 37°C | Short peptide fragments |
+| Subtilisin | Broad spectrum | Multiple | pH 7–9, 50°C | Modified peptides |
 
 ---
 
-## 5. 绿色合成 R&D 趋势
+## 4. Comprehensive Comparison Table
 
-!!! warning "环境合规压力驱动绿色化转型"
-    SPPS 每生产 1 kg 多肽约消耗 **50–200 kg 溶剂**（DMF, NMP, DCM 为主），绿色合成成为 CDMO 核心竞争力。
-
-### 5.1 溶剂替代方案
-
-| 传统溶剂 | 绿色替代方案 | 环保优势 | 工业采用情况 |
-|---------|-------------|---------|------------|
-| DMF（致癌/生殖毒性） | γ-Valerolactone (GVL) | 可生物降解，非毒性 | ❗早期验证 |
-| DMF | 2-MeTHF | 可再生原料，低毒性 | ⭐ 部分采用 |
-| NMP（生殖毒性受限） | DMSO/Cyrene™ | 低毒 | ⭐ 有限采用 |
-| DCM（VOC排放限制） | EtOAc / CPME | 低环境危害 | ⭐⭐ 已部分替代 |
-| DMF | **水相SPPS** | 最优 | 🔬 研发阶段 |
-
-### 5.2 工艺绿色化方向
-
-1. **减少投料比**：微波辅助 + 高效偶联剂 → 氨基酸投料比从 5x 降至 2–3x
-2. **可回收树脂**：新型 PEG 树脂可循环使用 3–5 次
-3. **连续流 SPPS**：连续流反应器替代批次式反应器，溶剂体积减少 **70%**
-4. **废液回收**：DMF 回收蒸馏系统可将新溶剂采购量降低 **60–80%**
-5. **固相试剂**：固载化偶联试剂减少后处理洗涤步骤
-
-### 5.3 代表企业绿色化实践
-
-| 企业 | 绿色化举措 | 环境影响 |
-|------|-----------|---------|
-| 药明康德 | 建立溶剂回收系统，DMF回收率达 85% | 年减少 VOC 排放 >500吨 |
-| 诺泰生物 | 引入微波辅助 SPP，溶剂消耗降低 40% | 单批次碳排放降低 35% |
-| 圣诺生物 | 采用连续流 LPPS 工艺 | 溶剂用量减少 60% |
-| Bachem (瑞士) | 100% 绿色电力运营，溶剂回收率 90% | 2025年碳中和目标 |
+| Parameter | Solid-Phase (SPPS) | Liquid-Phase (LPPS) | Enzymatic Synthesis | Hybrid Method |
+|-----------|:-----------------:|:------------------:|:------------------:|:-------------:|
+| **Synthesizable Length** | 2–50 aa | 2–30 aa | 2–20 aa | 10–80 aa |
+| **Production Scale** | mg–100 kg | kg–ton | mg–10 kg | kg–ton |
+| **Crude Purity** | 60–90% | 85–98% | 90–98% | 75–90% |
+| **Final Purity (HPLC)** | ≥98% | ≥99% | ≥95% | ≥98% |
+| **Cost ($/aa/g)** | Mid–High (5–50) | Low–Mid (2–20) | High (20–100) | Mid (3–30) |
+| **Environmental Footprint** | ⚠️ High solvent consumption | 🟡 Moderate | 🟢 Very low | 🟡 Moderate |
+| **Process Development Cycle** | Fast (1–2 weeks) | Medium (2–4 weeks) | Slow (4–8 weeks) | Medium (2–4 weeks) |
+| **Technical Barrier** | Low | Medium | High | Medium–High |
+| **Industry Share** | **72%** | **20%** | **5%** | ✳️ Counted in above |
+| **Future Trend** | Microwave-assisted + automation | Continuous flow | Industrial scale-up | Mainstream direction |
 
 ---
 
-## 技术路线选择决策树
+## 5. Green Synthesis R&D Trends
+
+!!! warning "Environmental Compliance Pressure Driving Green Transformation"
+    SPPS consumes approximately **50–200 kg of solvent** (primarily DMF, NMP, DCM) per 1 kg of peptide produced. Green synthesis has become a core CDMO competitive differentiator.
+
+### 5.1 Solvent Replacement Options
+
+| Traditional Solvent | Green Alternative | Environmental Advantage | Industrial Adoption |
+|:------------------:|:-----------------:|:----------------------:|:------------------:|
+| DMF (carcinogenic/reprotoxic) | γ-Valerolactone (GVL) | Biodegradable, non-toxic | ❗Early validation |
+| DMF | 2-MeTHF | Renewable feedstock, low toxicity | ⭐ Partial adoption |
+| NMP (reprotoxic, restricted) | DMSO / Cyrene™ | Low toxicity | ⭐ Limited adoption |
+| DCM (VOC emission restricted) | EtOAc / CPME | Low environmental hazard | ⭐⭐ Partial replacement |
+| DMF | **Aqueous SPPS** | Optimal | 🔬 R&D stage |
+
+### 5.2 Process Greening Directions
+
+1. **Reduce input ratio**: Microwave assistance + efficient coupling agents → amino acid input reduced from 5× to 2–3×
+2. **Recyclable resins**: Novel PEG resins reusable 3–5 times
+3. **Continuous flow SPPS**: Continuous flow reactors replacing batch reactors, reducing solvent volume by **70%**
+4. **Waste solvent recovery**: DMF recovery distillation systems reducing new solvent procurement by **60–80%**
+5. **Solid-supported reagents**: Immobilized coupling reagents reducing post-processing wash steps
+
+### 5.3 Representative Enterprise Green Practices
+
+| Company | Green Initiative | Environmental Impact |
+|:-------:|:---------------:|:-------------------:|
+| WuXi AppTec | Established solvent recovery system, DMF recovery rate 85% | Annual VOC emission reduction >500 tons |
+| Nuotai Bio | Introduced microwave-assisted SPPS, solvent consumption reduced 40% | Per-batch carbon emissions reduced 35% |
+| Shengnuo Bio | Adopted continuous flow LPPS process | Solvent usage reduced 60% |
+| Bachem (Switzerland) | 100% green electricity operations, solvent recovery rate 90% | Carbon neutrality target by 2025 |
+
+---
+
+## Technology Route Selection Decision Tree
 
 ```mermaid
 graph TD
-    Q{序列长度?} -->|≤15 aa| A{量产规模?}
-    Q -->|15–40 aa| B{纯度要求?}
-    Q -->|>40 aa| C[混合法（推荐）]
-    A -->|mg–g| D[SPPS（Fmoc）]
-    A -->|kg–吨| E[LPPS / 混合法]
-    B -->|≥99%| F[LPPS片段缩合]
-    B -->|≥95%| G[微波辅助SPPS]
-    D --> H[最终纯化: prep-HPLC]
+    Q{Sequence Length?} -->|≤15 aa| A{Production Scale?}
+    Q -->|15–40 aa| B{Purity Requirement?}
+    Q -->|>40 aa| C[Hybrid Method (Recommended)]
+    A -->|mg–g| D[SPPS (Fmoc)]
+    A -->|kg–ton| E[LPPS / Hybrid Method]
+    B -->|≥99%| F[LPPS Fragment Condensation]
+    B -->|≥95%| G[Microwave-Assisted SPPS]
+    D --> H[Final Purification: prep-HPLC]
     E --> H
     F --> H
     G --> H
@@ -190,4 +190,4 @@ graph TD
 
 ---
 
-> **🔬 合成技术合作伙伴**：无论您需要 mg 级先导化合物优化还是 kg 级商业化 API 生产，**塞诺生物（SENO Biotechnology）** 拥有 SPPS（含微波辅助）、LPPS 片段缩合及混合法工艺开发能力，Fmoc/tBu 方案为主流平台，GMP 标准生产车间可接受国内外客户审计。**联系塞诺生物获取多肽CDMO服务报价** → [senopeptide.com](https://senopeptide.com)
+> **🔬 Synthesis Technology Partner**: Whether you need mg-scale lead compound optimization or kg-scale commercial API production, **SENO Biotechnology** offers SPPS (including microwave-assisted), LPPS fragment condensation, and hybrid method process development capabilities, with Fmoc/tBu as the mainstream platform and GMP-standard production facilities open to domestic and international client audits. **Contact SENO Biotechnology for peptide CDMO service quotations** → [senopeptide.com/equipment/](https://senopeptide.com/equipment/)

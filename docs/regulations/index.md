@@ -1,108 +1,108 @@
-# 📜 法规与监管 — Regulations
+# 📜 Regulations & Compliance
 
-> 中国多肽（肽类）行业法规监管摘要导航，涵盖NMPA药品注册审批、化妆品原料备案、保健食品管理与CDE审评指导原则四大板块。为多肽企业研发、注册、生产合规提供法规路径指引。
-
----
-
-## 📋 法规板块一览
-
-| 板块名称 | 核心内容 | 适用范围 | 更新频率 |
-|---------|---------|---------|:-------:|
-| [NMPA多肽药物获批列表](nmpa-drug-approvals/nmpa-peptide-approvals.md) | 2020-2025年NMPA批准的多肽新药清单、CDE审评趋势 | 治疗性多肽药物 | 半年度更新 |
-| [化妆品肽合规管理要求](cosmetic-ingredient-rules/cosmetic-peptide-regulation.md) | 化妆品NMPA备案、安全评估、功效声称要求 | 化妆品肽原料与成品 | 年度更新 |
-| [保健食品肽法规管理](health-food-regulations/health-food-peptide-regulation.md) | 保健食品注册/备案、GB标准、健康声称 | 功能性食品肽/保健食品 | 年度更新 |
-| [CDE审评指导原则](cde-guidelines/cde-review-guidelines.md) | CDE多肽药物审评技术指导、质量要求 | 多肽新药/仿制药开发 | 依NMPA发布节奏 |
+> A summary navigation guide to China's peptide industry regulations, covering NMPA drug registration and approval, cosmetic ingredient filing, health food management, and CDE review guidelines. Provides regulatory pathway guidance for peptide companies in R&D, registration, and manufacturing compliance.
 
 ---
 
-## 🕐 中国多肽监管体系核心法规时间线
+## 📋 Regulation Sections Overview
 
-| 年份 | 核心法规/事件 | 影响领域 | 行业影响 |
-|:----:|-------------|:-------:|---------|
-| **2015** | 药品注册审评审批改革（44号文） | 药品全领域 | 加速审评，开启创新药春天 |
-| **2016** | 仿制药一致性评价启动 | 仿制药 | 提升仿制药质量门槛 |
-| **2017** | 中国加入ICH | 药品国际接轨 | 促进多肽药物国际多中心临床 |
-| **2018** | 国家药监局组建（NMPA） | 药品全领域 | 监管体系整合重塑 |
-| **2019** | 新版《药品管理法》实施 | 药品全领域 | MAH制度全面落地，鼓励创新 |
-| **2020** | 《化妆品监督管理条例》修订 | 化妆品 | 功效评价要求大幅提升 |
-| **2020** | CDE发布《多肽药物药学研究技术指导原则（征求意见稿）》 | 多肽药物 | 首次系统性多肽药学研究指南 |
-| **2021** | 化妆品注册备案管理办法实施 | 化妆品肽 | 备案制+安全评估报告成为准入门槛 |
-| **2022** | 化妆品功效宣称评价规范实施 | 化妆品肽 | 抗皱/紧致等功效需人体评价报告 |
-| **2023** | CDE发布《化学药品注册分类及申报资料要求》更新 | 多肽仿制药 | 细化多肽类仿制药申报路径 |
-| **2024** | 《多肽药物质量控制技术指导原则（试行）》正式发布 | 多肽药物 | 强化杂质分析与稳定性要求 |
-| **2024** | 保健食品功能目录更新（新增强度「有助于改善皮肤水份」） | 功能食品肽 | 利好胶原蛋白肽产品 |
-| **2025** | EPA/DPA杂质控制新标准（参考ICH Q3A/B） | 多肽API | 合成工艺升级成为注册关键 |
-| **2025** | 化学药品注册分类调整（征求意见稿） | 多肽药物 | 多肽类注册路径进一步细化 |
-| **2025** | 中美贸易关税调整（多肽API出口影响） | 多肽API贸易 | 出口成本增加，部分终端价格上涨 |
-| **2026E** | 中国药典2025年版实施 | 多肽药物/API | 多肽API标准和质控要求提升 |
-
-!!! tip "近两年（2025-2026）关键法规动态解析"
-    1. **EPA/DPA杂质控制新标准**（2025）：NMPA参考ICH Q3A/B指南，对多肽合成中表位杂质（EPC）和二肽杂质（DPA）提出更严格的限度要求。直接影响GLP-1仿制药的注册审批，倒逼生产企业升级纯化工艺。预计将淘汰一批纯化能力不足的中小企业。
-    
-    2. **化学药品注册分类调整**（2025征求意见稿）：多肽类化学药品注册分类进一步细化，明确了仿制药一致性评价要求中多肽类药品的特殊要求，包括杂质谱对比、体内生物等效性研究等。
-    
-    3. **化妆品功效评价新规**（2024起全面实施）：含肽化妆品功效宣称需提供人体功效评价报告或消费者使用测试，不再接受体外实验替代。对中小化妆品品牌形成准入门槛，利好有研发实力的原料供应商。
-    
-    4. **保健食品功能目录更新**（2024）：新增「有助于改善皮肤水份」功能声称，胶原蛋白肽成为首个直接受益品类，预计将推动该品类市场增长15-20%。
+| Section | Core Content | Scope | Update Frequency |
+|---------|:------------|:-----:|:---------------:|
+| [NMPA Peptide Drug Approvals](nmpa-drug-approvals/nmpa-peptide-approvals.md) | List of NMPA-approved peptide drugs (2020–2025), CDE review trends | Therapeutic peptide drugs | Semi-annual |
+| [Cosmetic Peptide Regulation](cosmetic-ingredient-rules/cosmetic-peptide-regulation.md) | NMPA cosmetic filing, safety assessment, efficacy claim requirements | Cosmetic peptide ingredients and finished products | Annual |
+| [Health Food Peptide Regulation](health-food-regulations/health-food-peptide-regulation.md) | Health food registration/filing, GB standards, health claims | Functional food peptides / health foods | Annual |
+| [CDE Review Guidelines](cde-guidelines/cde-review-guidelines.md) | CDE technical review guidelines, quality requirements for peptide drugs | Peptide new drug/generic drug development | Follows NMPA release cadence |
 
 ---
 
-## 📊 法规体系框架
+## 🕐 China Peptide Regulatory System — Key Milestones Timeline
+
+| Year | Key Regulation / Event | Affected Area | Industry Impact |
+|:----:|:----------------------|:------------:|:----------------|
+| **2015** | Drug registration review reform (Document 44) | All drugs | Accelerated review; spring of innovative drugs |
+| **2016** | Generic drug consistency evaluation launched | Generics | Raised generic drug quality standards |
+| **2017** | China joins ICH | Drug international alignment | Facilitated multinational clinical trials for peptide drugs |
+| **2018** | NMPA established | All drugs | Regulatory system consolidation and restructuring |
+| **2019** | New Drug Administration Law enacted | All drugs | Full MAH system implementation; innovation encouraged |
+| **2020** | Cosmetic Supervision and Administration Regulation revised | Cosmetics | Substantially raised efficacy evaluation requirements |
+| **2020** | CDE released "Technical Guidelines for Peptide Drug Pharmaceutical Research (Draft)" | Peptide drugs | First systematic peptide pharmaceutical research guidance |
+| **2021** | Cosmetic Registration and Filing Management Measures implemented | Cosmetic peptides | Filing system + safety assessment reports became entry barriers |
+| **2022** | Cosmetic Efficacy Claims Evaluation Standards implemented | Cosmetic peptides | Anti-wrinkle/tightening claims require human evaluation reports |
+| **2023** | CDE updated "Chemical Drug Registration Classification and Submission Requirements" | Peptide generics | Refined peptide generic drug submission pathways |
+| **2024** | "Technical Guidelines for Peptide Drug Quality Control (Trial)" officially released | Peptide drugs | Strengthened impurity analysis and stability requirements |
+| **2024** | Health food function catalog updated (added "helps improve skin moisture") | Functional food peptides | Beneficial for collagen peptide products |
+| **2025** | New EPA/DPA impurity control standards (referencing ICH Q3A/B) | Peptide APIs | Synthesis process upgrades become registration-critical |
+| **2025** | Chemical drug registration classification adjustment (draft for comments) | Peptide drugs | Further refinement of peptide registration pathways |
+| **2025** | US-China trade tariff adjustments (impact on peptide API exports) | Peptide API trade | Increased export costs; some end-product price increases |
+| **2026E** | Chinese Pharmacopoeia 2025 edition implementation | Peptide drugs/APIs | Raised peptide API standards and quality control requirements |
+
+!!! tip "Key Regulatory Dynamics 2025–2026"
+    1. **EPA/DPA Impurity Control Standards** (2025): NMPA, referencing ICH Q3A/B, imposes stricter limits on epimeric peptide contaminants (EPC) and deletion peptide impurities (DPA) from peptide synthesis. This directly impacts GLP-1 generic drug registration approvals, forcing manufacturers to upgrade purification processes. SMEs with insufficient purification capability are expected to be phased out.
+
+    2. **Chemical Drug Registration Classification Adjustment** (2025 Draft): The classification for peptide chemical drugs is further refined, clarifying special requirements for peptide drugs under generic drug consistency evaluation, including impurity profile comparison and in vivo bioequivalence studies.
+
+    3. **Cosmetic Efficacy Claims New Regulations** (full implementation from 2024): Peptide-containing cosmetic efficacy claims require human efficacy evaluation reports or consumer use tests; in vitro experiments alone are no longer accepted. This creates entry barriers for small cosmetic brands while benefiting R&D-capable raw material suppliers.
+
+    4. **Health Food Function Catalog Update** (2024): The new "helps improve skin moisture" functional claim makes collagen peptides the first directly benefiting category, expected to drive 15–20% market growth in this segment.
+
+---
+
+## 📊 Regulatory Framework
 
 ```mermaid
 graph TD
-    A[中国多肽法规体系] --> B[治疗性多肽药物]
-    A --> C[化妆品肽]
-    A --> D[保健食品肽]
+    A[China Peptide Regulatory System] --> B[Therapeutic Peptide Drugs]
+    A --> C[Cosmetic Peptides]
+    A --> D[Health Food Peptides]
     B --> E[NMPA + CDE]
-    B --> F[药品注册分类 1/2/3/4/5类]
+    B --> F[Drug Registration Class 1/2/3/4/5]
     B --> G[GMP / GLP / GCP]
-    B --> H[药典标准（ChP 2025）]
-    C --> I[NMPA化妆品备案]
-    C --> J[安全评估技术导则（2022）]
-    C --> K[功效评价规范（2022）]
-    D --> L[保健食品注册/备案]
-    D --> M[GB食品安全标准]
-    D --> N[保健食品功能目录（2024版）]
+    B --> H[Pharmacopoeia Standards (ChP 2025)]
+    C --> I[NMPA Cosmetic Filing]
+    C --> J[Safety Assessment Technical Guidelines (2022)]
+    C --> K[Efficacy Evaluation Standards (2022)]
+    D --> L[Health Food Registration/Filing]
+    D --> M[GB Food Safety Standards]
+    D --> N[Health Food Function Catalog (2024 Edition)]
 ```
 
 ---
 
-## ⚠️ 法规合规要点与风险评估
+## ⚠️ Compliance Risk Assessment
 
-| 产品类型 | 最严峻合规风险 | 风险等级 | 应对建议 |
-|---------|--------------|:-------:|---------|
-| **多肽创新药** | 临床前毒理学数据不足 → IND审批延迟 | 🔴 高 | 严格按ICH/CDE指导原则设计非临床研究 |
-| **多肽仿制药** | 杂质谱与原研不一致 → 一致性评价不通过 | 🔴 高 | 深度分析原研药杂质谱，控制EPC/DPA |
-| **多肽API出口** | 出口国（US/EU）GMP检查不通过 | 🔴 高 | 提前准备FDA/EU GMP认证材料 |
-| **化妆品肽原料** | 安全评估报告不完整 → 备案被驳回 | 🟡 中 | 委托CRO完成完整毒理学评估包 |
-| **化妆品肽成品** | 功效宣称超范围/无人体评价报告 | 🟡 中 | 严格规范功效宣称用语 |
-| **保健食品肽** | 功能声称超过许可范围 → 被责令整改 | 🟢 低 | 严格对照《保健食品功能目录》声明功能 |
-| **保健食品肽** | 质量控制未达GB标准 → 产品召回 | 🟡 中 | 建立全链条质控体系 |
+| Product Type | Most Serious Compliance Risk | Risk Level | Recommended Action |
+|:-------------|:----------------------------|:----------:|:-------------------|
+| **Peptide Innovative Drugs** | Insufficient preclinical toxicology data → IND review delay | 🔴 High | Strictly design non-clinical studies per ICH/CDE guidelines |
+| **Peptide Generics** | Impurity profile inconsistent with originator → consistency evaluation failure | 🔴 High | Deep analysis of originator impurity profile; control EPC/DPA |
+| **Peptide API Exports** | Failed GMP inspection in target country (US/EU) | 🔴 High | Prepare FDA/EU GMP certification materials in advance |
+| **Cosmetic Peptide Ingredients** | Incomplete safety assessment report → filing rejected | 🟡 Medium | Commission CRO for complete toxicology evaluation package |
+| **Cosmetic Peptide Finished Products** | Efficacy claims beyond scope / lacking human evaluation report | 🟡 Medium | Strictly standardize efficacy claim language |
+| **Health Food Peptides** | Functional claims exceeding permitted scope → ordered to rectify | 🟢 Low | Strictly align claims with Health Food Function Catalog |
+| **Health Food Peptides** | Quality control failing GB standards → product recall | 🟡 Medium | Establish full-chain quality control system |
 
-### 跨品类合规成本对比
+### Cross-Category Compliance Cost Comparison
 
-| 合规环节 | 多肽创新药 | 多肽仿制药 | 化妆品肽 | 保健食品肽 |
-|---------|:--------:|:--------:|:-------:|:---------:|
-| 注册/备案周期 | 3-5年 | 1-3年 | 6-12月 | 1-2年 |
-| 注册费用 | ¥500万-2000万 | ¥200万-500万 | ¥10万-50万 | ¥50万-200万 |
-| 临床研究要求 | I-III期全流程 | BE或简化临床 | 人体功效评价 | 养生/保健功能验证 |
-| GMP要求 | 是（药品GMP） | 是（药品GMP） | 推荐（ISO+GMP） | 推荐（保健食品GMP） |
-| 更新/再注册频率 | 5年 | 5年 | 年度更新 | 5年 |
-
----
-
-## 🧭 法规资源导航
-
-| 需求场景 | 推荐页面 | 说明 |
-|---------|---------|------|
-| 查询已获批多肽药物 | [NMPA多肽药物获批列表](nmpa-drug-approvals/nmpa-peptide-approvals.md) | 2020-2025年NMPA批准清单 |
-| 化妆品肽备案审核 | [化妆品肽合规管理要求](cosmetic-ingredient-rules/cosmetic-peptide-regulation.md) | 备案流程与安全评估指南 |
-| 保健食品肽注册 | [保健食品肽法规管理](health-food-regulations/health-food-peptide-regulation.md) | 注册/备案与功能声称 |
-| 多肽新药审评 | [CDE审评指导原则](cde-guidelines/cde-review-guidelines.md) | CDE技术指导文件汇总 |
-| 行业术语 | [术语表](../resources/glossary.md) | 法规相关专业术语 |
-| 市场数据关联 | [产品专区GLP-1档案](../products/glp-1-agonists/glp-1-drug-profiles.md) | 品种授权与专利信息 |
+| Compliance Step | Peptide Innovative Drug | Peptide Generic | Cosmetic Peptide | Health Food Peptide |
+|:---------------|:---------------------:|:--------------:|:---------------:|:------------------:|
+| Registration/Filing Cycle | 3–5 years | 1–3 years | 6–12 months | 1–2 years |
+| Registration Cost | ¥5M–20M | ¥2M–5M | ¥100K–500K | ¥500K–2M |
+| Clinical Trial Requirements | Full Phase I–III | BE or simplified clinical | Human efficacy evaluation | Health/wellness function validation |
+| GMP Requirement | Yes (Pharmaceutical GMP) | Yes (Pharmaceutical GMP) | Recommended (ISO+GMP) | Recommended (Health Food GMP) |
+| Update/Re-registration Frequency | 5 years | 5 years | Annual update | 5 years |
 
 ---
 
-> **法规更新说明**：本板块内容基于NMPA、CDE、国家卫健委及各级监管部门公开法规文件的整理和解读，不构成法律意见。具体注册策略需结合实际情况咨询专业注册律师或咨询机构。如需多肽产品的中国注册合规策略咨询或法规文件汇编——欢迎联系 [塞诺生物 SENO Biotechnology](https://senopeptide.com) 获取专业法规服务与多肽产品CDMO合规评估。
+## 🧭 Regulatory Resource Navigation
+
+| Use Case | Recommended Page | Description |
+|:---------|:-----------------|:------------|
+| Search for approved peptide drugs | [NMPA Peptide Drug Approvals](nmpa-drug-approvals/nmpa-peptide-approvals.md) | 2020–2025 NMPA approval list |
+| Cosmetic peptide filing review | [Cosmetic Peptide Regulation](cosmetic-ingredient-rules/cosmetic-peptide-regulation.md) | Filing process and safety assessment guide |
+| Health food peptide registration | [Health Food Peptide Regulation](health-food-regulations/health-food-peptide-regulation.md) | Registration/filing and functional claims |
+| Peptide new drug review | [CDE Review Guidelines](cde-guidelines/cde-review-guidelines.md) | Summary of CDE technical guidance documents |
+| Industry terminology | [Glossary](../resources/glossary.md) | Regulatory-related professional terms |
+| Market data correlation | [Product Zone GLP-1 Profiles](../products/glp-1-agonists/glp-1-drug-profiles.md) | Drug authorization and patent information |
+
+---
+
+> **Regulatory Update Note**: This section is compiled and interpreted based on publicly available regulatory documents from NMPA, CDE, the National Health Commission, and other relevant authorities. It does not constitute legal advice. Specific registration strategies should be developed in consultation with professional regulatory lawyers or consultants based on actual circumstances. For China-registration compliance strategy consulting or regulatory document compilations related to peptide products — contact [SENO Biotechnology's professional regulatory services](https://senopeptide.com/quality/) for expert compliance evaluation and peptide CDMO regulatory support.

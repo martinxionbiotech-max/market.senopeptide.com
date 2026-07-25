@@ -1,140 +1,140 @@
-# 🌍 全球多肽市场总览（2024-2030）
+# 🌍 Global Peptide Market Overview (2024-2030)
 
-> **报告编号**：MKI-GM-2026-001 | **发布日期**：2026年7月  
-> **数据截止**：2026年Q2 | **覆盖范围**：全球多肽药物、美容肽、食品肽市场
-
----
-
-## 一、市场规模与增长轨迹
-
-全球多肽市场在过去五年保持稳定高速增长，2024年市场规模突破 **$45B**，其中GLP-1类药物贡献了主要增量。预计到2030年市场规模将达 **$78B**，2024-2030年CAGR约为 **9.5%**。
-
-### 1.1 全球多肽市场历年规模
-
-| 年份 | 市场规模（$B） | 同比增长率 | 备注 |
-|------|---------------|-----------|------|
-| 2020 | $32.4 | — | COVID-19影响部分临床进度 |
-| 2021 | $34.8 | +7.4% | GLP-1处方量恢复增长 |
-| 2022 | $37.6 | +8.0% | 司美格鲁肽放量加速 |
-| 2023 | $41.5 | +10.4% | 替尔泊肽获批肥胖适应证 |
-| 2024 | $45.2 | +8.9% | 口服司美格鲁肽快速增长 |
-| 2025E | $49.8 | +10.2% | 玛仕度肽中国获批预期 |
-| 2026E | $55.0 | +10.4% | 多靶点激动剂密集上市 |
-| 2028E | $65.0 | — | GLP-1仿制药入场 |
-| 2030E | $78.0 | — | 口服制剂占治疗性多肽30% |
-
-!!! tip "市场拐点判断"
-    2025-2027年将出现"GLP-1仿制药上市 + 多靶点新药密集获批"双重拐点，市场增速有望短暂突破 **12%**。2030年之后增速将回落至 **6-8%**。
+> **Report ID**: MKI-GM-2026-001 | **Release Date**: July 2026  
+> **Data Cutoff**: 2026 Q2 | **Coverage**: Global peptide drugs, cosmetic peptides, food peptide market
 
 ---
 
-## 二、终端应用细分
+## 1. Market Size and Growth Trajectory
 
-### 2.1 多肽市场终端应用构成（2024）
+The global peptide market has maintained steady high growth over the past five years, surpassing **$45B** in 2024, with GLP-1 drugs contributing the majority of incremental growth. The market is expected to reach **$78B** by 2030, with a 2024-2030 CAGR of approximately **9.5%**.
 
-| 终端类别 | 市场规模（$B） | 占比 | 主力产品 | 增速（YoY） |
-|----------|---------------|------|----------|-------------|
-| 治疗性多肽药物 | $35.3 | 78% | GLP-1类、抗肿瘤肽、抗菌肽 | +10.2% |
-| 化妆品肽 | $5.4 | 12% | 铜肽、乙酰基六肽-8、棕榈酰五肽 | +14.5% |
-| 功能性食品肽 | $4.5 | 10% | 胶原蛋白肽、大豆肽、玉米肽 | +8.3% |
+### 1.1 Global Peptide Market Historical Size
 
-### 2.2 治疗性多肽细分（$35.3B 细分结构）
+| Year | Market Size ($B) | YoY Growth | Notes |
+|------|-----------------|------------|-------|
+| 2020 | $32.4 | — | COVID-19 impacted some clinical timelines |
+| 2021 | $34.8 | +7.4% | GLP-1 prescription volume resumed growth |
+| 2022 | $37.6 | +8.0% | Semaglutide volume accelerated |
+| 2023 | $41.5 | +10.4% | Tirzepatide approved for obesity indication |
+| 2024 | $45.2 | +8.9% | Oral semaglutide rapid growth |
+| 2025E | $49.8 | +10.2% | Mazdutide expected China approval |
+| 2026E | $55.0 | +10.4% | Multi-target agonists launching intensively |
+| 2028E | $65.0 | — | GLP-1 generics entering market |
+| 2030E | $78.0 | — | Oral formulations account for 30% of therapeutic peptides |
 
-| 细分领域 | 市场规模（$B） | 占治疗性多肽比 | 代表性产品 |
-|----------|---------------|---------------|-----------|
-| GLP-1受体激动剂 | $24.9 | 70.5% | 司美格鲁肽、替尔泊肽、度拉糖肽 |
-| 抗肿瘤多肽 | $3.8 | 10.8% | 亮丙瑞林、戈舍瑞林、PDC类药物 |
-| 抗菌/抗病毒肽 | $1.5 | 4.2% | 多黏菌素、达托霉素 |
-| 其他代谢类多肽 | $3.2 | 9.1% | 胰岛素类似物、PTH类似物 |
-| 其他（含罕见病） | $1.9 | 5.4% | 生长抑素类似物、GnRH拮抗剂 |
-
----
-
-## 三、区域市场分析
-
-### 3.1 区域市场份额及增长特征
-
-| 区域 | 2024市场份额 | 2030E市场份额 | CAGR（24-30） | 核心特征 |
-|------|-------------|--------------|-------------|----------|
-| 北美 | 45% | 42% | 8.5% | 创新药主力市场，GLP-1渗透率最高 |
-| 欧洲 | 25% | 23% | 7.8% | 仿制药竞争激烈，监管标准最高 |
-| 亚太 | 22% | 26% | 11.5% | 中国API产能+日本创新+印度仿制 |
-| 中东/非洲 | 4% | 5% | 12.0% | 新兴仿制药市场增长快 |
-| 拉美 | 4% | 4% | 9.0% | GLP-1仿制药潜在市场 |
-
-### 3.2 关键区域市场特征
-
-**北美市场（2024: ~$20.3B）**
-- 美国占北美市场90%以上
-- 司美格鲁肽（Ozempic + Wegovy + Rybelsus）2024年合计销售额 **$212亿**
-- 替尔泊肽（Mounjaro + Zepbound）2024年销售额 **$115亿**
-- 肥胖药物处方量年增速超 **40%**
-
-**欧洲市场（2024: ~$11.3B）**
-- 德国、英国、法国为前三大市场
-- 欧洲药品管理局（EMA）对多肽仿制药审批加速
-- 2026-2027年GLP-1生物类似药将密集进入欧洲市场
-
-**中国市场（2024: ~$5.4B / ¥38B）**
-- 中国治疗性多肽药物市场规模约 **¥38B**（2024年）
-- API出口金额 **$1.8B**，全球占比 **38%**
-- 国产GLP-1药物（信达玛仕度肽、恒瑞诺利糖肽）预计2025-2026年获批
+!!! tip "Market Inflection Point Assessment"
+    2025-2027 will see a dual inflection point of "GLP-1 generic drug launches + multi-target new drug intensive approvals," with market growth potentially briefly exceeding **12%**. Post-2030, growth will moderate to **6-8%**.
 
 ---
 
-## 四、增长驱动因素分析
+## 2. End-Use Application Segmentation
 
-### 4.1 GLP-1市场爆发（核心驱动力）
+### 2.1 Peptide Market End-Use Composition (2024)
 
-GLP-1受体激动剂是多肽市场增长的最核心驱动力：
+| End-Use Category | Market Size ($B) | Share | Leading Products | Growth (YoY) |
+|------------------|-----------------|-------|-----------------|--------------|
+| Therapeutic Peptide Drugs | $35.3 | 78% | GLP-1 class, anti-tumor peptides, antimicrobial peptides | +10.2% |
+| Cosmetic Peptides | $5.4 | 12% | Copper peptide, Acetyl Hexapeptide-8, Palmitoyl Pentapeptide | +14.5% |
+| Functional Food Peptides | $4.5 | 10% | Collagen peptides, soy peptides, corn peptides | +8.3% |
 
-| 因素 | 影响程度 | 说明 |
-|------|---------|------|
-| 适应证扩展 | ★★★★★ | T2D →肥胖→CVD→MASH→CKD→AD，市场空间持续扩大 |
-| 口服制剂突破 | ★★★★☆ | 口服司美格鲁肽2024销售$28.6B，推动口服多肽研发 |
-| 多靶点创新 | ★★★★☆ | GIP/GLP-1双靶、GCG/GLP-1双靶、三靶点新药 |
-| 中国需求爆发 | ★★★★☆ | 中国肥胖人口超1.8亿，GLP-1处方量年增50%+ |
+### 2.2 Therapeutic Peptide Breakdown ($35.3B Detail)
 
-### 4.2 其他驱动因素
-
-- **人口老龄化**：全球65岁以上人口占比从2020年9.3%升至2030年11.7%，慢性病用药需求刚性增长
-- **R&D投入增加**：全球多肽药物研发管线从2020年约 **1,200条** 增至2024年 **2,100条**
-- **合成技术创新**：固相合成（SPPS）效率提升10倍以上，液相合成（LPPS）连续化生产降低成本
-- **CDMO能力提升**：全球多肽CDMO市场规模2024年达 **$3.2B**，中国CDMO占比提升至 **32%**
-
----
-
-## 五、竞争格局概览
-
-### 5.1 市场集中度（2024）
-
-| 排名 | 企业 | 多肽业务收入（$B） | 市场份额 | 核心产品 |
-|------|------|-------------------|---------|----------|
-| 1 | Novo Nordisk | $26.0 | 57.5% | 司美格鲁肽系列 |
-| 2 | Eli Lilly | $13.5 | 29.9% | 替尔泊肽、度拉糖肽 |
-| 3 | Pfizer | $1.2 | 2.7% | 多种创新肽 |
-| 4 | AstraZeneca | $0.9 | 2.0% | 内分泌类多肽 |
-| 5 | 其他(含中国CDMO) | $3.6 | 7.9% | — |
-
-!!! warning "集中度风险"
-    诺和诺德与礼来合计占 **87.4%** 的多肽药物市场，这种高度集中度在GLP-1专利到期后预计将逐步下降。到2030年，两家巨头合计份额预计降至 **60-65%**。
+| Sub-Segment | Market Size ($B) | Share of Therapeutic | Representative Products |
+|-------------|-----------------|--------------------|----------------------|
+| GLP-1 Receptor Agonists | $24.9 | 70.5% | Semaglutide, Tirzepatide, Dulaglutide |
+| Anti-Tumor Peptides | $3.8 | 10.8% | Leuprolide, Goserelin, PDC drugs |
+| Antimicrobial/Antiviral Peptides | $1.5 | 4.2% | Polymyxins, Daptomycin |
+| Other Metabolic Peptides | $3.2 | 9.1% | Insulin analogs, PTH analogs |
+| Other (including rare disease) | $1.9 | 5.4% | Somatostatin analogs, GnRH antagonists |
 
 ---
 
-## 六、未来趋势与展望（2025-2030）
+## 3. Regional Market Analysis
 
-### 6.1 关键趋势
+### 3.1 Regional Market Share and Growth Characteristics
 
-1. **口服多肽革命**：口服GLP-1药物2026年市场规模预计达 **$35B+**，2030年口服制剂将占治疗性多肽的 **30%**
-2. **多靶点时代**：GIP/GLP-1/GCG三靶点激动剂（如Retatrutide）有望成为新一代重磅炸弹
-3. **仿制药浪潮**：2026-2028年全球GLP-1仿制药密集上市，价格降幅 **30-50%**，市场以量换价
-4. **中国创新出海**：信达生物、恒瑞医药等中国企业的多肽创新药有望进入全球市场
-5. **智能化生产**：AI驱动的多肽序列设计和连续流动合成技术将显著降低生产成本
+| Region | 2024 Market Share | 2030E Market Share | CAGR (24-30) | Core Characteristics |
+|--------|-----------------|-------------------|-------------|---------------------|
+| North America | 45% | 42% | 8.5% | Primary innovative drug market, highest GLP-1 penetration |
+| Europe | 25% | 23% | 7.8% | Intense generic competition, highest regulatory standards |
+| Asia-Pacific | 22% | 26% | 11.5% | China API capacity + Japan innovation + India generics |
+| Middle East/Africa | 4% | 5% | 12.0% | Fast-growing emerging generic market |
+| Latin America | 4% | 4% | 9.0% | Potential GLP-1 generic market |
 
-### 6.2 市场规模预测
+### 3.2 Key Regional Market Characteristics
 
-| 年度 | 全球市场（$B） | GLP-1占比 | 中国占比 | 中国CDMO全球份额 |
-|------|---------------|-----------|---------|-----------------|
+**North America (2024: ~$20.3B)**
+- US accounts for over 90% of North America
+- Semaglutide (Ozempic + Wegovy + Rybelsus) combined sales of **$21.2B** in 2024
+- Tirzepatide (Mounjaro + Zepbound) sales of **$11.5B** in 2024
+- Obesity drug prescription volume growing over **40%** annually
+
+**Europe (2024: ~$11.3B)**
+- Germany, UK, France are the top three markets
+- EMA accelerating peptide generic drug approvals
+- 2026-2027 GLP-1 biosimilars expected to enter European market intensively
+
+**China Market (2024: ~$5.4B / ¥38B)**
+- China therapeutic peptide drug market size approximately **¥38B** (2024)
+- API exports **$1.8B**, global share **38%**
+- Domestic GLP-1 drugs (Innovent Mazdutide, Hengrui Noliglipin) expected to be approved in 2025-2026
+
+---
+
+## 4. Growth Driver Analysis
+
+### 4.1 GLP-1 Market Explosion (Core Driver)
+
+GLP-1 receptor agonists are the most important growth driver of the peptide market:
+
+| Factor | Impact Level | Description |
+|--------|-------------|-------------|
+| Indication Expansion | ★★★★★ | T2D → Obesity → CVD → MASH → CKD → AD, market space continuously expanding |
+| Oral Formulation Breakthrough | ★★★★☆ | Oral semaglutide 2024 sales $2.86B, driving oral peptide R&D |
+| Multi-Target Innovation | ★★★★☆ | GIP/GLP-1 dual-target, GCG/GLP-1 dual-target, triple-target new drugs |
+| China Demand Explosion | ★★★★☆ | China obese population exceeds 180 million, GLP-1 prescriptions growing 50%+ annually |
+
+### 4.2 Other Growth Drivers
+
+- **Population Aging**: Global 65+ population share rising from 9.3% in 2020 to 11.7% by 2030, driving rigid demand for chronic disease medications
+- **Increased R&D Investment**: Global peptide drug R&D pipeline grew from approximately **1,200** in 2020 to **2,100** in 2024
+- **Synthesis Technology Innovation**: Solid-phase synthesis (SPPS) efficiency improved 10x, liquid-phase synthesis (LPPS) continuous production reducing costs
+- **CDMO Capability Enhancement**: Global peptide CDMO market reached **$3.2B** in 2024, China CDMO share rising to **32%**
+
+---
+
+## 5. Competitive Landscape Overview
+
+### 5.1 Market Concentration (2024)
+
+| Rank | Company | Peptide Revenue ($B) | Market Share | Core Products |
+|------|---------|--------------------|-------------|---------------|
+| 1 | Novo Nordisk | $26.0 | 57.5% | Semaglutide series |
+| 2 | Eli Lilly | $13.5 | 29.9% | Tirzepatide, Dulaglutide |
+| 3 | Pfizer | $1.2 | 2.7% | Various innovative peptides |
+| 4 | AstraZeneca | $0.9 | 2.0% | Endocrine peptides |
+| 5 | Others (incl. China CDMO) | $3.6 | 7.9% | — |
+
+!!! warning "Concentration Risk"
+    Novo Nordisk and Eli Lilly together account for **87.4%** of the peptide drug market. This high concentration is expected to gradually decrease after GLP-1 patent expirations. By 2030, the combined share of the two giants is expected to decline to **60-65%**.
+
+---
+
+## 6. Future Trends and Outlook (2025-2030)
+
+### 6.1 Key Trends
+
+1. **Oral Peptide Revolution**: Oral GLP-1 drug market expected to reach **$35B+** by 2026, oral formulations to account for **30%** of therapeutic peptides by 2030
+2. **Multi-Target Era**: GIP/GLP-1/GCG triple agonists (e.g., Retatrutide) expected to become next-generation blockbusters
+3. **Generic Drug Wave**: 2026-2028 global GLP-1 generic drugs launching intensively, price decline **30-50%**, market shifting to volume-for-value
+4. **Chinese Innovation Going Global**: Innovative peptide drugs from Chinese companies (Innovent, Hengrui) expected to enter global markets
+5. **Intelligent Manufacturing**: AI-driven peptide sequence design and continuous flow synthesis technology will significantly reduce production costs
+
+### 6.2 Market Size Forecast
+
+| Year | Global Market ($B) | GLP-1 Share | China Share | China CDMO Global Share |
+|------|-------------------|------------|------------|------------------------|
 | 2024 | $45.2 | 55% | 12% | 32% |
 | 2025E | $49.8 | 58% | 13% | 35% |
 | 2026E | $55.0 | 60% | 14% | 38% |
@@ -143,13 +143,13 @@ GLP-1受体激动剂是多肽市场增长的最核心驱动力：
 
 ---
 
-## 结论
+## Conclusion
 
-全球多肽市场正处于由GLP-1驱动的超级增长周期中。2024-2030年将经历"创新药爆发→仿制药入场→多方竞争"的完整周期演变。中国市场受益于API产能优势和CDMO服务能力提升，在全球多肽产业链中的地位将持续增强。对于行业参与者而言，把握GLP-1产业链机遇、布局多靶点创新药、以及构建差异化CDMO服务能力将是未来5年的核心战略方向。
+The global peptide market is in a super-growth cycle driven by GLP-1. The period 2024-2030 will see a complete cycle evolution of "innovative drug explosion → generics entering → multi-player competition." Benefiting from API capacity advantages and CDMO service capability improvements, China's position in the global peptide industry chain will continue to strengthen. For industry participants, capturing GLP-1 industry chain opportunities, deploying multi-target innovative drugs, and building differentiated CDMO service capabilities will be the core strategic directions for the next five years.
 
 ---
 
-!!! info "数据来源与免责"
-    本报告数据综合自 Frost & Sullivan、Grand View Research、Evaluate Pharma、各公司年报、中国医药工业信息中心及药智网等公开渠道。市场估算数据存在统计口径差异，仅供参考。
+!!! info "Data Sources and Disclaimer"
+    This report compiles data from Frost & Sullivan, Grand View Research, Evaluate Pharma, company annual reports, the China Pharmaceutical Industry Information Center, and Yaozhi.com among other public channels. Market estimate data may have statistical methodology differences and is for reference only.
 
-    **塞诺生物 — 专业多肽原料药与CDMO服务商**。如需司美格鲁肽、替尔泊肽、美容肽等原料药报价，或定制合成CDMO服务，请访问 [https://senopeptide.com](https://senopeptide.com) 获取详细信息。
+    **SENO Biotechnology — Professional Peptide API and CDMO Service Provider**. For semaglutide, tirzepatide, cosmetic peptide API pricing, or custom synthesis CDMO services, please visit [SENO Biotechnology Manufacturing Capabilities](https://senopeptide.com/about/manufacturing-capabilities/) for detailed information.

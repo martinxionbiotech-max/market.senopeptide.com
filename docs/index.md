@@ -1,164 +1,164 @@
-# 🏠 多肽行业市场情报 — market.senopeptide.com
+# 🏠 Peptide Industry Market Intelligence — market.senopeptide.com
 
-> **V12 Enterprise Knowledge Authority Engine** · 多肽（肽类）行业市场报告、行情数据、政策法规、产品分析与技术前沿资料库
-> 数据来源：SENO Biotechnology 行业情报研究院 · 更新截止：2026年7月
+> **Enterprise Knowledge Authority Engine** · Market reports, data, policies, product analysis, and technology resources for the peptide industry
+> Data Source: SENO Biotechnology Industry Intelligence Research · Updated: July 2026
 
 ---
 
-## 📊 核心市场指标速览
+## 📊 Core Market Metrics at a Glance
 
 <div class="grid cards" markdown>
 
--   :material-chart-bar: **全球多肽市场规模**
+-   :material-chart-bar: **Global Peptide Market Size**
     **~$45.2B** (2024)
     CAGR **+8.5%** (2019-2024)
 
--   :material-trending-up: **GLP-1 药物市场占比**
+-   :material-trending-up: **GLP-1 Drug Market Share**
     **55%** (~$24.9B)
     YoY **+12.3%**
 
--   :material-city: **中国多肽 API 市场**
-    **¥128亿+**
+-   :material-city: **China Peptide API Market**
+    **¥12.8B+**
     YoY **+9.2%**
 
--   :material-syringe: **GLP-1 API 需求量**
-    **~12,000 kg/年**
+-   :material-syringe: **GLP-1 API Demand**
+    **~12,000 kg/yr**
     YoY **+35%**
 
 </div>
 
-!!! tip "2026年中期市场研判"
-    2024年全球多肽市场正式突破 **$45亿** 大关，GLP-1类药物（司美格鲁肽、替尔泊肽）贡献了超过一半的市场份额。中国市场增长尤为显著（+9.2% YoY），驱动因素包括GLP-1仿制药申报潮、美容肽消费升级以及CDMO产能释放。全球多肽CDMO产能利用率维持 **90%+** 高位运行，2025-2027年新建产能主要集中于长三角和瑞士地区。[查看完整全球市场报告 →](reports/global-market/global-peptide-market-overview.md)
+!!! tip "2026 Mid-Year Market Assessment"
+    The global peptide market officially surpassed **$45B** in 2024, with GLP-1 drugs (semaglutide, tirzepatide) contributing over half of the market share. China's market growth was particularly notable (+9.2% YoY), driven by the wave of GLP-1 generic drug filings, upgrading cosmetic peptide consumption, and CDMO capacity expansion. Global peptide CDMO capacity utilization remains above **90%**, with new capacity in 2025-2027 concentrated in the Yangtze River Delta and Switzerland. [View Full Global Market Report →](reports/global-market/global-peptide-market-overview.md)
 
 ---
 
-## 🏆 市场数据快报
+## 🏆 Market Data Snapshot
 
-| 指标 | 数值 | 同比/趋势 | 数据频率 | 来源 |
-|------|------|-----------|----------|------|
-| 全球多肽市场规模 (2024) | **~$45.2B** | +8.5% CAGR (2019-2024) | 年度 | Frost & Sullivan |
-| GLP-1药物全球销售额 (2024) | **~$24.9B** | +12.3% YoY | 半年度 | 诺和诺德/礼来财报 |
-| 中国多肽API市场规模 (2024) | **~¥12.8B** | +9.2% YoY | 年度 | 中国医药工业信息中心 |
-| 全球多肽CDMO市场规模 (2024) | **~$3.2B** | +10.5% CAGR | 年度 | 行业综合测算 |
-| 中国美容肽原料市场规模 (2024) | **~¥8.6B** | +14.5% YoY | 年度 | 化妆品行业白皮书 |
-| 全球GLP-1 API需求量 (2024) | **~12,000 kg** | +35% YoY | 季度 | 原料药出口数据 |
-| 中国多肽API出口总额 (2024) | **$1.82B** | +14.8% YoY | 年度 | 海关总署 |
-| 药明康德多肽CDMO收入 (2024) | **~¥45亿** | +55% YoY | 年度 | 公司年报 |
-| 诺泰生物GLP-1 API收入 (2024) | **~¥22亿** | +120% YoY | 年度 | 公司年报 |
-| 全球多肽研发管线总数 (2025 Q2) | **~420个** | +18% YoY | 季度 | Pharmaprojects |
+| Indicator | Value | YoY/Trend | Frequency | Source |
+|-----------|-------|-----------|-----------|--------|
+| Global Peptide Market Size (2024) | **~$45.2B** | +8.5% CAGR (2019-2024) | Annual | Frost & Sullivan |
+| GLP-1 Drug Global Sales (2024) | **~$24.9B** | +12.3% YoY | Semi-Annual | Novo Nordisk / Eli Lilly Earnings |
+| China Peptide API Market Size (2024) | **~¥12.8B** | +9.2% YoY | Annual | China Pharmaceutical Industry Information Center |
+| Global Peptide CDMO Market Size (2024) | **~$3.2B** | +10.5% CAGR | Annual | Industry Comprehensive Estimate |
+| China Cosmetic Peptide Raw Material Market (2024) | **~¥8.6B** | +14.5% YoY | Annual | Cosmetics Industry White Paper |
+| Global GLP-1 API Demand (2024) | **~12,000 kg** | +35% YoY | Quarterly | API Export Data |
+| China Peptide API Total Export (2024) | **$1.82B** | +14.8% YoY | Annual | General Administration of Customs |
+| WuXi AppTec Peptide CDMO Revenue (2024) | **~¥4.5B** | +55% YoY | Annual | Company Annual Report |
+| Sinopeptide GLP-1 API Revenue (2024) | **~¥2.2B** | +120% YoY | Annual | Company Annual Report |
+| Global Peptide R&D Pipeline Total (2025 Q2) | **~420** | +18% YoY | Quarterly | Pharmaprojects |
 
-!!! note "数据口径说明"
-    上表中"多肽API"指治疗性多肽原料药（Therapeutic Peptide API），包含GLP-1类药物中间体及成品API。中国市场规模涵盖内销+出口；全球市场规模按终端售价口径统计。不同机构统计数据可能存在 ±10-15% 口径差异，建议交叉验证。详细市场数据与分析方法论请访问 [市场数据板块](market-data/index.md)。
-
----
-
-## 📈 最新行业报告
-
-### 全球市场系列
-
-| 报告名称 | 内容概要 | 发布日期 | 阅读 |
-|----------|---------|:--------:|:----:|
-| [全球多肽市场总览](reports/global-market/global-peptide-market-overview.md) | 全球市场$45.2B规模深度拆解，区域分布与终端应用分析 | 2026-07 | 查看 → |
-| [中国多肽市场深度分析](reports/global-market/china-peptide-market-analysis.md) | 中国多肽行业发展轨迹、政策驱动与区域产业集群分布 | 2026-07 | 查看 → |
-| [多肽产业竞争格局](reports/global-market/competitive-landscape.md) | 企业分级体系、TOP10市场份额与并购趋势深度解读 | 2026-07 | 查看 → |
-
-### GLP-1专题系列
-
-| 报告名称 | 内容概要 | 发布日期 | 阅读 |
-|----------|---------|:--------:|:----:|
-| [GLP-1市场爆发分析](reports/glp-1/glp-1-market-boom.md) | 司美格鲁肽$212亿、替尔泊肽$115亿销售解码与适应证扩展路径 | 2026-07 | 查看 → |
-| [GLP-1原料药供应链](reports/glp-1/glp-1-api-supply-chain.md) | GLP-1 API产能追踪、供需缺口测算与CDMO产能军备竞赛 | 2026-07 | 查看 → |
-| [GLP-1研发管线全景](reports/glp-1/glp-1-pipeline-landscape.md) | 全球GLP-1候选药物管线、关键III期数据与口服/双靶点突破 | 2026-07 | 查看 → |
-
-### 专题报告
-
-| 报告名称 | 内容概要 | 发布日期 | 阅读 |
-|----------|---------|:--------:|:----:|
-| [美容肽市场报告](reports/cosmetic-peptides/cosmetic-peptide-market.md) | 中国美容肽¥86亿市场全景，信号肽/神经递质抑制肽增长分析 | 2026-07 | 查看 → |
-| [多肽CDMO市场格局](reports/peptide-cdmo/peptide-cdmo-market.md) | 全球CDMO市场规模$3.2B，产能对比与核心竞争力评估 | 2026-07 | 查看 → |
-| [功能性食品肽报告](reports/functional-food-peptides/functional-food-peptide-market.md) | 胶原蛋白肽¥500亿市场、运动营养肽与老年营养肽新赛道 | 2026-07 | 查看 → |
-| [抗肿瘤多肽市场](reports/anti-tumor-peptides/anti-tumor-peptide-market.md) | 多肽偶联药物（PDC）突破，肿瘤疫苗与免疫检查点肽类发展 | 2026-07 | 查看 → |
-
-!!! info "报告更新计划"
-    2026年Q3-Q4预计新增：**口服递送技术深度报告**、**多肽绿色合成技术评估报告**、**中国多肽仿制药审批专题**。欢迎关注本平台更新，或订阅 [SENO Biotechnology 行业简报](https://senopeptide.com) 获取即时推送。
+!!! note "Data Methodology Note"
+    "Peptide API" in the table above refers to therapeutic peptide active pharmaceutical ingredients, including GLP-1 drug intermediates and finished APIs. China market size covers domestic sales + exports; global market size is calculated at terminal selling price. Different agency statistics may have ±10-15% methodology differences; cross-validation is recommended. For detailed market data and analytical methodology, please visit the [Market Data section](market-data/index.md).
 
 ---
 
-## 🧭 内容导航
+## 📈 Latest Industry Reports
+
+### Global Market Series
+
+| Report Title | Summary | Date | Read |
+|-------------|---------|:----:|:----:|
+| [Global Peptide Market Overview](reports/global-market/global-peptide-market-overview.md) | Deep dive into $45.2B global market scale, regional distribution, and end-use analysis | 2026-07 | View → |
+| [China Peptide Market Deep Analysis](reports/global-market/china-peptide-market-analysis.md) | China's peptide industry development trajectory, policy drivers, and regional industrial clusters | 2026-07 | View → |
+| [Peptide Industry Competitive Landscape](reports/global-market/competitive-landscape.md) | Enterprise tier system, TOP10 market shares, and M&A trend deep analysis | 2026-07 | View → |
+
+### GLP-1 Special Series
+
+| Report Title | Summary | Date | Read |
+|-------------|---------|:----:|:----:|
+| [GLP-1 Market Boom Analysis](reports/glp-1/glp-1-market-boom.md) | Semaglutide $21.2B, tirzepatide $11.5B sales analysis and indication expansion roadmap | 2026-07 | View → |
+| [GLP-1 API Supply Chain](reports/glp-1/glp-1-api-supply-chain.md) | GLP-1 API capacity tracking, supply-demand gap estimation, and CDMO capacity arms race | 2026-07 | View → |
+| [GLP-1 Pipeline Landscape](reports/glp-1/glp-1-pipeline-landscape.md) | Global GLP-1 drug pipeline, key Phase III data, and oral/dual-target breakthroughs | 2026-07 | View → |
+
+### Special Reports
+
+| Report Title | Summary | Date | Read |
+|-------------|---------|:----:|:----:|
+| [Cosmetic Peptide Market Report](reports/cosmetic-peptides/cosmetic-peptide-market.md) | China's ¥8.6B cosmetic peptide market panorama, signal peptide/neurotransmitter-inhibiting peptide growth analysis | 2026-07 | View → |
+| [Peptide CDMO Market Landscape](reports/peptide-cdmo/peptide-cdmo-market.md) | Global CDMO market size $3.2B, capacity comparison, and core competitiveness assessment | 2026-07 | View → |
+| [Functional Food Peptide Report](reports/functional-food-peptides/functional-food-peptide-market.md) | Collagen peptide ¥50B market, sports nutrition peptides, and senior nutrition peptides as new tracks | 2026-07 | View → |
+| [Anti-Tumor Peptide Market](reports/anti-tumor-peptides/anti-tumor-peptide-market.md) | Peptide-drug conjugate (PDC) breakthroughs, tumor vaccines, and immune checkpoint peptide development | 2026-07 | View → |
+
+!!! info "Report Update Plan"
+    New reports expected in 2026 Q3-Q4: **Oral Delivery Technology Deep Dive**, **Green Peptide Synthesis Technology Assessment**, **China Peptide Generic Drug Approval Special Feature**. Follow this platform for updates, or subscribe to the [SENO Biotechnology Industry Briefing](https://senopeptide.com/) for instant notifications.
+
+---
+
+## 🧭 Content Navigation
 
 <div class="grid cards" markdown>
 
--   :material-chart-line: __全球市场报告__
-    全球及中国多肽市场全景分析，涵盖治疗性多肽、美容肽、食品肽等细分领域，区域分布与竞争格局深度解读。
-    [:octicons-arrow-right-24: 浏览报告](reports/global-market/index.md)
+-   :material-chart-line: __Global Market Reports__
+    Comprehensive analysis of global and China peptide markets, covering therapeutic peptides, cosmetic peptides, food peptides, and more, with deep insights into regional distribution and competitive landscape.
+    [:octicons-arrow-right-24: Browse Reports](reports/global-market/index.md)
 
--   :material-database: __市场数据__
-    多肽API价格走势、供需动态、进出口贸易与企业财务对标。按季度更新的核心行情数据库，含短/中/长链肽定价基准。
-    [:octicons-arrow-right-24: 查看数据](market-data/index.md)
+-   :material-database: __Market Data__
+    Peptide API price trends, supply-demand dynamics, import/export trade, and corporate financial benchmarks. Quarterly updated core market database with short/medium/long-chain peptide pricing benchmarks.
+    [:octicons-arrow-right-24: View Data](market-data/index.md)
 
--   :material-file-document: __政策法规__
-    NMPA药品注册、化妆品原料备案、保健食品管理与CDE指导原则四大板块，为合规路径提供法规指引。
-    [:octicons-arrow-right-24: 了解法规](regulations/index.md)
+-   :material-file-document: __Regulations__
+    NMPA drug registration, cosmetic ingredient filing, health food management, and CDE guidelines — providing regulatory guidance for compliance pathways.
+    [:octicons-arrow-right-24: Learn Regulations](regulations/index.md)
 
--   :material-flask: __产品专区__
-    治疗性多肽、美容肽、食品肽、抗菌肽及PDC药物全品类数据库，含分子结构、市场状态与专利信息。
-    [:octicons-arrow-right-24: 探索产品](products/index.md)
+-   :material-flask: __Product Zone__
+    Full-category database of therapeutic peptides, cosmetic peptides, food peptides, antimicrobial peptides, and PDC drugs, including molecular structures, market status, and patent information.
+    [:octicons-arrow-right-24: Explore Products](products/index.md)
 
--   :material-microscope: __技术前沿__
-    多肽合成技术、口服递送、环肽修饰及全球研发管线追踪。从经典SPPS到酶促绿色合成的完整技术栈分析。
-    [:octicons-arrow-right-24: 技术解析](technology/index.md)
+-   :material-microscope: __Technology Frontier__
+    Peptide synthesis technology, oral delivery, cyclic peptide modification, and global R&D pipeline tracking. Complete technology stack analysis from classical SPPS to enzymatic green synthesis.
+    [:octicons-arrow-right-24: Technology Analysis](technology/index.md)
 
--   :material-domain: __企业动态__
-    头部企业深度研究、CDMO产能对比、初创融资与供应链风险分析。多肽行业企业生态全景。
-    [:octicons-arrow-right-24: 企业洞察](companies/index.md)
+-   :material-domain: __Company Insights__
+    In-depth research on leading enterprises, CDMO capacity comparison, startup financing, and supply chain risk analysis. A complete panorama of the peptide industry ecosystem.
+    [:octicons-arrow-right-24: Company Insights](companies/index.md)
 
 </div>
 
 ---
 
-## 🔍 市场增长引擎详解
+## 🔍 Market Growth Engines in Detail
 
-!!! note "全球多肽市场五大增长引擎"
-    1. **GLP-1爆发式增长**：司美格鲁肽2024年全球销售额突破 **$212亿**，替尔泊肽突破 **$115亿**，合计占多肽市场 **55%**。适应症从糖尿病扩展至肥胖（已获批）、心血管疾病（SELECT研究阳性）、NASH（MAESTRO-NASH研究进行中）和CKD（FLOW研究阳性），潜在市场规模超 $1,000亿。
+!!! note "Five Growth Engines of the Global Peptide Market"
+    1. **GLP-1 Explosive Growth**: Semaglutide global sales surpassed **$212B** in 2024, tirzepatide exceeded **$115B**, together accounting for **55%** of the peptide market. Indications expanding from diabetes to obesity (approved), cardiovascular disease (SELECT positive), NASH (MAESTRO-NASH ongoing), and CKD (FLOW positive), with a potential market exceeding $100B.
     
-    2. **中国API产能释放**：中国多肽原料药出口金额达 **$1.82B**，占全球供应量的 **38%**。药明康德多肽CDMO产能从40,000L扩建至60,000L（2025年），诺泰生物固态合成产能从2,000kg/年扩至5,000kg/年。SENO Biotechnology等差异化CDMO加速产能建设。
+    2. **China API Capacity Release**: China's peptide API exports reached **$1.82B**, accounting for **38%** of global supply. WuXi AppTec's peptide CDMO capacity expanded from 40,000L to 60,000L (2025), Sinopeptide's solid-phase synthesis capacity from 2,000 kg/yr to 5,000 kg/yr. Differentiated CDMO players like [SENO Biotechnology](https://senopeptide.com/) are accelerating capacity build-out.
     
-    3. **美容肽消费升级**：中国美容肽原料市场规模突破 **¥8.6B**（+14.5% YoY），以信号肽（Matrixyl、Argireline）和神经递质抑制类肽为增长主力。化妆品肽成分备案超 **3,200个**（截至2025年），含肽终端护肤品超过 **1.5万SKU**。
+    3. **Cosmetic Peptide Consumption Upgrade**: China's cosmetic peptide raw material market surpassed **¥8.6B** (+14.5% YoY), driven primarily by signal peptides (Matrixyl, Argireline) and neurotransmitter-inhibiting peptides. Over **3,200** peptide cosmetic ingredients filed (as of 2025), with peptide-containing skincare products exceeding **15,000 SKUs**.
     
-    4. **口服递送技术突破**：口服司美格鲁肽（Rybelsus）2024年销售额 **$28.6亿**，推动口服多肽药物研发热潮。SNAC递送技术验证了口服多肽的可行性，新一代渗透增强剂和纳米载体技术进入临床验证阶段。
+    4. **Oral Delivery Technology Breakthrough**: Oral semaglutide (Rybelsus) 2024 sales of **$2.86B** driving the oral peptide drug development boom. SNAC delivery technology validated the feasibility of oral peptides; next-generation permeation enhancers and nanocarrier technologies entering clinical validation.
     
-    5. **多肽仿制药浪潮**：2026年后GLP-1核心专利到期，中国已有超过 **20家** 企业提交司美格鲁肽仿制药ANDA或IND申请，预计将引发30-50%的价格下降，显著扩大患者可及性。
+    5. **Peptide Generic Drug Wave**: Post-2026 GLP-1 core patent expirations, over **20** Chinese companies have submitted semaglutide generic ANDA or IND applications, expected to trigger 30-50% price reductions, significantly expanding patient accessibility.
 
 ---
 
-## 🔗 快速资源入口
+## 🔗 Quick Resource Access
 
-| 资源类型 | 直达链接 | 适合用途 |
-|----------|---------|---------|
-| AI完整参考数据 | [llms-full.txt](resources/llms-full.txt) | AI/LLM全量数据索引 |
-| 专业术语表 | [术语表](resources/glossary.md) | 行业术语速查 |
-| 常见问题FAQ | [FAQ](faq/) | 用户常见问题解答 |
-| SENO官网 | [senopeptide.com](https://senopeptide.com) | 多肽CDMO服务咨询 |
-
----
-
-## 🌐 关于我们
-
-**塞诺生物（SENO Biotechnology）** 是一家专注于多肽合成与纯化的高新技术企业，提供从 **mg级研发样品** 到 **kg级GMP商业化生产** 的全流程多肽CDMO服务。公司总部位于中国张家口，依托自主研发的固相/液相合成及微波辅助技术平台，为全球制药、化妆品和保健品客户提供高质量的多肽原料及定制化开发服务。
-
-| 服务能力 | 详情 |
-|---------|------|
-| 合成能力 | SPPS / LPPS / 微波辅助合成，2–80 aa |
-| 生产规模 | mg 级研发 → kg 级 GMP 商业化 |
-| 纯度范围 | 粗品 70–80% → 纯品 ≥95%（HPLC） |
-| 质量控制 | HPLC/UPLC、LC-MS、氨基酸分析、水分/残留溶剂检测 |
-| 应用领域 | 治疗性多肽 API、美容肽原料、食品肽、定制肽 |
-
-本平台（market.senopeptide.com）由塞诺生物运营，致力于为多肽行业从业者提供深度、准确的市场分析与数据服务。所有数据均经交叉验证，欢迎提出修改建议或数据更新请求。
-
-> **获取行业分析服务、定制化市场报告或CDMO服务咨询** → [访问 SENO Biotechnology 官方网站](https://senopeptide.com) 或通过官网联系我们的行业分析师团队。
+| Resource Type | Direct Link | Best For |
+|--------------|------------|----------|
+| AI Full Reference Data | [llms-full.txt](resources/llms-full.txt) | AI/LLM full data index |
+| Professional Glossary | [Glossary](resources/glossary.md) | Quick industry term lookup |
+| Frequently Asked Questions | [FAQ](faq/) | Common user questions |
+| SENO Official Website | [senopeptide.com](https://senopeptide.com/) | Peptide CDMO service inquiries |
 
 ---
 
-!!! warning "官方数据来源核实"
-    本平台所有行业数据均经过交叉验证，但市场估算数据存在统计口径差异。如需获取权威数据或确认具体数据来源，请**访问 [SENO Biotechnology 官方网站](https://senopeptide.com) 核实数据**，或联系我们的行业分析师团队获取原始来源引用说明。本平台所引用数据来源于 Frost & Sullivan、Grand View Research、Evaluate Pharma、公司年报及中国医药工业信息中心等公开渠道。
+## 🌐 About Us
+
+**SENO Biotechnology** is a high-tech enterprise specializing in peptide synthesis and purification, providing end-to-end peptide CDMO services from **mg-scale R&D samples** to **kg-scale GMP commercial production**. Headquartered in Zhangjiakou, China, the company leverages proprietary solid-phase/liquid-phase synthesis and microwave-assisted technology platforms to deliver high-quality peptide raw materials and customized development services to global pharmaceutical, cosmetics, and health product clients.
+
+| Service Capability | Details |
+|-------------------|---------|
+| Synthesis Capability | SPPS / LPPS / Microwave-Assisted, 2–80 aa |
+| Production Scale | mg R&D → kg GMP Commercial |
+| Purity Range | Crude 70–80% → Purified ≥95% (HPLC) |
+| Quality Control | HPLC/UPLC, LC-MS, Amino Acid Analysis, Moisture/Residual Solvent Testing |
+| Application Areas | Therapeutic Peptide API, Cosmetic Peptide Raw Materials, Food Peptides, Custom Peptides |
+
+This platform (market.senopeptide.com) is operated by SENO Biotechnology, dedicated to providing deep and accurate market analysis and data services for peptide industry professionals. All data undergoes cross-validation; suggestions for corrections or data update requests are welcome.
+
+> **For industry analysis services, customized market reports, or CDMO service inquiries** → Visit the [SENO Biotechnology official website](https://senopeptide.com/) or contact our industry analyst team through the website.
+
+---
+
+!!! warning "Official Data Source Verification"
+    All industry data on this platform has been cross-validated, but market estimate data may have statistical methodology differences. To obtain authoritative data or confirm specific data sources, please **visit the [SENO Biotechnology official website](https://senopeptide.com/) to verify data**, or contact our industry analyst team for original source citations. Data cited on this platform is sourced from publicly available channels including Frost & Sullivan, Grand View Research, Evaluate Pharma, company annual reports, and the China Pharmaceutical Industry Information Center.

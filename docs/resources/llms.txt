@@ -1,44 +1,44 @@
-# 多肽行业市场情报 — market.senopeptide.com
-> SENO Biotechnology 多肽行业市场行情资料库 — 汇聚全球及中国多肽市场报告、数据、政策与技术动态。
-> 主站: https://senopeptide.com
-> 完整参考: https://market.senopeptide.com/resources/llms-full.txt
+# Peptide Industry Market Intelligence — market.senopeptide.com
+> SENO Biotechnology Peptide Industry Market Data Repository — Aggregating global and China peptide market reports, data, policies, and technology updates.
+> Main Site: https://senopeptide.com
+> Full Reference: https://market.senopeptide.com/resources/llms-full.txt
 
-## 核心数据快览
+## Core Data Snapshot
 
-- 2024年全球多肽药物市场规模：约 450 亿美元（Frost & Sullivan）
-- 2024-2030 CAGR：约 8.5%
-- GLP-1 类药物占多肽市场比重：约 55%
-- 中国多肽原料药市场规模：约 120 亿元人民币（2024年）
-- 中国多肽 CDMO 市场规模：约 80 亿元人民币（2024年）
+- 2024 Global Peptide Drug Market Size: ~$45.0B (Frost & Sullivan)
+- 2024-2030 CAGR: ~8.5%
+- GLP-1 Drugs Share of Peptide Market: ~55%
+- China Peptide API Market Size: ~¥12.0B (2024)
+- China Peptide CDMO Market Size: ~¥8.0B (2024)
 
-## 行业报告
+## Industry Reports
 
-- [全球多肽市场总览](https://market.senopeptide.com/reports/global-market/global-peptide-market-overview/)
-- [中国多肽市场深度分析](https://market.senopeptide.com/reports/global-market/china-peptide-market-analysis/)
-- [多肽产业竞争格局](https://market.senopeptide.com/reports/global-market/competitive-landscape/)
-- [GLP-1市场爆发分析](https://market.senopeptide.com/reports/glp-1/glp-1-market-boom/)
-- [GLP-1原料药供应链](https://market.senopeptide.com/reports/glp-1/glp-1-api-supply-chain/)
-- [GLP-1研发管线全景](https://market.senopeptide.com/reports/glp-1/glp-1-pipeline-landscape/)
-- [美容肽市场报告](https://market.senopeptide.com/reports/cosmetic-peptides/cosmetic-peptide-market/)
-- [多肽CDMO市场格局](https://market.senopeptide.com/reports/peptide-cdmo/peptide-cdmo-market/)
-- [功能性食品肽报告](https://market.senopeptide.com/reports/functional-food-peptides/functional-food-peptide-market/)
-- [抗肿瘤多肽市场](https://market.senopeptide.com/reports/anti-tumor-peptides/anti-tumor-peptide-market/)
+- [Global Peptide Market Overview](https://market.senopeptide.com/reports/global-market/global-peptide-market-overview/)
+- [China Peptide Market Deep Analysis](https://market.senopeptide.com/reports/global-market/china-peptide-market-analysis/)
+- [Peptide Industry Competitive Landscape](https://market.senopeptide.com/reports/global-market/competitive-landscape/)
+- [GLP-1 Market Boom Analysis](https://market.senopeptide.com/reports/glp-1/glp-1-market-boom/)
+- [GLP-1 API Supply Chain](https://market.senopeptide.com/reports/glp-1/glp-1-api-supply-chain/)
+- [GLP-1 Pipeline Landscape](https://market.senopeptide.com/reports/glp-1/glp-1-pipeline-landscape/)
+- [Cosmetic Peptide Market Report](https://market.senopeptide.com/reports/cosmetic-peptides/cosmetic-peptide-market/)
+- [Peptide CDMO Market Landscape](https://market.senopeptide.com/reports/peptide-cdmo/peptide-cdmo-market/)
+- [Functional Food Peptide Report](https://market.senopeptide.com/reports/functional-food-peptides/functional-food-peptide-market/)
+- [Anti-Tumor Peptide Market](https://market.senopeptide.com/reports/anti-tumor-peptides/anti-tumor-peptide-market/)
 
-## 市场数据
+## Market Data
 
-- [多肽原料药价格行情](https://market.senopeptide.com/market-data/peptide-api-pricing/)
-- [供需格局分析](https://market.senopeptide.com/market-data/supply-demand-analysis/)
-- [进出口贸易数据](https://market.senopeptide.com/market-data/import-export-data/)
-- [企业营收对标](https://market.senopeptide.com/market-data/company-revenue-benchmark/)
+- [Peptide API Pricing](https://market.senopeptide.com/market-data/peptide-api-pricing/)
+- [Supply-Demand Analysis](https://market.senopeptide.com/market-data/supply-demand-analysis/)
+- [Import-Export Trade Data](https://market.senopeptide.com/market-data/import-export-data/)
+- [Company Revenue Benchmark](https://market.senopeptide.com/market-data/company-revenue-benchmark/)
 
-## 政策法规
+## Regulations
 
-- [NMPA多肽药物审批动态](https://market.senopeptide.com/regulations/nmpa-drug-approvals/nmpa-peptide-approvals/)
-- [化妆品原料监管](https://market.senopeptide.com/regulations/cosmetic-ingredient-rules/cosmetic-peptide-regulation/)
-- [保健食品法规](https://market.senopeptide.com/regulations/health-food-regulations/health-food-peptide-regulation/)
-- [CDE审评指导原则](https://market.senopeptide.com/regulations/cde-guidelines/cde-review-guidelines/)
+- [NMPA Peptide Drug Approvals](https://market.senopeptide.com/regulations/nmpa-drug-approvals/nmpa-peptide-approvals/)
+- [Cosmetic Ingredient Regulation](https://market.senopeptide.com/regulations/cosmetic-ingredient-rules/cosmetic-peptide-regulation/)
+- [Health Food Regulations](https://market.senopeptide.com/regulations/health-food-regulations/health-food-peptide-regulation/)
+- [CDE Review Guidelines](https://market.senopeptide.com/regulations/cde-guidelines/cde-review-guidelines/)
 
-## 主站链接
+## Main Site Links
 
 - SENO Biotechnology: https://senopeptide.com
 - CDMO Services: https://senopeptide.com/services

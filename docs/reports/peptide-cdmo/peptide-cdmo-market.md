@@ -1,191 +1,191 @@
-# 🏭 多肽CDMO市场格局深度分析
+# 🏭 Peptide CDMO Market Landscape Deep Analysis
 
-> **报告编号**：MKI-CDMO-2026-001 | **发布日期**：2026年7月  
-> **覆盖范围**：全球及中国多肽CDMO市场、产能对比、技术能力
-
----
-
-## 一、市场概况
-
-全球多肽CDMO（Contract Development and Manufacturing Organization，合同研发生产组织）市场2024年规模约 **$3.2B**，同比增长 **10.5%**。中国CDMO企业市场份额从2020年的 **18%** 快速提升至2024年的 **32%**，预计2028年将达 **45%**。
-
-!!! tip "CDMO市场核心驱动力"
-    - GLP-1药物API产能不足，大型药企外包CDMO比例提升
-    - 初创biotech依赖CDMO实现从研发到商业化的跃升
-    - 中国CDMO成本优势（约为欧洲的 **50-60%**）
-    - 多肽仿制药企需要专业CDMO支持API生产
+> **Report ID**: MKI-CDMO-2026-001 | **Release Date**: July 2026  
+> **Coverage**: Global and China peptide CDMO market, capacity comparison, technical capabilities
 
 ---
 
-## 二、全球CDMO市场结构
+## 1. Market Overview
 
-### 2.1 按服务类型分类（2024）
+The global peptide CDMO (Contract Development and Manufacturing Organization) market reached approximately **$3.2B** in 2024, representing **10.5%** year-over-year growth. Chinese CDMO enterprises have rapidly increased their market share from **18%** in 2020 to **32%** in 2024, with projections reaching **45%** by 2028.
 
-| 服务类型 | 市场规模（$B） | 占比 | 增速 |
-|---------|---------------|------|------|
-| API原料药生产 | $1.7 | 53% | +12% |
-| 制剂开发与生产 | $0.8 | 25% | +9% |
-| 早期研发服务 | $0.4 | 13% | +8% |
-| 分析与质量控制 | $0.3 | 9% | +7% |
-
-### 2.2 按客户类型分类
-
-| 客户类型 | CDMO收入占比 | 核心需求 |
-|---------|-------------|---------|
-| 大型药企（Novo/Lilly等） | 45% | 商业化API代工、产能补充 |
-| 中型biotech | 28% | 临床期CDMO、技术转移 |
-| 仿制药企 | 22% | 仿制药API开发、成本优化 |
-| 学术/初创 | 5% | 早期研发支持 |
+!!! tip "CDMO Market Core Drivers"
+    - GLP-1 drug API capacity insufficiency driving increased large pharma CDMO outsourcing ratios
+    - Startup biotechs relying on CDMOs to bridge the gap from R&D to commercialization
+    - Chinese CDMO cost advantage (approximately **50-60%** of European levels)
+    - Peptide generic drug companies requiring specialized CDMO support for API production
 
 ---
 
-## 三、核心CDMO企业产能与技术能力对比
+## 2. Global CDMO Market Structure
 
-### 3.1 综合能力对比表
+### 2.1 By Service Type (2024)
 
-| 企业 | 国家 | 2024多肽CDMO收入 | 多肽产能 | 核心技术 | cGMP认证 | 特色优势 |
-|------|------|-----------------|---------|---------|---------|---------|
-| **药明康德（WuXi TIDES）** | 中国 | **¥5.8B（$0.8B）** | 40,000L固相 | SPPS+LPPS+连续流 | FDA/EMA/NMPA | 全球最大的一体化CRDMO |
-| **诺泰生物** | 中国 | **¥2.8B（$0.39B）** | 2,000kg/年SS | SPPS（固相合成） | FDA/NMPA | GLP-1 API成本领先 |
-| **凯莱英（Asymchem）** | 中国 | **¥1.2B（$0.17B）** | 5,000L | SPPS+连续流 | FDA/NMPA | 连续流合成技术领先 |
-| **圣诺生物** | 中国 | **¥0.8B（$0.11B）** | 1,000kg/年 | SPPS+纯化 | NMPA | 仿制药+CDMO双模式 |
-| **九洲药业** | 中国 | **¥0.6B（$0.08B）** | 扩张中 | SPPS+发酵 | NMPA | 多肽+小分子双平台 |
-| **Bachem** | 瑞士 | **$0.55B** | 3,000L+ | SPPS+LPPS | FDA/EMA | 欧洲最大多肽CDMO |
-| **Lonza** | 瑞士 | **$0.45B** | 4,000L | LPPS（液相） | FDA/EMA | 生物药CDMO延伸 |
-| **Polypeptide** | 瑞士 | **$0.35B** | 3,000L | SPPS+LPPS | FDA/EMA | 多肽CDMO老牌企业 |
+| Service Type | Market Size ($B) | Share | Growth Rate |
+|-------------|-----------------|-------|-------------|
+| API Manufacturing | $1.7 | 53% | +12% |
+| Formulation Development and Manufacturing | $0.8 | 25% | +9% |
+| Early-Stage R&D Services | $0.4 | 13% | +8% |
+| Analytical and Quality Control | $0.3 | 9% | +7% |
 
-### 3.2 技术能力深度评估
+### 2.2 By Customer Type
 
-| 技术能力 | 药明康德 | 诺泰生物 | 凯莱英 | Bachem | Lonza |
-|---------|---------|---------|-------|-------|-------|
-| 固相合成（SPPS） | ★★★★★ | ★★★★★ | ★★★★☆ | ★★★★★ | ★★★☆☆ |
-| 液相合成（LPPS） | ★★★★★ | ★★★☆☆ | ★★★★☆ | ★★★★★ | ★★★★★ |
-| 连续流动合成 | ★★★★★ | ★★★☆☆ | ★★★★★ | ★★★★☆ | ★★★☆☆ |
-| 片段缩合 | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★☆ |
-| 大环肽技术 | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | ★★★★☆ | ★★★★☆ |
-| 注射剂填充 | ★★★★★ | ★★★★☆ | ★★★☆☆ | ★★★★★ | ★★★★★ |
-| 口服制剂开发 | ★★★★☆ | ★★★☆☆ | ★★★★☆ | ★★★★☆ | ★★★★☆ |
-| EPA/DPA杂质控制 | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★★ |
-| 分析方法开发 | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★☆ |
-| 法规注册支持 | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★★ |
+| Customer Type | CDMO Revenue Share | Core Needs |
+|---------------|-------------------|-----------|
+| Large Pharma (Novo/Lilly, etc.) | 45% | Commercial API contract manufacturing, capacity supplementation |
+| Mid-Sized Biotechs | 28% | Clinical-stage CDMO, technology transfer |
+| Generic Pharma | 22% | Generic API development, cost optimization |
+| Academic/Startups | 5% | Early-stage R&D support |
 
 ---
 
-## 四、中国CDMO企业深度分析
+## 3. Core CDMO Enterprise Capacity and Technical Capability Comparison
 
-### 4.1 药明康德（WuXi TIDES）
+### 3.1 Comprehensive Capability Comparison
 
-| 指标 | 数据 |
-|------|------|
-| 2024年收入 | ¥5.8B（多肽+寡核苷酸TIDES业务） |
-| 员工数 | 2,000+（多肽方向） |
-| 产能扩张计划 | 40,000L → 60,000L（2026年） |
-| 核心客户 | 全球前20大药企中15家为TIDES客户 |
-| 技术壁垒 | 连续流SPPS、超大规模纯化、自动化 |
+| Company | Country | 2024 Peptide CDMO Revenue | Peptide Capacity | Core Technology | cGMP Certification | Differentiating Advantage |
+|---------|---------|--------------------------|----------------|-----------------|-------------------|-------------------------|
+| **WuXi AppTec (WuXi TIDES)** | China | **¥5.8B ($0.8B)** | 40,000L SPPS | SPPS+LPPS+Continuous Flow | FDA/EMA/NMPA | World's largest integrated CRDMO |
+| **Sinopeptide** | China | **¥2.8B ($0.39B)** | 2,000 kg/yr SS | SPPS | FDA/NMPA | GLP-1 API cost leader |
+| **Asymchem** | China | **¥1.2B ($0.17B)** | 5,000L | SPPS+Continuous Flow | FDA/NMPA | Continuous flow synthesis technology leader |
+| **Shengnuo Biotechnology** | China | **¥0.8B ($0.11B)** | 1,000 kg/yr | SPPS+Purification | NMPA | Generics + CDMO dual model |
+| **Jiuzhou Pharma** | China | **¥0.6B ($0.08B)** | Expanding | SPPS+Fermentation | NMPA | Peptide + small molecule dual platform |
+| **Bachem** | Switzerland | **$0.55B** | 3,000L+ | SPPS+LPPS | FDA/EMA | Europe's largest peptide CDMO |
+| **Lonza** | Switzerland | **$0.45B** | 4,000L | LPPS | FDA/EMA | Biologics CDMO extension |
+| **PolyPeptide** | Switzerland | **$0.35B** | 3,000L | SPPS+LPPS | FDA/EMA | Established peptide CDMO |
 
-**竞争优势**：
-- 一体化CRDMO：从序列设计到商业化API + 制剂一站式服务
-- 规模效应：全球最大多肽固相合成产能，成本控制力强
-- 客户锁定：与Novo、Lilly等签订长期合作框架
+### 3.2 Technical Capability Deep Assessment
 
-### 4.2 诺泰生物
-
-| 指标 | 数据 |
-|------|------|
-| 2024年收入 | ¥2.8B（多肽为主） |
-| 产能 | 2,000kg/年（2024年扩至4,000kg） |
-| 核心产品 | 司美格鲁肽API、替尔泊肽API、美容肽 |
-| 产能利用率 | 95%+ |
-
-**竞争优势**：
-- GLP-1 API合成路线优化能力领先，成本低于药明康德
-- 已获中国NMPA+美国FDA认证的API出口资质
-- 仿制药API（利拉鲁肽等）价格竞争力强
-
-### 4.3 凯莱英
-
-| 指标 | 数据 |
-|------|------|
-| 2024年收入 | ¥1.2B（多肽业务） |
-| 核心能力 | 连续流多肽合成技术 |
-| 客户 | 海外创新药企为主 |
-| 战略 | 多肽+小分子+生物大分子三平台 |
-
-**竞争优势**：
-- 连续流动合成（CF-SPPS）技术中国领先，合成时间缩短 **70%**
-- 海外客户资源丰富，包括多家美国biotech
-
-### 4.4 圣诺生物
-
-| 指标 | 数据 |
-|------|------|
-| 2024年收入 | ¥0.8B |
-| 核心模式 | "仿制药+CDMO"双轮驱动 |
-| 产能 | 1,000kg/年 |
-| 特色 | 多肽注射剂仿制药+CDMO |
-
-### 4.5 九洲药业
-
-| 指标 | 数据 |
-|------|------|
-| 2024年收入 | ¥0.6B（多肽业务，快速增长） |
-| 产能 | 新产能建设中 |
-| 战略 | 从小分子CDMO向多肽延伸 |
-| 特点 | 多肽+小分子+发酵三技术平台 |
+| Technical Capability | WuXi AppTec | Sinopeptide | Asymchem | Bachem | Lonza |
+|--------------------|------------|------------|---------|-------|-------|
+| Solid-Phase Synthesis (SPPS) | ★★★★★ | ★★★★★ | ★★★★☆ | ★★★★★ | ★★★☆☆ |
+| Liquid-Phase Synthesis (LPPS) | ★★★★★ | ★★★☆☆ | ★★★★☆ | ★★★★★ | ★★★★★ |
+| Continuous Flow Synthesis | ★★★★★ | ★★★☆☆ | ★★★★★ | ★★★★☆ | ★★★☆☆ |
+| Fragment Condensation | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★☆ |
+| Macrocyclic Peptide Technology | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | ★★★★☆ | ★★★★☆ |
+| Injectable Filling | ★★★★★ | ★★★★☆ | ★★★☆☆ | ★★★★★ | ★★★★★ |
+| Oral Formulation Development | ★★★★☆ | ★★★☆☆ | ★★★★☆ | ★★★★☆ | ★★★★☆ |
+| EPA/DPA Impurity Control | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★★ |
+| Analytical Method Development | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★☆ |
+| Regulatory Filing Support | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★★ |
 
 ---
 
-## 五、定价趋势与成本分析
+## 4. Chinese CDMO Enterprise Deep Analysis
 
-### 5.1 CDMO服务价格趋势
+### 4.1 WuXi AppTec (WuXi TIDES)
 
-| 服务类型 | 2024价格区间 | 2026E价格趋势 | 中国vs海外价格比 |
-|---------|-------------|-------------|----------------|
-| 早期研发（mg~g级） | ¥10,000-50,000/序列 | 稳定 | 中国为海外的50-60% |
-| 临床期API（g~kg级） | ¥50,000-200,000/kg | 小幅上涨 | 中国为海外的55-65% |
-| 商业化API（kg级） | ¥30,000-150,000/kg | 小幅下降 | 中国为海外的50-60% |
-| 制剂（注射剂） | ¥5-20/支（商业化） | 稳定 | 中国为海外的40-50% |
+| Metric | Data |
+|--------|------|
+| 2024 Revenue | ¥5.8B (peptide + oligonucleotide TIDES business) |
+| Employees | 2,000+ (peptide division) |
+| Capacity Expansion Plan | 40,000L → 60,000L (2026) |
+| Core Customers | 15 of top 20 global pharma are TIDES customers |
+| Technology Moat | Continuous flow SPPS, ultra-large-scale purification, automation |
 
-### 5.2 中国CDMO成本优势来源
+**Competitive Advantages**:
+- Integrated CRDMO: One-stop service from sequence design to commercial API + formulation
+- Scale economics: World's largest peptide solid-phase synthesis capacity, strong cost control
+- Customer lock-in: Long-term collaboration frameworks with Novo, Lilly, etc.
 
-| 成本项 | 中国 | 欧洲/美国 | 差异 |
-|-------|------|----------|------|
-| 人工成本 | $15-30/小时 | $50-80/小时 | 中国低40-60% |
-| 厂房建设 | ¥5,000-8,000/m² | €2,000-4,000/m² | 中国低50-60% |
-| 环保合规 | ¥50-100/g原料 | €100-200/g原料 | 中国低 |
-| 原材料国产化 | 已高度国产化 | 依赖进口 | 中国更具成本优势 |
-| 电/水/能源 | 较低 | 较高 | 中国低30-40% |
+### 4.2 Sinopeptide
+
+| Metric | Data |
+|--------|------|
+| 2024 Revenue | ¥2.8B (primarily peptides) |
+| Capacity | 2,000 kg/yr (expanding to 4,000 kg in 2024) |
+| Core Products | Semaglutide API, Tirzepatide API, cosmetic peptides |
+| Capacity Utilization | 95%+ |
+
+**Competitive Advantages**:
+- Leading GLP-1 API synthesis route optimization capability, cost below WuXi AppTec
+- API export qualification with both China NMPA + US FDA certification
+- Competitive pricing for generic APIs (liraglutide, etc.)
+
+### 4.3 Asymchem
+
+| Metric | Data |
+|--------|------|
+| 2024 Revenue | ¥1.2B (peptide business) |
+| Core Capability | Continuous flow peptide synthesis technology |
+| Customers | Primarily overseas innovative pharma companies |
+| Strategy | Peptide + small molecule + biologics triple platform |
+
+**Competitive Advantages**:
+- Continuous Flow SPPS technology leading in China, synthesis time reduced by **70%**
+- Rich overseas customer resources including multiple US biotechs
+
+### 4.4 Shengnuo Biotechnology
+
+| Metric | Data |
+|--------|------|
+| 2024 Revenue | ¥0.8B |
+| Core Model | "Generics + CDMO" dual-engine driven |
+| Capacity | 1,000 kg/yr |
+| Specialization | Peptide injectable generics + CDMO |
+
+### 4.5 Jiuzhou Pharma
+
+| Metric | Data |
+|--------|------|
+| 2024 Revenue | ¥0.6B (peptide business, rapidly growing) |
+| Capacity | New capacity under construction |
+| Strategy | Extending from small molecule CDMO to peptides |
+| Characteristics | Peptide + small molecule + fermentation triple technology platform |
 
 ---
 
-## 六、质量体系与合规标准
+## 5. Pricing Trends and Cost Analysis
 
-### 6.1 国内外GMP标准对比
+### 5.1 CDMO Service Price Trends
 
-| 标准项目 | 中国NMPA GMP | 美国FDA cGMP | 欧盟EMA GMP |
-|---------|-------------|-------------|-------------|
-| 多肽合成车间 | 独立HVAC+分级 | 同等要求 | 同等要求 |
-| EPA/DPA控制 | 已有指导原则 | 非常严格 | 较严格 |
-| 基因毒性杂质 | ICH M7 | 同等 | 同等 |
-| 分析验证 | 参照药典+ICH | 同等 | 同等 |
-| 稳定性研究 | ICH Q1A | 同等 | 同等 |
+| Service Type | 2024 Price Range | 2026E Price Trend | China vs Overseas Price Ratio |
+|-------------|-----------------|-------------------|------------------------------|
+| Early R&D (mg~g scale) | ¥10,000-50,000/sequence | Stable | China 50-60% of overseas |
+| Clinical API (g~kg scale) | ¥50,000-200,000/kg | Slightly rising | China 55-65% of overseas |
+| Commercial API (kg scale) | ¥30,000-150,000/kg | Slightly declining | China 50-60% of overseas |
+| Formulation (injectable) | ¥5-20/unit (commercial) | Stable | China 40-50% of overseas |
+
+### 5.2 Sources of Chinese CDMO Cost Advantage
+
+| Cost Item | China | Europe/US | Variance |
+|-----------|-------|----------|---------|
+| Labor cost | $15-30/hour | $50-80/hour | China 40-60% lower |
+| Facility construction | ¥5,000-8,000/m² | €2,000-4,000/m² | China 50-60% lower |
+| Environmental compliance | ¥50-100/g raw material | €100-200/g raw material | China lower |
+| Raw material domestication | Highly domesticated | Import-dependent | China more cost-advantageous |
+| Electricity/water/energy | Lower | Higher | China 30-40% lower |
 
 ---
 
-## 七、CDMO市场趋势与展望（2025-2030）
+## 6. Quality Systems and Compliance Standards
 
-### 7.1 关键趋势
+### 6.1 Domestic and International GMP Standard Comparison
 
-1. **产能竞赛**：2024-2026年全球多肽CDMO产能将翻倍，龙头产能向 **100,000L+** 级别迈进
-2. **垂直整合**：CDMO向"API+制剂+早期研发"全链条延伸，增强客户黏性
-3. **技术壁垒**：连续流合成、AI辅助工艺优化将成为新一代CDMO的竞争门槛
-4. **中国CDMO全球化**：药明康德等中国企业加速海外产能布局（新加坡/美国基地）
-5. **仿制药CDMO需求爆发**：2026-2028年GLP-1仿制药密集上市，仿制药企CDMO需求激增
+| Standard Item | China NMPA GMP | US FDA cGMP | EU EMA GMP |
+|--------------|---------------|------------|------------|
+| Peptide Synthesis Workshop | Independent HVAC + Grading | Equivalent | Equivalent |
+| EPA/DPA Control | Guidelines issued | Very strict | Relatively strict |
+| Genotoxic Impurities | ICH M7 | Equivalent | Equivalent |
+| Analytical Validation | Refer to Pharmacopoeia + ICH | Equivalent | Equivalent |
+| Stability Studies | ICH Q1A | Equivalent | Equivalent |
 
-### 7.2 市场规模预测
+---
 
-| 年份 | 全球多肽CDMO市场（$B） | 中国CDMO占比 | 中国CDMO收入（$B） |
-|------|--------------------|-------------|------------------|
+## 7. CDMO Market Trends and Outlook (2025-2030)
+
+### 7.1 Key Trends
+
+1. **Capacity Arms Race**: 2024-2026 global peptide CDMO capacity will double, with leader capacity moving toward **100,000L+**
+2. **Vertical Integration**: CDMOs extending toward "API + formulation + early R&D" full chain to enhance customer stickiness
+3. **Technology Barrier**: Continuous flow synthesis and AI-assisted process optimization will become competitive thresholds for next-generation CDMOs
+4. **Chinese CDMO Globalization**: WuXi AppTec and other Chinese companies accelerating overseas capacity deployment (Singapore/US bases)
+5. **Generic CDMO Demand Explosion**: 2026-2028 GLP-1 generic drugs launching intensively, driving surging CDMO demand from generic pharma
+
+### 7.2 Market Size Forecast
+
+| Year | Global Peptide CDMO Market ($B) | China CDMO Share | China CDMO Revenue ($B) |
+|------|-------------------------------|-----------------|------------------------|
 | 2024 | $3.2 | 32% | $1.02 |
 | 2025E | $3.6 | 35% | $1.26 |
 | 2026E | $4.1 | 38% | $1.56 |
@@ -194,13 +194,13 @@
 
 ---
 
-## 结论
+## Conclusion
 
-全球多肽CDMO市场正处于高速增长期。中国CDMO企业凭借成本优势、产能扩张速度和不断升级的技术能力，正在从"跟随者"向"引领者"转变。药明康德已稳居全球最大多肽CDMO，诺泰生物在GLP-1 API领域具有显著成本优势。对于下游药企而言，选择具备连续流技术、全链条能力和国际合规资质的CDMO合作伙伴，是在GLP-1浪潮中制胜的关键。
+The global peptide CDMO market is in a period of high growth. Chinese CDMO companies are transitioning from "followers" to "leaders" by leveraging cost advantages, capacity expansion speed, and continuously upgrading technical capabilities. WuXi AppTec has established itself as the world's largest peptide CDMO, while Sinopeptide holds a significant cost advantage in GLP-1 APIs. For downstream pharma companies, selecting a CDMO partner with continuous flow technology, full-chain capabilities, and international compliance qualifications is key to winning in the GLP-1 wave.
 
 ---
 
-!!! info "数据来源"
-    数据综合自各企业2024年年报、行业研究报告（Grand View Research, Frost & Sullivan）及企业公开信息。
+!!! info "Data Sources"
+    Data compiled from 2024 annual reports of respective companies, industry research reports (Grand View Research, Frost & Sullivan), and company public information.
 
-    **查看塞诺生物CDMO产能详情 → [访问官网](https://senopeptide.com)**。SENO Biotechnology 提供专业的多肽CDMO服务，涵盖固相合成、纯化、QC分析到制剂开发的全流程，cGMP标准保障品质，欢迎联系我们获取详细服务方案与报价。
+    **View SENO Biotechnology CDMO Capacity Details → [Visit SENO CDMO Services](https://senopeptide.com/services/)**. SENO Biotechnology provides professional peptide CDMO services covering the full process from solid-phase synthesis, purification, QC analysis to formulation development, with cGMP standards ensuring quality. Contact us for detailed service solutions and pricing.

@@ -1,104 +1,104 @@
-# 📰 行业资讯 — News Archive
+# 📰 Industry News — Archive
 
-> 多肽（肽类）行业新闻、政策动态、企业公告与市场资讯的月度归档页面。涵盖 GLP-1 市场动态、企业公告、法规更新、技术突破及融资并购等多维度信息。按月更新，每期包含政策、企业、市场、技术四维度的关键事件。
-
----
-
-## 📋 资讯索引
-
-本栏目按月归档整理多肽行业重要资讯，每月更新一期。每期包含以下维度：
-
-- **政策法规**：NMPA/CDE 审批动态、各国监管变化、进出口政策调整
-- **企业动态**：财报发布、产能扩建、战略合作、CDMO服务更新
-- **资本市场**：融资、IPO、并购交易、估值变化
-- **技术突破**：合成工艺创新、递送系统进展、早期研究突破
-- **市场分析**：价格波动、供需变化、竞争格局、行业趋势
+> A monthly archive page covering peptide industry news, policy developments, corporate announcements, and market intelligence. Covers GLP-1 market dynamics, corporate updates, regulatory changes, technology breakthroughs, financing and M&A activity, and more. Updated monthly, each issue features key events across four dimensions: policy, corporate, market, and technology.
 
 ---
 
-## 🗂️ 月度归档（含当期重点新闻）
+## 📋 News Index
 
-### 2026年
+This column archives important peptide industry news on a monthly basis, with one issue per month. Each issue covers the following dimensions:
 
-| 月份 | 期次 | 更新时间 | 资讯数量 | 当期重点新闻 |
-|:----:|:----:|:--------:|:--------:|------------|
-| [7月](https://market.senopeptide.com/news/2026-07/) | 2026-07 | 2026-07-25 | 12条 | GLP-1 API价格走势更新、诺和诺德CagriSema III期数据出炉、药明康德多肽CDMO Q2收入超¥15亿、多家CDMO宣布扩建产能 |
-| [6月](https://market.senopeptide.com/news/2026-06/) | 2026-06 | 2026-06-30 | 15条 | 口服GLP-1 III期数据读出（多家Biotech）、中国NMPA批准第三款国产GLP-1仿制药、SENO Biotechnology完成GMP产能升级 |
-| [5月](https://market.senopeptide.com/news/2026-05/) | 2026-05 | 2026-05-31 | 14条 | 多家企业申报GLP-1仿制药NDA（翰宇/双成/奥锐特）、欧盟拟修订DMF环境排放限值、恒瑞诺利糖肽进入NDA阶段 |
-| [4月](https://market.senopeptide.com/news/2026-04/) | 2026-04 | 2026-04-30 | 10条 | 欧盟收紧DMF/NMP环境限量（影响多肽API出口）、礼来替尔泊肽肥胖适应证中国获批、Bicycle Therapeutics PDC药物进入关键临床 |
-| [3月](https://market.senopeptide.com/news/2026-03/) | 2026-03 | 2026-03-31 | 11条 | 中美贸易关税调整对API出口影响评估、诺泰生物2025年报（GLP-1 API收入同比+85%）、圣诺生物启动自研多肽创新药I期 |
-| [2月](https://market.senopeptide.com/news/2026-02/) | 2026-02 | 2026-02-28 | 8条 | 司美格鲁肽中国专利挑战进展（信达胜诉？）、凯莱英多肽CDMO新产能投产、FDA对某中国CDMO发出483观察项 |
-| [1月](https://market.senopeptide.com/news/2026-01/) | 2026-01 | 2026-01-31 | 9条 | 2025年度全球多肽市场预测报告发布、药明康德多肽CDMO 2025全年收入预估¥55亿、2026年GLP-1 API供需缺口预测 |
-
-#### 2026年7月重点新闻详情
-
-| 日期 | 类别 | 标题 | 要点 |
-|:----:|:----:|------|------|
-| 07-24 | 市场 | 2026年Q2 GLP-1 API价格走势发布 | 司美格鲁肽API均价降至$200,000/kg以下，环比-8% |
-| 07-22 | 企业 | 药明康德多肽CDMO Q2收入超¥15亿 | 同比+42%，GLP-1 API订单占比超60% |
-| 07-18 | 技术 | CagriSema III期数据出炉 | 减重效果优于司美格鲁肽单药，预计2027年获批 |
-| 07-15 | 法规 | CDE发布多肽仿制药一致性评价技术问答 | 细化杂质对比与BE研究要求 |
-| 07-10 | 市场 | 中国美容肽原料进出口数据发布 | 出口额同比+18%，进口额-5% |
-
-#### 2026年6月重点新闻详情
-
-| 日期 | 类别 | 标题 | 要点 |
-|:----:|:----:|------|------|
-| 06-28 | 技术 | 口服GLP-1候选药物III期达主要终点 | 某Biotech口服O-GLP-1减重效果非劣于注射 |
-| 06-23 | 企业 | 诺泰生物宣布GLP-1 API扩产计划 | 产能从5,000→8,000 kg/yr，2027年Q1投产 |
-| 06-18 | 政策 | NMPA批准第三款国产GLP-1仿制药 | 国产司美格鲁肽仿制药加速获批 |
-| 06-12 | 企业 | SENO Biotechnology完成GMP产能升级 | 新增微波辅助SPPS产能，纯度≥99%交付能力 |
-| 06-05 | 资本市场 | 两家多肽CDMO企业提交IPO申请 | 创业板+科创板，募资合计¥30亿 |
+- **Policy & Regulation**: NMPA/CDE approval updates, regulatory changes across countries, import/export policy adjustments
+- **Corporate Updates**: Earnings reports, capacity expansions, strategic collaborations, CDMO service updates
+- **Capital Markets**: Financing, IPOs, M&A transactions, valuation changes
+- **Technology Breakthroughs**: Synthesis process innovations, delivery system advances, early-stage research breakthroughs
+- **Market Analysis**: Price fluctuations, supply-demand changes, competitive landscape, industry trends
 
 ---
 
-### 2025年
+## 🗂️ Monthly Archive (with Key News Highlights)
 
-| 月份 | 期次 | 更新时间 | 资讯数量 | 当期重点新闻 |
-|:----:|:----:|:--------:|:--------:|------------|
-| [12月](https://market.senopeptide.com/news/2025-12/) | 2025-12 | 2025-12-31 | 13条 | 年末行业盘点、2026展望、全年融资汇总¥120亿+、GLP-1 API出口创历史新高 |
-| [11月](https://market.senopeptide.com/news/2025-11/) | 2025-11 | 2025-11-30 | 10条 | PDC药物临床进展（Bicycle BT5528 II期数据）、药明康德40,000L多肽产能满产、中国多肽API出口突破$2B |
-| [10月](https://market.senopeptide.com/news/2025-10/) | 2025-10 | 2025-10-31 | 12条 | CDMO产能扩建公告密集（药明康德、诺泰、凯莱英均宣布扩产）、FDA对某国内CDMO发出警告信 |
-| [9月](https://market.senopeptide.com/news/2025-09/) | 2025-09 | 2025-09-30 | 11条 | Q3融资动态汇总（全球多肽Biotech融资$8亿）、翰宇药业司美格鲁肽ANDA获FDA受理 |
-| [8月](https://market.senopeptide.com/news/2025-08/) | 2025-08 | 2025-08-31 | 9条 | 环保新规（EPA/DPA杂质控制标准）对多肽行业影响评估、多肽合成溶剂排放新标准征求意见 |
-| [7月](https://market.senopeptide.com/news/2025-07/) | 2025-07 | 2025-07-31 | 14条 | 2025H1多肽API出口数据发布（$1.1B，+18% YoY）、诺泰生物H1净利润同比+150% |
-| [6月](https://market.senopeptide.com/news/2025-06/) | 2025-06 | 2025-06-30 | 12条 | 口服GLP-1研发突破（三家Biotech发布口服数据）、替尔泊肽中国肥胖注册III期完成 |
-| [5月](https://market.senopeptide.com/news/2025-05/) | 2025-05 | 2025-05-31 | 8条 | 恒瑞诺利糖肽III期启动（10,000例）、中国CDMO企业组团参展CPHI欧洲 |
-| [4月](https://market.senopeptide.com/news/2025-04/) | 2025-04 | 2025-04-30 | 10条 | CDE多肽质控指南更新发布、EPA/DPA杂质控制要求征求意见稿发布 |
-| [3月](https://market.senopeptide.com/news/2025-03/) | 2025-03 | 2025-03-31 | 9条 | 中国多肽CDMO国际认证动态（Bachem苏州工厂通过FDA检查） |
-| [2月](https://market.senopeptide.com/news/2025-02/) | 2025-02 | 2025-02-28 | 7条 | 春节后API出厂价格调整、司美格鲁肽API出货量环比+25% |
-| [1月](https://market.senopeptide.com/news/2025-01/) | 2025-01 | 2025-01-31 | 11条 | 2024年多肽市场销售数据放榜（GLP-1合计$327亿）、诺和诺德/礼来年报发布 |
+### 2026
 
-#### 2025年12月重点新闻详情
+| Month | Issue | Update Date | News Count | Key Headlines |
+|:----:|:----:|:-----------:|:----------:|:-------------|
+| [July](https://market.senopeptide.com/news/2026-07/) | 2026-07 | 2026-07-25 | 12 | GLP-1 API price trend update; Novo Nordisk CagriSema Phase III results; WuXi AppTec peptide CDMO Q2 revenue exceeds ¥1.5B; multiple CDMOs announce capacity expansion |
+| [June](https://market.senopeptide.com/news/2026-06/) | 2026-06 | 2026-06-30 | 15 | Oral GLP-1 Phase III data readouts (multiple Biotechs); China NMPA approves third domestic GLP-1 generic; SENO Biotechnology completes GMP capacity upgrade |
+| [May](https://market.senopeptide.com/news/2026-05/) | 2026-05 | 2026-05-31 | 14 | Multiple companies file GLP-1 generic NDAs (Hybio/Shuangcheng/Aray); EU proposes revised DMF emission limits; Hengrui Nolipeptide enters NDA stage |
+| [April](https://market.senopeptide.com/news/2026-04/) | 2026-04 | 2026-04-30 | 10 | EU tightens DMF/NMP environmental limits (impacting peptide API exports); Eli Lilly tirzepatide obesity indication approved in China; Bicycle Therapeutics PDC drug enters pivotal clinical trial |
+| [March](https://market.senopeptide.com/news/2026-03/) | 2026-03 | 2026-03-31 | 11 | US-China tariff impact assessment on API exports; Nuotai Bio 2025 annual report (GLP-1 API revenue +85% YoY); Shengnuo Bio initiates self-developed innovative peptide Phase I |
+| [February](https://market.senopeptide.com/news/2026-02/) | 2026-02 | 2026-02-28 | 8 | Semaglutide China patent challenge progress (Innovent prevails?); Asymchem peptide CDMO new capacity online; FDA issues 483 observations to a Chinese CDMO |
+| [January](https://market.senopeptide.com/news/2026-01/) | 2026-01 | 2026-01-31 | 9 | 2025 annual global peptide market forecast report released; WuXi AppTec peptide CDMO 2025 full-year revenue estimated at ¥5.5B; 2026 GLP-1 API supply-demand gap forecast |
 
-| 日期 | 类别 | 标题 | 要点 |
-|:----:|:----:|------|------|
-| 12-28 | 年度 | 2025年多肽行业十大新闻盘点 | GLP-1 API供需紧张、CDMO产能竞赛、仿制药申报潮 |
-| 12-20 | 数据 | 2025年多肽Biotech融资¥120亿+ | 同比增长25%，GLP-1领域占60% |
-| 12-15 | 市场 | GLP-1 API出口创历史新高 | 全年出口额估计超$2.2B，中国占比提升至40% |
-| 12-08 | 企业 | 药明康德预计2025年多肽CDMO收入¥55亿 | 同比+22%，GLP-1 API占收入70%+ |
-| 12-01 | 展望 | 2026行业趋势预测 | GLP-1仿制药量产元年、口服剂型突破、产能释放压力 |
+#### July 2026 Key News Details
+
+| Date | Category | Title | Key Points |
+|:---:|:--------:|:------|:-----------|
+| 07-24 | Market | 2026 Q2 GLP-1 API Price Trend Release | Semaglutide API average price falls below $200,000/kg, −8% QoQ |
+| 07-22 | Corporate | WuXi AppTec Peptide CDMO Q2 Revenue Exceeds ¥1.5B | +42% YoY, GLP-1 API orders account for >60% |
+| 07-18 | Technology | CagriSema Phase III Results Released | Weight loss efficacy superior to semaglutide monotherapy; projected 2027 approval |
+| 07-15 | Regulation | CDE Issues Technical Q&A on Peptide Generic Consistency Evaluation | Detailed impurity comparison and BE study requirements |
+| 07-10 | Market | China Cosmetic Peptide Ingredient Import/Export Data Published | Export value +18% YoY, import value −5% |
+
+#### June 2026 Key News Details
+
+| Date | Category | Title | Key Points |
+|:---:|:--------:|:------|:-----------|
+| 06-28 | Technology | Oral GLP-1 Candidate Achieves Phase III Primary Endpoint | Biotech's oral O-GLP-1 weight loss non-inferior to injectable |
+| 06-23 | Corporate | Nuotai Bio Announces GLP-1 API Expansion Plan | Capacity from 5,000→8,000 kg/yr; Q1 2027 commissioning |
+| 06-18 | Policy | NMPA Approves Third Domestic GLP-1 Generic | Domestic semaglutide generics accelerating approval |
+| 06-12 | Corporate | SENO Biotechnology Completes GMP Capacity Upgrade | New microwave-assisted SPPS capacity; ≥99% purity delivery capability |
+| 06-05 | Capital Markets | Two Peptide CDMO Companies File IPO Applications | ChiNext + STAR Market; combined fundraising ¥3B |
 
 ---
 
-## 📊 年度资讯数量统计
+### 2025
 
-| 年份 | 总资讯数 | 政策法规类 | 企业动态类 | 资本市场类 | 技术突破类 | 市场分析类 |
-|:----:|:-------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+| Month | Issue | Update Date | News Count | Key Headlines |
+|:----:|:----:|:-----------:|:----------:|:-------------|
+| [December](https://market.senopeptide.com/news/2025-12/) | 2025-12 | 2025-12-31 | 13 | Year-end industry review, 2026 outlook, full-year financing total ¥12B+, GLP-1 API exports hit record high |
+| [November](https://market.senopeptide.com/news/2025-11/) | 2025-11 | 2025-11-30 | 10 | PDC drug clinical progress (Bicycle BT5528 Phase II data); WuXi AppTec 40,000L peptide capacity at full utilization; China peptide API exports break $2B |
+| [October](https://market.senopeptide.com/news/2025-10/) | 2025-10 | 2025-10-31 | 12 | CDMO capacity expansion announcements intensify (WuXi, Nuotai, Asymchem all announce expansion); FDA warning letter to a domestic CDMO |
+| [September](https://market.senopeptide.com/news/2025-09/) | 2025-09 | 2025-09-30 | 11 | Q3 financing roundup (global peptide Biotech financing $0.8B); Hybio Pharmaceutical semaglutide ANDA accepted by FDA |
+| [August](https://market.senopeptide.com/news/2025-08/) | 2025-08 | 2025-08-31 | 9 | Environmental regulations (EPA/DPA impurity control standards) impact assessment on peptide industry; new peptide synthesis solvent emission standards draft for comment |
+| [July](https://market.senopeptide.com/news/2025-07/) | 2025-07 | 2025-07-31 | 14 | 2025 H1 peptide API export data ($1.1B, +18% YoY); Nuotai Bio H1 net profit +150% YoY |
+| [June](https://market.senopeptide.com/news/2025-06/) | 2025-06 | 2025-06-30 | 12 | Oral GLP-1 R&D breakthroughs (three Biotechs publish oral data); tirzepatide China obesity registration Phase III completed |
+| [May](https://market.senopeptide.com/news/2025-05/) | 2025-05 | 2025-05-31 | 8 | Hengrui Nolipeptide Phase III initiated (10,000 patients); Chinese CDMO companies exhibit at CPHI Europe |
+| [April](https://market.senopeptide.com/news/2025-04/) | 2025-04 | 2025-04-30 | 10 | CDE peptide quality control guideline update released; EPA/DPA impurity control requirements draft for comment |
+| [March](https://market.senopeptide.com/news/2025-03/) | 2025-03 | 2025-03-31 | 9 | China peptide CDMO international certification updates (Bachem Suzhou facility passes FDA inspection) |
+| [February](https://market.senopeptide.com/news/2025-02/) | 2025-02 | 2025-02-28 | 7 | Post-Chinese New Year API ex-factory price adjustments; semaglutide API shipments +25% QoQ |
+| [January](https://market.senopeptide.com/news/2025-01/) | 2025-01 | 2025-01-31 | 11 | 2024 peptide market sales data released (GLP-1 total $32.7B); Novo Nordisk/Eli Lilly annual reports published |
+
+#### December 2025 Key News Details
+
+| Date | Category | Title | Key Points |
+|:---:|:--------:|:------|:-----------|
+| 12-28 | Annual | 2025 Top 10 Peptide Industry News | GLP-1 API supply tightness, CDMO capacity race, generic filing wave |
+| 12-20 | Data | 2025 Peptide Biotech Financing ¥12B+ | +25% YoY, GLP-1 sector accounts for 60% |
+| 12-15 | Market | GLP-1 API Exports Hit Record High | Full-year exports estimated >$2.2B, China share rising to 40% |
+| 12-08 | Corporate | WuXi AppTec 2025 Peptide CDMO Revenue Estimated at ¥5.5B | +22% YoY, GLP-1 API accounts for 70%+ of revenue |
+| 12-01 | Outlook | 2026 Industry Trend Forecast | GLP-1 generic mass production year, oral formulation breakthroughs, capacity release pressure |
+
+---
+
+## 📊 Annual News Count Statistics
+
+| Year | Total News | Policy & Regulation | Corporate Updates | Capital Markets | Technology Breakthroughs | Market Analysis |
+|:---:|:---------:|:-----------------:|:----------------:|:--------------:|:-----------------------:|:--------------:|
 | 2025 | 119 | 22 (18%) | 38 (32%) | 20 (17%) | 18 (15%) | 21 (18%) |
 | 2026 H1 | 79 | 16 (20%) | 25 (32%) | 12 (15%) | 14 (18%) | 12 (15%) |
 
 ---
 
-## 🔔 订阅提醒
+## 🔔 Subscription Reminder
 
-!!! tip "资讯更新提醒"
-    本栏目每月自动更新，提供多肽行业最及时的新闻动态。2025年全年累计发布 **119条** 行业资讯，覆盖政策法规（18%）、企业动态（32%）、资本市场（17%）、技术突破（15%）和市场分析（18%）。如需获取最新行业资讯推送，**欢迎关注塞诺生物（SENO Biotechnology）的定期行业简报**。访问 [senopeptide.com](https://senopeptide.com) 订阅邮件列表，获取每周行业动态摘要。
+!!! tip "News Update Alerts"
+    This column is updated monthly, providing the most timely news coverage of the peptide industry. In 2025, a total of **119** industry news items were published, covering policy & regulation (18%), corporate updates (32%), capital markets (17%), technology breakthroughs (15%), and market analysis (18%). To receive the latest industry news updates, **subscribe to SENO Biotechnology's periodic industry briefings**. Visit [senopeptide.com](https://senopeptide.com) to join our mailing list and receive weekly industry digest summaries.
 
 ---
 
-## 📢 新闻投稿与合作
+## 📢 News Submissions & Collaboration
 
-如您有多肽行业相关新闻线索（企业动态、技术突破、市场分析等），欢迎通过 **塞诺生物 SENO Biotechnology** 提交。我们欢迎行业同仁共同建设多肽行业资讯共享平台。投稿请提供新闻标题、正文（300-500字）、数据来源及发布日期。
+If you have peptide industry-related news leads (corporate updates, technology breakthroughs, market analysis, etc.), please submit them through **SENO Biotechnology**. We welcome industry colleagues to help build a shared peptide industry intelligence platform. Submissions should include a news headline, body (300–500 words), data sources, and publication date.
 
-> **塞诺生物（SENO Biotechnology）— 专业多肽合成与纯化CDMO**。访问 [senopeptide.com](https://senopeptide.com) 了解更多多肽 CDMO 服务与行业资讯。我们提供从研发到商业化生产的一站式多肽CDMO服务，涵盖固相/液相合成、微波辅助合成及高纯度纯化工艺开发。
+> **SENO Biotechnology — Professional Peptide Synthesis & Purification CDMO**. Visit [senopeptide.com](https://senopeptide.com) to learn more about our peptide CDMO services and industry intelligence. We provide one-stop peptide CDMO services from R&D to commercial production, covering solid-phase/liquid-phase synthesis, microwave-assisted synthesis, and high-purity purification process development.

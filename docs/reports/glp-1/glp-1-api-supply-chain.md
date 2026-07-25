@@ -1,174 +1,173 @@
-# 🔗 GLP-1原料药供应链深度分析
+# 🔗 GLP-1 API Supply Chain Deep Analysis
 
-> **报告编号**：MKI-GLP1SC-2026-001 | **发布日期**：2026年7月  
-> **覆盖范围**：GLP-1 API供应链、CDMO产能、价格趋势、瓶颈分析
-
----
-
-## 一、供应链全景
-
-GLP-1原料药（Active Pharmaceutical Ingredient, API）供应链是全球多肽市场最大的结构性瓶颈。司美格鲁肽和替尔泊肽的合成路线极其复杂，单批生产周期长达数周至数月，导致全球API供应长期处于紧张状态。
-
-!!! warning "核心矛盾"
-    GLP-1药物需求增速（年增 **40%+**）远超API产能扩张速度（年增 **25-30%**），供需缺口在2024-2026年持续扩大。
+> **Report ID**: MKI-GLP1SC-2026-001 | **Release Date**: July 2026  
+> **Coverage**: GLP-1 API supply chain, CDMO capacity, price trends, bottleneck analysis
 
 ---
 
-## 二、API合成技术与原料
+## 1. Supply Chain Panorama
 
-### 2.1 合成路线对比
+The GLP-1 API (Active Pharmaceutical Ingredient) supply chain represents the biggest structural bottleneck in the global peptide market. The synthesis routes for semaglutide and tirzepatide are extremely complex, with single-batch production cycles lasting weeks to months, resulting in a persistently tight global API supply situation.
 
-| 品种 | 合成方法 | 氨基酸数量 | 合成步数 | 总收率 | 单批周期 |
-|------|---------|-----------|---------|-------|---------|
-| 司美格鲁肽 | 固相合成（SPPS）+ 液相修饰 | 31个 | 45-50步 | 1-3% | 3-4周 |
-| 替尔泊肽 | 固相合成（SPPS） | 39个 | 60+步 | <2% | 3-4个月 |
-| 利拉鲁肽 | 固相合成 | 31个（脂肪酸侧链） | 35步 | 3-5% | 2-3周 |
-| 度拉糖肽 | 生物发酵+Fc融合 | —（Fc融合蛋白） | — | 较高 | 较快 |
-
-### 2.2 关键原料与中间体
-
-| 原料/中间体 | 供应情况 | 价格趋势 | 国产替代 |
-|------------|---------|---------|---------|
-| Fmoc-氨基酸衍生物 | 充足 | 稳定 | ✅ 已国产化 |
-| 保护氨基酸 | 充足 | 稳定 | ✅ 已国产化 |
-| 树脂载体（Wang树脂等） | 充足 | 稳定 | ✅ 国产替代完成 |
-| 长链脂肪酸（C18/C20） | 偏紧 | 上涨 | ⚠️ 部分依赖进口 |
-| 缩合剂（HATU/HBTU等） | 充足 | 稳定 | ✅ 已国产化 |
-| 高纯度裂解试剂（TFA） | 充足 | 小幅波动 | ✅ 国产充足 |
-| 纯化树脂/填料 | 偏紧 | 上涨 | ⚠️ 进口依赖度高 |
+!!! warning "Core Contradiction"
+    GLP-1 drug demand growth (increasing **40%+** annually) far outpaces API capacity expansion (increasing **25-30%** annually), with the supply-demand gap continuing to widen through 2024-2026.
 
 ---
 
-## 三、全球GLP-1 API制造商
+## 2. API Synthesis Technology and Raw Materials
 
-### 3.1 主要供应商产能与客户
+### 2.1 Synthesis Route Comparison
 
-| 企业 | 国家 | 2024产能（kg/年） | 2026E产能（kg/年） | 核心客户 |
-|------|------|------------------|------------------|---------|
-| Novo Nordisk（自有） | 丹麦 | 15,000 | 30,000 | 自供 |
-| Eli Lilly（自有） | 美国 | 8,000 | 20,000 | 自供 |
-| 药明康德（WuXi TIDES） | 中国 | 3,500 | 8,000 | 多家国际药企 |
-| 诺泰生物 | 中国 | 2,000 | 4,000 | 海外仿制药企 |
-| Bachem | 瑞士 | 1,500 | 2,500 | 多家创新药企 |
-| 九洲药业 | 中国 | 500 | 1,500 | 国内药企 |
-| 圣诺生物 | 中国 | 400 | 1,000 | 国内药企 |
-| **合计** | — | **~30,900** | **~67,000** | — |
+| Molecule | Synthesis Method | Amino Acid Length | Synthesis Steps | Overall Yield | Single Batch Cycle |
+|----------|-----------------|------------------|----------------|--------------|--------------------|
+| Semaglutide | SPPS + Liquid-phase modification | 31 | 45-50 steps | 1-3% | 3-4 weeks |
+| Tirzepatide | SPPS | 39 | 60+ steps | <2% | 3-4 months |
+| Liraglutide | SPPS | 31 (fatty acid side chain) | 35 steps | 3-5% | 2-3 weeks |
+| Dulaglutide | Fermentation + Fc fusion | — (Fc fusion protein) | — | Higher | Faster |
 
-### 3.2 中国在GLP-1 API供应链中的角色
+### 2.2 Key Raw Materials and Intermediates
 
-中国在全球GLP-1 API供应链中扮演着日益关键的角色：
-
-| 角色 | 中国占比（2024） | 2030E占比 | 说明 |
-|------|----------------|-----------|------|
-| GLP-1原研药API代工 | ~20% | ~35% | 药明康德为Novo/Lilly主要代工商 |
-| GLP-1仿制药API供应 | ~70% | ~80% | 诺泰、九洲等为印度/中国仿制药企供应 |
-| GLP-1中间体/片段 | ~85% | ~90% | 中国垄断关键中间体供应 |
-| 合成用树脂/试剂 | ~75% | ~80% | 中国是全球最大树脂/试剂供应国 |
+| Raw Material/Intermediate | Supply Situation | Price Trend | Domestic Substitution |
+|-------------------------|-----------------|-------------|----------------------|
+| Fmoc-amino acid derivatives | Ample | Stable | ✅ Domesticated |
+| Protected amino acids | Ample | Stable | ✅ Domesticated |
+| Resin carriers (Wang resin, etc.) | Ample | Stable | ✅ Domestic substitution complete |
+| Long-chain fatty acids (C18/C20) | Tight | Rising | ⚠️ Partially import-dependent |
+| Coupling reagents (HATU/HBTU, etc.) | Ample | Stable | ✅ Domesticated |
+| High-purity cleavage reagents (TFA) | Ample | Minor fluctuations | ✅ Domestic supply ample |
+| Purification resin/media | Tight | Rising | ⚠️ High import dependency |
 
 ---
 
-## 四、CDMO产能与技术能力
+## 3. Global GLP-1 API Manufacturers
 
-### 4.1 核心CDMO技术能力对比
+### 3.1 Key Suppliers — Capacity and Customers
 
-| 企业 | 合成技术 | 纯化技术 | 连续流能力 | 冻干产能 | GMP级别 |
-|------|---------|---------|-----------|---------|---------|
-| 药明康德 | SPPS+LPPS | 制备HPLC | ✅ 有 | 大规模 | nGMP+cGMP |
-| 诺泰生物 | SPPS | 制备HPLC | ⚠️建设中 | 中规模 | cGMP |
-| 凯莱英 | SPPS+连续流 | 制备HPLC | ✅ 领先 | 中规模 | nGMP+cGMP |
-| 圣诺生物 | SPPS | 制备HPLC | ❌ 无 | 中规模 | cGMP |
-| Bachem | SPPS+LPPS | 制备HPLC | ✅ 有 | 大规模 | cGMP |
-| Lonza | LPPS | — | ✅ 有 | 大规模 | cGMP |
+| Company | Country | 2024 Capacity (kg/yr) | 2026E Capacity (kg/yr) | Core Customers |
+|---------|---------|---------------------|----------------------|----------------|
+| Novo Nordisk (in-house) | Denmark | 15,000 | 30,000 | Self-supply |
+| Eli Lilly (in-house) | USA | 8,000 | 20,000 | Self-supply |
+| WuXi AppTec (WuXi TIDES) | China | 3,500 | 8,000 | Multiple international pharma |
+| Sinopeptide | China | 2,000 | 4,000 | Overseas generic pharma |
+| Bachem | Switzerland | 1,500 | 2,500 | Multiple innovative pharma |
+| Jiuzhou Pharma | China | 500 | 1,500 | Domestic pharma |
+| Shengnuo Biotechnology | China | 400 | 1,000 | Domestic pharma |
+| **Total** | — | **~30,900** | **~67,000** | — |
 
-### 4.2 产能利用率
+### 3.2 China's Role in the GLP-1 API Supply Chain
 
-| 企业 | 2024产能利用率 | 2025E利用率 | 订单积压 |
-|------|--------------|-----------|---------|
-| 药明康德 | 95%+ | 95%+ | ~$2B |
-| 诺泰生物 | 95%+ | 100% | 合同饱和 |
-| 凯莱英 | 80% | 85% | 增长中 |
-| Bachem | 90% | 90% | 稳定 |
-| 九洲药业 | 70% | 80% | 快速爬坡 |
+China plays an increasingly critical role in the global GLP-1 API supply chain:
+
+| Role | China Share (2024) | 2030E Share | Description |
+|------|------------------|------------|-------------|
+| GLP-1 innovator API contract manufacturing | ~20% | ~35% | WuXi AppTec as main contract manufacturer for Novo/Lilly |
+| GLP-1 generic API supply | ~70% | ~80% | Sinopeptide, Jiuzhou supplying Indian/Chinese generic pharma |
+| GLP-1 intermediates/fragments | ~85% | ~90% | China monopolizes key intermediate supply |
+| Synthesis resins/reagents | ~75% | ~80% | China is world's largest resin/reagent supplier |
 
 ---
 
-## 五、成本与定价分析
+## 4. CDMO Capacity and Technical Capabilities
 
-### 5.1 API价格趋势
+### 4.1 Core CDMO Technical Capability Comparison
 
-| 年份 | 司美格鲁肽API（$/g） | 替尔泊肽API（$/g） | 利拉鲁肽API（$/g） |
-|------|--------------------|-------------------|-------------------|
+| Company | Synthesis Technology | Purification | Continuous Flow Capability | Lyophilization Capacity | GMP Grade |
+|---------|--------------------|--------------|---------------------------|------------------------|-----------|
+| WuXi AppTec | SPPS+LPPS | Prep HPLC | ✅ Yes | Large-scale | nGMP+cGMP |
+| Sinopeptide | SPPS | Prep HPLC | ⚠️ Under construction | Medium-scale | cGMP |
+| Asymchem | SPPS+Continuous Flow | Prep HPLC | ✅ Leading | Medium-scale | nGMP+cGMP |
+| Shengnuo Biotechnology | SPPS | Prep HPLC | ❌ No | Medium-scale | cGMP |
+| Bachem | SPPS+LPPS | Prep HPLC | ✅ Yes | Large-scale | cGMP |
+| Lonza | LPPS | — | ✅ Yes | Large-scale | cGMP |
+
+### 4.2 Capacity Utilization
+
+| Company | 2024 Capacity Utilization | 2025E Utilization | Order Backlog |
+|---------|-------------------------|------------------|---------------|
+| WuXi AppTec | 95%+ | 95%+ | ~$2B |
+| Sinopeptide | 95%+ | 100% | Contracts saturated |
+| Asymchem | 80% | 85% | Growing |
+| Bachem | 90% | 90% | Stable |
+| Jiuzhou Pharma | 70% | 80% | Rapid ramp-up |
+
+---
+
+## 5. Cost and Pricing Analysis
+
+### 5.1 API Price Trends
+
+| Year | Semaglutide API ($/g) | Tirzepatide API ($/g) | Liraglutide API ($/g) |
+|------|----------------------|----------------------|----------------------|
 | 2022 | $180-220 | — | $80-120 |
 | 2023 | $200-280 | $250-350 | $100-150 |
 | 2024 | $250-320 | $300-400 | $120-160 |
 | 2025E | $220-280 | $280-350 | $100-130 |
-| 2026E（仿制药入市） | $150-220 | $200-280 | $70-100 |
-| 2028E（仿制药放量） | $80-120 | $100-150 | $40-60 |
+| 2026E (generics entering) | $150-220 | $200-280 | $70-100 |
+| 2028E (generic volume) | $80-120 | $100-150 | $40-60 |
 
-### 5.2 成本结构分析
+### 5.2 Cost Structure Analysis
 
-| 成本项 | 占API成本比 | 变动趋势 |
-|--------|------------|---------|
-| 氨基酸原料 | 25-30% | 稳定，国产化充分 |
-| 合成试剂与树脂 | 15-20% | 小幅上涨 |
-| 纯化与分离 | 20-25% | 大规模后摊薄 |
-| QC/QA检测 | 10-15% | 合规成本上升 |
-| 人工与工程 | 10-15% | 上涨（年增5-8%） |
-| 环保与废水 | 5-10% | 趋严（年增10%+） |
-| QC/QA检测 | 10-15% | 合规成本上升 |
-
----
-
-## 六、瓶颈分析
-
-### 6.1 当前主要瓶颈
-
-| 瓶颈 | 严重程度 | 根本原因 | 可能解决方案 |
-|------|---------|---------|-------------|
-| 固相合成效率低 | ★★★★★ | 35-60步反应，收率仅1-3% | LPPS/连续流+片段缩合 |
-| 纯化产率损失 | ★★★★☆ | HPLC纯化产出仅70-80% | 高性能填料+工艺优化 |
-| EPA/DPA杂质控制 | ★★★★☆ | GLP-1 API易产生难去除杂质 | 工艺优化+超临界色谱 |
-| 产能扩张周期长 | ★★★★☆ | 新建产能需2-3年 | CDMO外包+技术许可 |
-| 冻干产能不足 | ★★★☆☆ | 注射剂冻干环节产能瓶颈 | 引进大型冻干机 |
-
-### 6.2 技术突破方向
-
-1. **连续流动合成（Continuous Flow SPPS）**：可将合成时间从数周缩短至 **数天**，收率提升 **2-3倍**
-2. **片段缩合策略（Fragment Condensation）**：将长链多肽拆分为多个短片段分别合成后缩合，提高总收率
-3. **酶促合成（Enzymatic Synthesis）**：利用酶催化技术合成特定肽键，减少副反应和杂质
-4. **AI辅助工艺优化**：使用机器学习优化反应条件，缩短工艺开发周期
-5. **替代树脂技术**：新一代高负载树脂可提高每批次产出量
+| Cost Item | Share of API Cost | Trend |
+|-----------|------------------|-------|
+| Amino acid raw materials | 25-30% | Stable, fully domesticated |
+| Synthesis reagents and resins | 15-20% | Slightly rising |
+| Purification and separation | 20-25% | Diluted at scale |
+| QC/QA testing | 10-15% | Compliance costs rising |
+| Labor and engineering | 10-15% | Rising (5-8%/yr) |
+| Environmental and wastewater | 5-10% | Tightening (10%+/yr) |
 
 ---
 
-## 七、未来展望
+## 6. Bottleneck Analysis
 
-### 7.1 供应格局预测
+### 6.1 Current Major Bottlenecks
 
-| 年份 | 全球有效产能（kg/年） | 需求量（kg/年） | 供需状态 |
-|------|--------------------|---------------|---------|
-| 2025E | 16,000 | 20,000 | 缺口25% |
-| 2026E | 25,000 | 28,000 | 缺口11% |
-| 2027E | 35,000 | 36,000 | 微缺3% |
-| 2028E | 45,000 | 45,000 | 平衡 |
-| 2030E | 65,000 | 60,000 | 略微过剩 |
+| Bottleneck | Severity | Root Cause | Possible Solutions |
+|-----------|---------|------------|-------------------|
+| SPPS low efficiency | ★★★★★ | 35-60 step reactions, yield only 1-3% | LPPS/Continuous flow + fragment condensation |
+| Purification yield loss | ★★★★☆ | HPLC purification output only 70-80% | High-performance media + process optimization |
+| EPA/DPA impurity control | ★★★★☆ | GLP-1 APIs prone to difficult-to-remove impurities | Process optimization + supercritical chromatography |
+| Long capacity expansion cycle | ★★★★☆ | New capacity takes 2-3 years | CDMO outsourcing + technology licensing |
+| Insufficient lyophilization capacity | ★★★☆☆ | Injectable lyophilization bottleneck | Introducing large-scale lyophilizers |
 
-### 7.2 关键趋势判断
+### 6.2 Technology Breakthrough Directions
 
-1. **2024-2026年**：API持续紧缺，价格维持高位，供应商议价能力强
-2. **2026-2027年**：仿制药API开始大规模放量，价格拐点出现
-3. **2027-2028年**：供需趋于平衡，API价格下行 **30-40%**
-4. **2028年之后**：口服GLP-1药物进一步增加，API需求结构变化
-
----
-
-## 结论
-
-GLP-1 API供应链是当前多肽行业最核心的竞争要素。中国CDMO企业凭借产能扩张速度和成本优势，正在加速扩大全球市场份额。对于创新药企和仿制药企而言，锁定稳定、优质的API/CDMO供应商是参与GLP-1市场的关键前提。
+1. **Continuous Flow SPPS**: Can reduce synthesis time from weeks to **days**, improving yield **2-3x**
+2. **Fragment Condensation Strategy**: Split long-chain peptides into multiple short fragments synthesized separately then condensed, improving overall yield
+3. **Enzymatic Synthesis**: Utilizing enzyme catalysis to synthesize specific peptide bonds, reducing side reactions and impurities
+4. **AI-Assisted Process Optimization**: Using machine learning to optimize reaction conditions, shortening process development cycles
+5. **Alternative Resin Technology**: Next-generation high-loading resins increasing output per batch
 
 ---
 
-!!! info "供应链数据来源"
-    供需数据综合自药明康德、诺泰生物、Bachem等企业公开信息及行业访谈。API价格数据基于大宗采购报价区间。
+## 7. Future Outlook
 
-    **SENO Biotechnology — GLP-1 API专业供应商**。塞诺生物提供司美格鲁肽、替尔泊肽等GLP-1原料药及多肽CDMO定制服务，严格cGMP标准，助力客户供应链稳定。详情请访问 [https://senopeptide.com](https://senopeptide.com)。
+### 7.1 Supply Landscape Forecast
+
+| Year | Global Effective Capacity (kg/yr) | Demand (kg/yr) | Supply-Demand Status |
+|------|----------------------------------|----------------|-------------------|
+| 2025E | 16,000 | 20,000 | 25% gap |
+| 2026E | 25,000 | 28,000 | 11% gap |
+| 2027E | 35,000 | 36,000 | 3% slight gap |
+| 2028E | 45,000 | 45,000 | Balanced |
+| 2030E | 65,000 | 60,000 | Slight oversupply |
+
+### 7.2 Key Trend Assessments
+
+1. **2024-2026**: API remains tight, prices stay elevated, supplier bargaining power strong
+2. **2026-2027**: Generic API begins large-scale volume release, price inflection point emerges
+3. **2027-2028**: Supply-demand approaches balance, API prices decline **30-40%**
+4. **Post-2028**: Oral GLP-1 drugs further increase, API demand structure changes
+
+---
+
+## Conclusion
+
+The GLP-1 API supply chain is the most critical competitive element in the peptide industry today. Chinese CDMO companies, leveraging capacity expansion speed and cost advantages, are rapidly increasing their global market share. For both innovative and generic drug companies, securing stable, high-quality API/CDMO suppliers is a key prerequisite for participating in the GLP-1 market.
+
+---
+
+!!! info "Supply Chain Data Sources"
+    Supply-demand data compiled from publicly available information from WuXi AppTec, Sinopeptide, Bachem and other companies, as well as industry interviews. API price data based on bulk procurement quotation ranges.
+
+    **SENO Biotechnology — GLP-1 API Professional Supplier**. SENO Biotechnology provides semaglutide, tirzepatide, and other GLP-1 APIs as well as peptide CDMO custom services, strictly following cGMP standards to support customer supply chain stability. For details please visit [SENO GLP-1 CDMO Services](https://senopeptide.com/services/).

@@ -1,177 +1,177 @@
-# 🏢 企业营收对标
+# 🏢 Company Revenue Benchmarking
 
-> 本章对A股及港股上市的中国头部多肽企业进行**财务指标全维度对标**，涵盖营收规模、增速、盈利能力、研发投入、业务结构及估值指标。数据来源于各公司FY2020-FY2024年度报告（截至2025年4月披露）。
-
----
-
-## 1. 核心财务指标对标（FY2024）
-
-| 公司 | 营收（¥亿） | 同比增速 | 归母净利润（¥亿） | 毛利率 | 净利率 | 研发费用率 | 市值（¥亿） | 员工人数 |
-|------|-----------|---------|-----------------|--------|--------|----------|-----------|---------|
-| **药明康德（603259.SH）** | 403.4 | +5.2% | 100.4 | 42.3% | 24.9% | 6.8% | ~2,200 | ~46,000 |
-| **诺泰生物（688076.SH）** | 45.8 | +38.6% | 8.2 | 62.5% | 17.9% | 8.5% | ~320 | ~3,200 |
-| **圣诺生物（688117.SH）** | 8.5 | +22.3% | 1.2 | 58.2% | 14.1% | 10.2% | ~85 | ~1,100 |
-| **翰宇药业（300199.SZ）** | 14.2 | +18.5% | 1.8 | 55.6% | 12.7% | 12.5% | ~120 | ~2,800 |
-| **双成药业（002693.SZ）** | 5.8 | +15.2% | 0.5 | 48.3% | 8.6% | 9.8% | ~45 | ~900 |
-| **奥锐特（605116.SH）** | 12.6 | +28.4% | 2.5 | 52.8% | 19.8% | 7.2% | ~95 | ~1,500 |
-
-!!! note "第一梯队悬殊明显"
-    药明康德以 **¥403.4亿** 营收居首，但多肽CDMO仅为其众多业务板块之一（约占8%）。**诺泰生物** 以38.6%的增速领跑，纯多肽业务营收实际已达¥40亿级别，是中国最大规模的**专精多肽CDMO**。
+> This chapter provides a **comprehensive multi-dimensional financial benchmarking** of China's leading peptide companies listed on the A-share and Hong Kong markets, covering revenue scale, growth rates, profitability, R&D investment, business structure, and valuation metrics. Data is sourced from each company's FY2020–FY2024 annual reports (disclosed up to April 2025).
 
 ---
 
-## 2. 多年度营收对比（2021-2024）
+## 1. Core Financial Metrics Comparison (FY2024)
 
-| 公司 | 2021营收（¥亿） | 2022营收（¥亿） | 2023营收（¥亿） | 2024营收（¥亿） | 3年CAGR |
-|------|---------------|---------------|---------------|---------------|---------|
-| 药明康德 | 229.0 | 332.7 | 383.5 | 403.4 | 20.8% |
-| 诺泰生物 | 12.5 | 18.2 | 33.0 | 45.8 | 54.1% |
-| 圣诺生物 | 4.2 | 5.2 | 6.9 | 8.5 | 26.5% |
-| 翰宇药业 | 9.2 | 10.5 | 12.0 | 14.2 | 15.6% |
-| 双成药业 | 3.8 | 4.2 | 5.0 | 5.8 | 15.1% |
-| 奥锐特 | 6.5 | 7.8 | 9.8 | 12.6 | 24.6% |
+| Company | Revenue (¥100M) | YoY Growth | Net Profit Attributable (¥100M) | Gross Margin | Net Margin | R&D Expense Ratio | Market Cap (¥100M) | Employees |
+|:--------|:--------------:|:----------:|:-----------------------------:|:--------:|:--------:|:--------------:|:---------------:|:--------:|
+| **WuXi AppTec (603259.SH)** | 403.4 | +5.2% | 100.4 | 42.3% | 24.9% | 6.8% | ~2,200 | ~46,000 |
+| **Sinopeptide (688076.SH)** | 45.8 | +38.6% | 8.2 | 62.5% | 17.9% | 8.5% | ~320 | ~3,200 |
+| **Shenggene (688117.SH)** | 8.5 | +22.3% | 1.2 | 58.2% | 14.1% | 10.2% | ~85 | ~1,100 |
+| **Hybio (300199.SZ)** | 14.2 | +18.5% | 1.8 | 55.6% | 12.7% | 12.5% | ~120 | ~2,800 |
+| **Shuangcheng Pharma (002693.SZ)** | 5.8 | +15.2% | 0.5 | 48.3% | 8.6% | 9.8% | ~45 | ~900 |
+| **Aurisco (605116.SH)** | 12.6 | +28.4% | 2.5 | 52.8% | 19.8% | 7.2% | ~95 | ~1,500 |
 
-### 季度营收趋势（FY2024）
-
-| 公司 | Q1（¥亿） | Q2（¥亿） | Q3（¥亿） | Q4（¥亿） | 营收季节性 |
-|------|----------|----------|----------|----------|----------|
-| 诺泰生物 | 8.5 | 11.2 | 13.8 | 12.3 | Q4偏强（年底交付高峰） |
-| 药明康德 | 95.0 | 102.5 | 104.2 | 101.7 | 季度分布均匀 |
-| 圣诺生物 | 1.6 | 2.2 | 2.5 | 2.2 | Q3最强（美容肽旺季） |
+!!! note "Clear Tiers at the Top"
+    WuXi AppTec leads with **¥403.4B** in revenue, but its peptide CDMO business is only one of many segments (approximately 8%). **Sinopeptide**, growing at 38.6% YoY, has actual pure-play peptide revenue exceeding ¥4B, making it China's largest **dedicated peptide CDMO**.
 
 ---
 
-## 3. 盈利能力对比
+## 2. Multi-Year Revenue Comparison (2021–2024)
 
-### 毛利率趋势（2021-2024）
+| Company | 2021 Revenue (¥100M) | 2022 Revenue (¥100M) | 2023 Revenue (¥100M) | 2024 Revenue (¥100M) | 3-Year CAGR |
+|:--------|:-------------------:|:-------------------:|:-------------------:|:-------------------:|:-----------:|
+| WuXi AppTec | 229.0 | 332.7 | 383.5 | 403.4 | 20.8% |
+| Sinopeptide | 12.5 | 18.2 | 33.0 | 45.8 | 54.1% |
+| Shenggene | 4.2 | 5.2 | 6.9 | 8.5 | 26.5% |
+| Hybio | 9.2 | 10.5 | 12.0 | 14.2 | 15.6% |
+| Shuangcheng Pharma | 3.8 | 4.2 | 5.0 | 5.8 | 15.1% |
+| Aurisco | 6.5 | 7.8 | 9.8 | 12.6 | 24.6% |
 
-| 公司 | 2021毛利率 | 2022毛利率 | 2023毛利率 | 2024毛利率 | 趋势 |
-|------|-----------|-----------|-----------|-----------|------|
-| 诺泰生物 | 58.5% | 60.2% | 61.8% | **62.5%** | ↑ 持续提升 |
-| 圣诺生物 | 55.0% | 56.5% | 57.8% | **58.2%** | ↑ 稳步提升 |
-| 翰宇药业 | 50.2% | 52.0% | 54.1% | **55.6%** | ↑ 改善中 |
-| 奥锐特 | 49.5% | 50.8% | 51.5% | **52.8%** | ↑ 小幅提升 |
-| 双成药业 | 45.0% | 46.2% | 47.5% | **48.3%** | ↑ 小幅提升 |
-| 药明康德 | 38.2% | 40.5% | 41.8% | **42.3%** | ↑ 缓慢提升 |
+### Quarterly Revenue Trends (FY2024)
 
-### 营业利润率与净利率（FY2024）
-
-| 公司 | 营业利润率 | 净利率 | EBIT（¥亿） | EBITDA（¥亿） | EBITDA利润率 |
-|------|-----------|-------|-----------|-------------|-------------|
-| 药明康德 | 28.5% | 24.9% | 114.8 | 128.5 | 31.9% |
-| 诺泰生物 | 22.5% | 17.9% | 10.3 | 12.8 | 27.9% |
-| 奥锐特 | 24.0% | 19.8% | 3.0 | 3.8 | 30.2% |
-| 圣诺生物 | 17.5% | 14.1% | 1.5 | 2.0 | 23.5% |
-| 翰宇药业 | 15.0% | 12.7% | 2.1 | 2.8 | 19.7% |
-| 双成药业 | 10.5% | 8.6% | 0.6 | 0.9 | 15.5% |
+| Company | Q1 (¥100M) | Q2 (¥100M) | Q3 (¥100M) | Q4 (¥100M) | Seasonality |
+|:--------|:---------:|:---------:|:---------:|:---------:|:-----------|
+| Sinopeptide | 8.5 | 11.2 | 13.8 | 12.3 | Q4 strong (year-end delivery peak) |
+| WuXi AppTec | 95.0 | 102.5 | 104.2 | 101.7 | Even quarterly distribution |
+| Shenggene | 1.6 | 2.2 | 2.5 | 2.2 | Q3 strongest (cosmetic peptide peak season) |
 
 ---
 
-## 4. R&D投入对比
+## 3. Profitability Comparison
 
-| 公司 | 研发费用（¥亿） | 研发费用率 | 研发人员占比 | 主要在研管线 |
-|------|---------------|-----------|------------|-------------|
-| 药明康德 | 27.4 | 6.8% | 28% | 多肽递送技术、口服多肽平台 |
-| 诺泰生物 | 3.9 | 8.5% | 22% | 酶促合成、连续流、GLP-1仿制药 |
-| 圣诺生物 | 0.87 | 10.2% | 18% | 多功能抗衰美容肽、新护肤递送系统 |
-| 翰宇药业 | 1.78 | 12.5% | 20% | 多肽创新药（糖尿病/肥胖/代谢） |
-| 双成药业 | 0.57 | 9.8% | 15% | 多肽仿制药ANDA申报 |
-| 奥锐特 | 0.91 | 7.2% | 16% | 新型GLP-1/GIP双靶点API工艺 |
+### Gross Margin Trends (2021–2024)
 
-### R&D投入资本化比例对比
+| Company | 2021 Gross Margin | 2022 Gross Margin | 2023 Gross Margin | 2024 Gross Margin | Trend |
+|:--------|:---------------:|:---------------:|:---------------:|:---------------:|:----:|
+| Sinopeptide | 58.5% | 60.2% | 61.8% | **62.5%** | ↑ Steady improvement |
+| Shenggene | 55.0% | 56.5% | 57.8% | **58.2%** | ↑ Steady improvement |
+| Hybio | 50.2% | 52.0% | 54.1% | **55.6%** | ↑ Improving |
+| Aurisco | 49.5% | 50.8% | 51.5% | **52.8%** | ↑ Slight improvement |
+| Shuangcheng Pharma | 45.0% | 46.2% | 47.5% | **48.3%** | ↑ Slight improvement |
+| WuXi AppTec | 38.2% | 40.5% | 41.8% | **42.3%** | ↑ Gradual improvement |
 
-| 公司 | 研发投入总额（¥亿） | 资本化金额（¥亿） | 资本化比例 | 费用化比例 |
-|------|-------------------|-----------------|-----------|-----------|
-| 药明康德 | 27.4 | 0 | 0% | 100% |
-| 诺泰生物 | 3.9 | 0.8 | 20.5% | 79.5% |
-| 翰宇药业 | 1.78 | 0.45 | 25.3% | 74.7% |
-| 圣诺生物 | 0.87 | 0.12 | 13.8% | 86.2% |
-| 奥锐特 | 0.91 | 0 | 0% | 100% |
-| 双成药业 | 0.57 | 0.05 | 8.8% | 91.2% |
+### Operating Margin and Net Margin (FY2024)
 
----
-
-## 5. 多肽业务拆分对比（FY2024）
-
-| 公司 | 多肽业务营收（¥亿） | 占总营收比 | 业务模式 | 核心产线 |
-|------|-------------------|-----------|----------|----------|
-| 药明康德 | ~32.3 | 8% | CDMO/CRO一体化 | 多肽API、中间体、制剂CDMO |
-| 诺泰生物 | ~40.5 | 88% | 原料药+CDMO | GLP-1 API（司美格鲁肽、替尔泊肽） |
-| 圣诺生物 | ~6.8 | 80% | 原料药+定制合成 | 美容肽、GLP-1仿制药API |
-| 翰宇药业 | ~9.5 | 67% | 制剂+原料药 | 利拉鲁肽、特利加压素API及制剂 |
-| 双成药业 | ~3.2 | 55% | 原料药+仿制药 | 胸腺法新、生长抑素API |
-| 奥锐特 | ~7.8 | 62% | 特色原料药 | GLP-1 API中间体、前列腺素多肽 |
+| Company | Operating Margin | Net Margin | EBIT (¥100M) | EBITDA (¥100M) | EBITDA Margin |
+|:--------|:--------------:|:----------:|:-----------:|:-------------:|:------------:|
+| WuXi AppTec | 28.5% | 24.9% | 114.8 | 128.5 | 31.9% |
+| Sinopeptide | 22.5% | 17.9% | 10.3 | 12.8 | 27.9% |
+| Aurisco | 24.0% | 19.8% | 3.0 | 3.8 | 30.2% |
+| Shenggene | 17.5% | 14.1% | 1.5 | 2.0 | 23.5% |
+| Hybio | 15.0% | 12.7% | 2.1 | 2.8 | 19.7% |
+| Shuangcheng Pharma | 10.5% | 8.6% | 0.6 | 0.9 | 15.5% |
 
 ---
 
-## 6. 业务结构分析（CDMO vs API vs 制剂）
+## 4. R&D Investment Comparison
 
-| 公司 | CDMO/服务收入（¥亿） | API收入（¥亿） | 制剂收入（¥亿） | CDMO占比 | API占比 | 制剂占比 |
-|------|--------------------|--------------|--------------|---------|--------|---------|
-| 药明康德 | 322.7（全部业务） | 28.2 | 15.8 | 80.0% | 7.0% | 3.9% |
-| 诺泰生物 | 18.3 | 22.1 | 5.4 | 39.9% | 48.3% | 11.8% |
-| 圣诺生物 | 2.0 | 5.2 | 1.3 | 23.5% | 61.2% | 15.3% |
-| 翰宇药业 | 1.5 | 5.8 | 6.9 | 10.6% | 40.8% | 48.6% |
-| 奥锐特 | 1.2 | 9.8 | 1.6 | 9.5% | 77.8% | 12.7% |
-| 双成药业 | 0.8 | 2.8 | 2.2 | 13.8% | 48.3% | 37.9% |
+| Company | R&D Expense (¥100M) | R&D Expense Ratio | R&D Staff Share | Key Pipeline Areas |
+|:--------|:-----------------:|:---------------:|:--------------:|:-------------------|
+| WuXi AppTec | 27.4 | 6.8% | 28% | Peptide delivery tech, oral peptide platform |
+| Sinopeptide | 3.9 | 8.5% | 22% | Enzymatic synthesis, continuous flow, GLP-1 generics |
+| Shenggene | 0.87 | 10.2% | 18% | Multi-functional anti-aging cosmetic peptides, new skincare delivery |
+| Hybio | 1.78 | 12.5% | 20% | Innovative peptide drugs (diabetes/obesity/metabolic) |
+| Shuangcheng Pharma | 0.57 | 9.8% | 15% | Peptide generic ANDA filings |
+| Aurisco | 0.91 | 7.2% | 16% | Novel GLP-1/GIP dual-target API processes |
 
-!!! tip "业务模式差异解读"
-    - **药明康德**：以CDMO/CRO一体化服务为核心（80%），多肽API仅是其中细分板块
-    - **诺泰生物**：API占主导（48.3%），CDMO（39.9%）增长最快，是纯多肽企业中的标杆
-    - **翰宇药业**：制剂占比最高（48.6%），拥有自主品牌仿制药制剂业务，毛利率结构不同
-    - **奥锐特**：纯API模式（77.8%），是典型的上游原料药供应商
+### R&D Capitalization Ratio Comparison
 
----
-
-## 7. GLP-1 API产能与订单储备
-
-| 公司 | GLP-1 API产能（kg/年） | 在手订单（$M） | 主要客户 | 扩产计划 |
-|------|----------------------|---------------|----------|----------|
-| 药明康德 | ~3,000（+在建） | ~800 | 诺和诺德、礼来、多家Biotech | 2026年扩至5,000kg |
-| 诺泰生物 | ~2,000 | ~600 | 美国/欧洲仿制药企业 | 2025年底扩至3,500kg |
-| 翰宇药业 | ~500 | ~150 | 中国仿制药企业 | 2025年扩至1,000kg |
-| 奥锐特 | ~300 | ~100 | 中间体客户 | 2025年扩至600kg |
+| Company | Total R&D Spend (¥100M) | Capitalized Amount (¥100M) | Capitalization Ratio | Expensed Ratio |
+|:--------|:----------------------:|:-------------------------:|:-------------------:|:-------------:|
+| WuXi AppTec | 27.4 | 0 | 0% | 100% |
+| Sinopeptide | 3.9 | 0.8 | 20.5% | 79.5% |
+| Hybio | 1.78 | 0.45 | 25.3% | 74.7% |
+| Shenggene | 0.87 | 0.12 | 13.8% | 86.2% |
+| Aurisco | 0.91 | 0 | 0% | 100% |
+| Shuangcheng Pharma | 0.57 | 0.05 | 8.8% | 91.2% |
 
 ---
 
-## 8. 成长性与估值指标
+## 5. Peptide Business Revenue Breakdown (FY2024)
 
-| 公司 | PE（TTM） | PEG（3yr fwd） | ROE | ROA | 股息率 | 年营收CAGR（2020-2024） |
-|------|----------|--------------|-----|-----|--------|----------------------|
-| 诺泰生物 | 39x | 0.85 | 18.5% | 8.2% | 0.5% | 42.3% |
-| 药明康德 | 22x | 1.80 | 14.2% | 6.8% | 1.2% | 15.8% |
-| 圣诺生物 | 68x | 2.50 | 9.8% | 4.5% | 0.3% | 20.5% |
-| 翰宇药业 | 65x | 2.10 | 8.2% | 3.8% | 0% | 12.8% |
-| 奥锐特 | 38x | 1.15 | 16.5% | 7.5% | 0.8% | 25.6% |
-| 双成药业 | 85x | 3.20 | 6.5% | 2.8% | 0% | 10.2% |
-
-### 市场估值对比（EV/EBITDA 及 EV/Sales）
-
-| 公司 | 企业价值EV（¥亿） | EV/EBITDA | EV/Sales | 总负债（¥亿） | 现金及等价物（¥亿） |
-|------|-----------------|-----------|----------|-------------|------------------|
-| 药明康德 | 2,050 | 15.9x | 5.1x | 152 | 188 |
-| 诺泰生物 | 310 | 24.2x | 6.8x | 28 | 18 |
-| 圣诺生物 | 82 | 41.0x | 9.6x | 5 | 8 |
-| 翰宇药业 | 115 | 41.1x | 8.1x | 22 | 6 |
-| 奥锐特 | 92 | 24.2x | 7.3x | 8 | 12 |
-| 双成药业 | 43 | 47.8x | 7.4x | 6 | 3 |
+| Company | Peptide Revenue (¥100M) | % of Total Revenue | Business Model | Core Product Lines |
+|:--------|:---------------------:|:-----------------:|:--------------|:-------------------|
+| WuXi AppTec | ~32.3 | 8% | Integrated CDMO/CRO | Peptide APIs, intermediates, formulations CDMO |
+| Sinopeptide | ~40.5 | 88% | API + CDMO | GLP-1 APIs (Semaglutide, Tirzepatide) |
+| Shenggene | ~6.8 | 80% | API + Custom Synthesis | Cosmetic peptides, GLP-1 generic APIs |
+| Hybio | ~9.5 | 67% | Formulation + API | Liraglutide, Terlipressin APIs and formulations |
+| Shuangcheng Pharma | ~3.2 | 55% | API + Generics | Thymalfasin, Somatostatin APIs |
+| Aurisco | ~7.8 | 62% | Specialty APIs | GLP-1 API intermediates, prostaglandin peptides |
 
 ---
 
-## 9. 财务趋势（2020-2024）
+## 6. Business Structure Analysis (CDMO vs API vs Formulation)
 
-| 公司 | 2020营收（¥亿） | 2022营收（¥亿） | 2024营收（¥亿） | CAGR |
-|------|---------------|---------------|---------------|------|
-| 药明康德 | 185.3 | 332.7 | 403.4 | 21.5% |
-| 诺泰生物 | 8.5 | 18.2 | 45.8 | 52.3% |
-| 圣诺生物 | 3.8 | 5.2 | 8.5 | 22.4% |
-| 翰宇药业 | 8.8 | 10.5 | 14.2 | 12.7% |
-| 双成药业 | 3.5 | 4.2 | 5.8 | 13.5% |
-| 奥锐特 | 5.2 | 7.8 | 12.6 | 24.7% |
+| Company | CDMO/Service Revenue (¥100M) | API Revenue (¥100M) | Formulation Revenue (¥100M) | CDMO Share | API Share | Formulation Share |
+|:--------|:---------------------------:|:-----------------:|:-------------------------:|:---------:|:--------:|:---------------:|
+| WuXi AppTec | 322.7 (total business) | 28.2 | 15.8 | 80.0% | 7.0% | 3.9% |
+| Sinopeptide | 18.3 | 22.1 | 5.4 | 39.9% | 48.3% | 11.8% |
+| Shenggene | 2.0 | 5.2 | 1.3 | 23.5% | 61.2% | 15.3% |
+| Hybio | 1.5 | 5.8 | 6.9 | 10.6% | 40.8% | 48.6% |
+| Aurisco | 1.2 | 9.8 | 1.6 | 9.5% | 77.8% | 12.7% |
+| Shuangcheng Pharma | 0.8 | 2.8 | 2.2 | 13.8% | 48.3% | 37.9% |
 
-!!! tip "投资视角关注"
-    **诺泰生物** 在营收增速、毛利率、GLP-1 API产能布局上均处于行业领先，PEG<1暗示估值相对成长性偏低。**奥锐特** 虽规模较小，但以特色API+中间体模式实现差异竞争，盈利能力稳健。药明康德作为行业龙头，多肽业务只是其庞大板块一角，单独估值需剥离分析。
+!!! tip "Business Model Differentiation"
+    - **WuXi AppTec**: Core business is integrated CDMO/CRO services (80%); peptide API is a sub-segment
+    - **Sinopeptide**: API dominates (48.3%), CDMO (39.9%) is fastest-growing — a benchmark pure-play peptide company
+    - **Hybio**: Highest formulation share (48.6%) with its own branded generic formulations; different margin structure
+    - **Aurisco**: Pure API model (77.8%), a typical upstream API ingredient supplier
 
 ---
 
-> **数据来源**：各公司FY2020-FY2024年度报告、Wind金融终端、券商研报。市值数据截至2025年4月末。以上数据仅供参考，不构成投资建议。如需完整的财务数据模型（含季度拆分、分部利润表、产能投资回报分析、可比公司估值矩阵）——欢迎联系 [塞诺生物企业财务对标研究中心](https://senopeptide.com) 获取企业级资本市场情报服务及定制化的多肽行业财务对标研究。
+## 7. GLP-1 API Capacity and Order Backlog
+
+| Company | GLP-1 API Capacity (kg/yr) | Orders in Hand ($M) | Key Clients | Expansion Plans |
+|:--------|:-------------------------:|:------------------:|:-----------|:----------------|
+| WuXi AppTec | ~3,000 (+ under construction) | ~800 | Novo Nordisk, Eli Lilly, multiple Biotechs | Expand to 5,000 kg by 2026 |
+| Sinopeptide | ~2,000 | ~600 | US/European generic firms | Expand to 3,500 kg by end of 2025 |
+| Hybio | ~500 | ~150 | China generic firms | Expand to 1,000 kg in 2025 |
+| Aurisco | ~300 | ~100 | Intermediate customers | Expand to 600 kg in 2025 |
+
+---
+
+## 8. Growth and Valuation Metrics
+
+| Company | PE (TTM) | PEG (3yr fwd) | ROE | ROA | Dividend Yield | Revenue CAGR (2020–2024) |
+|:--------|:-------:|:-------------:|:---:|:---:|:-------------:|:-----------------------:|
+| Sinopeptide | 39× | 0.85 | 18.5% | 8.2% | 0.5% | 42.3% |
+| WuXi AppTec | 22× | 1.80 | 14.2% | 6.8% | 1.2% | 15.8% |
+| Shenggene | 68× | 2.50 | 9.8% | 4.5% | 0.3% | 20.5% |
+| Hybio | 65× | 2.10 | 8.2% | 3.8% | 0% | 12.8% |
+| Aurisco | 38× | 1.15 | 16.5% | 7.5% | 0.8% | 25.6% |
+| Shuangcheng Pharma | 85× | 3.20 | 6.5% | 2.8% | 0% | 10.2% |
+
+### Market Valuation Comparison (EV/EBITDA and EV/Sales)
+
+| Company | Enterprise Value EV (¥100M) | EV/EBITDA | EV/Sales | Total Debt (¥100M) | Cash & Equivalents (¥100M) |
+|:--------|:--------------------------:|:---------:|:--------:|:-----------------:|:--------------------------:|
+| WuXi AppTec | 2,050 | 15.9× | 5.1× | 152 | 188 |
+| Sinopeptide | 310 | 24.2× | 6.8× | 28 | 18 |
+| Shenggene | 82 | 41.0× | 9.6× | 5 | 8 |
+| Hybio | 115 | 41.1× | 8.1× | 22 | 6 |
+| Aurisco | 92 | 24.2× | 7.3× | 8 | 12 |
+| Shuangcheng Pharma | 43 | 47.8× | 7.4× | 6 | 3 |
+
+---
+
+## 9. Financial Trends (2020–2024)
+
+| Company | 2020 Revenue (¥100M) | 2022 Revenue (¥100M) | 2024 Revenue (¥100M) | CAGR |
+|:--------|:-------------------:|:-------------------:|:-------------------:|:----:|
+| WuXi AppTec | 185.3 | 332.7 | 403.4 | 21.5% |
+| Sinopeptide | 8.5 | 18.2 | 45.8 | 52.3% |
+| Shenggene | 3.8 | 5.2 | 8.5 | 22.4% |
+| Hybio | 8.8 | 10.5 | 14.2 | 12.7% |
+| Shuangcheng Pharma | 3.5 | 4.2 | 5.8 | 13.5% |
+| Aurisco | 5.2 | 7.8 | 12.6 | 24.7% |
+
+!!! tip "Investor Perspective"
+    **Sinopeptide** leads the industry in revenue growth, gross margin, and GLP-1 API capacity positioning, with a PEG <1 suggesting valuation is relatively low relative to growth. **Aurisco**, despite smaller scale, achieves differentiated competition through a specialty API + intermediate model with robust profitability. WuXi AppTec, as the sector leader, has its peptide business as only one segment of a much larger entity — standalone valuation would require a break-out analysis.
+
+---
+
+> **Data Sources**: Company FY2020–FY2024 annual reports, Wind Financial Terminal, sell-side research reports. Market cap data as of late April 2025. This information is provided for reference only and does not constitute investment advice. For complete financial data models (including quarterly breakdowns, segment P&L, capacity investment return analysis, and comparable company valuation matrices) — contact the [corporate financial benchmarking center](https://senopeptide.com/about/manufacturing-capabilities/) for enterprise-level capital market intelligence services and customized peptide industry benchmarking studies.

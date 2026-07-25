@@ -1,116 +1,116 @@
-# 🔬 技术前沿 — Technology
+# 🔬 Technology Frontier
 
-> 多肽（肽类）合成技术、递送系统、环肽技术与研发管线的专业分析平台。覆盖从经典固相合成到绿色化学、从注射到口服递送、从线性肽到环肽修饰的完整技术栈。
-
----
-
-## 📋 技术板块导航
-
-| 板块名称 | 核心内容 | 技术成熟度 | 商业应用热度 |
-|----------|---------|:---------:|:-----------:|
-| [多肽合成技术](synthesis-technologies/peptide-synthesis-tech.md) | SPPS/LPPS/酶促合成，Fmoc vs Boc，微波辅助，绿色化学 | 🟢 成熟 | 🔥🔥🔥🔥🔥 |
-| [口服递送系统](oral-delivery/oral-peptide-delivery.md) | 渗透增强剂、酶抑制剂、纳米载体、肠溶包衣 | 🟡 发展中 | 🔥🔥🔥🔥 |
-| [环肽技术](cyclic-peptides/cyclic-peptide-technology.md) | 环肽合成、代谢稳定性、已上市环肽药物 | 🟢 成熟 | 🔥🔥🔥🔥 |
-| [全球研发管线追踪](r-and-d-pipeline/global-peptide-pipeline.md) | 全球候选药物管线、适应症分布、关键催化剂 | 🟢 持续更新 | 🔥🔥🔥🔥🔥 |
+> A professional analysis platform covering peptide synthesis technologies, delivery systems, cyclic peptide technologies, and R&D pipelines. Encompasses the full technology stack from classical solid-phase synthesis to green chemistry, from injectable to oral delivery, and from linear to cyclic peptide modification.
 
 ---
 
-## 🔬 技术发展全景
+## 📋 Technology Section Navigation
 
-### 多肽合成的三大技术路线
-
-!!! tip "技术路线选择取决于目标序列长度、产量需求和成本预算"
-    多肽合成已形成 **固相合成（SPPS）** 主导、**液相合成（LPPS）** 补充、**酶促合成** 新兴的格局。2024年全球多肽CDMO市场中，SPPS占据约 **72%** 的合成份额，LPPS约占 **20%**，酶促及其他方法约占 **8%**。Fmoc/tBu方案占SPPS工业应用的 **85%** 以上。
-
-| 技术路线 | 适合长度 | 典型生产规模 | 纯度水平 | 单批次收率 | 环境友好度 | 工业占比 |
-|---------|:-------:|:----------:|:-------:|:---------:|:---------:|:-------:|
-| SPPS（固相法） | 2–50 aa | mg–kg 级 | 70–99% | 5–30% | ⚠️ 溶剂消耗大 | ~72% |
-| LPPS（液相法） | 2–30 aa | kg–吨级 | 95–99.9% | 40–70% | ⚠️ 中等 | ~20% |
-| 酶促合成 | 2–20 aa | mg–kg 级 | 90–99% | 60–85% | 🟢 最优 | ~5% |
-| 混合法（SPPS+LPPS） | 10–80 aa | kg–吨级 | 90–99% | 20–50% | 🟡 可控 | ~3% |
-
-### 技术成熟度与商业化矩阵（全量数据）
-
-| 技术领域 | TRL等级 | 商业化程度 | 核心参与者 | 成本范围 | 未来3年预期 |
-|---------|:------:|:---------:|-----------|:-------:|------------|
-| **微波辅助SPPS** | TRL 9 | 成熟商业化 | CEM, Biotage, 药明康德 | +15-30% 设备溢价 | 渗透率持续提升至70%+ |
-| **连续流液相合成** | TRL 7 | 早期商业化 | 药明康德, 诺泰生物, Bachem | -30-50% 生产成本 | 产能扩张加速，2027年占比或达10% |
-| **SNAC口服递送** | TRL 9 | 已上市应用 | Novo Nordisk, Oramed | 研发成本$5-8亿/项目 | 新一代载体开发至临床 |
-| **纳米颗粒载体** | TRL 6–7 | 临床验证阶段 | Entera Bio, Chiasma, 多家Biotech | 研发成本$3-5亿/项目 | 2027年或迎来首款获批 |
-| **酶促绿色合成** | TRL 5–7 | 研发/小规模 | 学术团队+CDMO初创 | 当前2-5x化学法成本 | 工业化放大突破2027-2028 |
-| **环肽噬菌体展示** | TRL 8 | 成熟平台 | Bicycle Therapeutics, Ra Pharma | $10-15亿/药物开发 | 新候选药物持续进入临床 |
-| **水相SPPS** | TRL 4–5 | 学术研究 | 各大高校研究组 | — | 绿色化学方向突破 |
-| **AI辅助多肽设计** | TRL 5–7 | 应用验证 | Peptilogics, Absci, 晶泰科技 | $1-3亿/管线 | 预测精度提升至90%+ |
+| Section | Core Content | Technology Maturity | Commercial Application Heat |
+|---------|-------------|:------------------:|:--------------------------:|
+| [Peptide Synthesis Technologies](synthesis-technologies/peptide-synthesis-tech.md) | SPPS/LPPS/enzymatic synthesis, Fmoc vs Boc, microwave-assisted, green chemistry | 🟢 Mature | 🔥🔥🔥🔥🔥 |
+| [Oral Delivery Systems](oral-delivery/oral-peptide-delivery.md) | Permeation enhancers, enzyme inhibitors, nanocarriers, enteric coating | 🟡 Developing | 🔥🔥🔥🔥 |
+| [Cyclic Peptide Technology](cyclic-peptides/cyclic-peptide-technology.md) | Cyclic peptide synthesis, metabolic stability, marketed cyclic peptide drugs | 🟢 Mature | 🔥🔥🔥🔥 |
+| [Global R&D Pipeline Tracking](r-and-d-pipeline/global-peptide-pipeline.md) | Global candidate drug pipeline, indication distribution, key catalysts | 🟢 Continuously updated | 🔥🔥🔥🔥🔥 |
 
 ---
 
-## 📊 技术参数速查表
+## 🔬 Technology Development Overview
 
-| 参数项 | 行业基准值 | 先进水平 | 说明 |
-|--------|:---------:|:-------:|------|
-| SPPS偶联效率（每步） | 95–99% | >99.5% | 微波辅助可提升至99%+ |
-| SPPS单步时间 | 20–60 min | 5–15 min（微波） | 微波缩短3-4倍时间 |
-| 长链肽(>30 aa)总收率 | 5–15% | 15–25% | 连续流+混合法可提升 |
-| 口服多肽生物利用度 | 0.5–2% | 3–8%（临床中） | SNAC技术 ~0.8-1.0% |
-| 纯化收率（RP-HPLC） | 50–80% | 75–90% | 受序列复杂度影响 |
-| SPPS溶剂消耗 | 50–200 L/kg 多肽 | 30–80 L/kg | 绿色工艺可降低60%+ |
-| 环肽药物占已上市比 | ~38% | — | 贡献多肽总收入~50% |
-| CDMO交货周期（标准品） | 4–8周 | 2–4周 | 加速服务溢价50-100% |
+### Three Major Peptide Synthesis Routes
 
-### 递送技术突破
+!!! tip "Route selection depends on target sequence length, yield requirements, and cost budget"
+    Peptide synthesis has formed a landscape dominated by **solid-phase synthesis (SPPS)**, supplemented by **liquid-phase synthesis (LPPS)**, with **enzymatic synthesis** emerging. In the 2024 global peptide CDMO market, SPPS accounted for approximately **72%** of synthesis share, LPPS about **20%**, and enzymatic and other methods about **8%**. The Fmoc/tBu strategy represents **85%+** of industrial SPPS applications.
 
-口服多肽药物曾被视为「不可能的任务」，但 SNAC 递送技术（口服司美格鲁肽 Rybelsus®）的上市彻底改变了行业认知。2024年口服多肽药物市场规模已达 **$35亿**，预计2029年突破 **$120亿**。
+| Technology Route | Suitable Length | Typical Scale | Purity Level | Batch Yield | Environmental Friendliness | Industry Share |
+|------------------|:--------------:|:------------:|:------------:|:-----------:|:-------------------------:|:--------------:|
+| SPPS (Solid-Phase) | 2–50 aa | mg–kg | 70–99% | 5–30% | ⚠️ High solvent consumption | ~72% |
+| LPPS (Liquid-Phase) | 2–30 aa | kg–ton | 95–99.9% | 40–70% | ⚠️ Moderate | ~20% |
+| Enzymatic Synthesis | 2–20 aa | mg–kg | 90–99% | 60–85% | 🟢 Optimal | ~5% |
+| Hybrid (SPPS+LPPS) | 10–80 aa | kg–ton | 90–99% | 20–50% | 🟡 Controllable | ~3% |
 
-| 递送技术 | 代表药物 | 生物利用度 | 技术成熟度 | 适用领域 |
-|---------|---------|:--------:|:---------:|---------|
-| SNAC递送增强 | 司美格鲁肽口服 (Rybelsus) | ~0.8-1.0% | ✅ 已获批 | GLP-1、胰岛素 |
-| 渗透增强剂 (PE) | 多种临床药物 | 1–5% | 🔬 临床验证中 | 胰岛素、降钙素 |
-| 纳米载体 | 口服奥曲肽类似物 | 2–8% | 🔬 临床验证中 | 多肽药物广泛适用 |
-| 肠溶包衣+酶抑制 | 多种临床前药物 | 1–3% | 🧪 研发中 | 短链肽 |
-| 贴片/微针透皮 | 多种临床药物 | 5–30% | 🔬 临床验证中 | 中等分子量肽 |
+### Technology Maturity & Commercialization Matrix (Full Data)
 
-### 环肽的独特优势与技术突破
-
-环肽通过化学环化赋予分子 **抗酶解稳定性** 和 **构象固定** 优势，已诞生 **14个** 获批上市药物（截至2025年），覆盖免疫抑制（环孢素、他克莫司）、肿瘤（亮丙瑞林、奥曲肽）、抗感染（多黏菌素、达托霉素）和代谢性疾病领域。
-
-| 环化方式 | 稳定工业应用 | 典型品种 | 市场成熟度 |
-|---------|:----------:|---------|:---------:|
-| 酰胺键环化 | ✅ 成熟 | 环孢素、奥曲肽 | 🟢 商业成熟 |
-| 二硫键环化 | ✅ 成熟 | 赖脯胰岛素、生长抑素 | 🟢 商业成熟 |
-| 头尾环化 | ✅ 成熟 | Cyclo(-RGDfK) | 🟢 商业成熟 |
-| 点击化学环化 | ⏳ 发展中 | Bicycle toxins | 🟡 临床验证 |
-| 酶促环化 | ⏳ 发展中 | 环二肽类 | 🟠 早期应用 |
+| Technology Area | TRL Level | Commercialization Degree | Key Players | Cost Range | 3-Year Outlook |
+|----------------|:---------:|:------------------------:|-------------|:----------:|----------------|
+| **Microwave-Assisted SPPS** | TRL 9 | Mature commercial | CEM, Biotage, WuXi AppTec | +15–30% equipment premium | Penetration to continue rising to 70%+ |
+| **Continuous Flow LPPS** | TRL 7 | Early commercial | WuXi, Nuotai Bio, Bachem | −30–50% production cost | Capacity expansion accelerating, may reach 10% share by 2027 |
+| **SNAC Oral Delivery** | TRL 9 | Marketed application | Novo Nordisk, Oramed | R&D cost $0.5–0.8B/project | Next-generation carriers advancing to clinic |
+| **Nanoparticle Carriers** | TRL 6–7 | Clinical validation | Entera Bio, Chiasma, multiple Biotechs | R&D cost $0.3–0.5B/project | First approval possible by 2027 |
+| **Enzymatic Green Synthesis** | TRL 5–7 | R&D/small scale | Academic teams + CDMO startups | Currently 2–5× chemical method cost | Industrial scale-up breakthrough 2027–2028 |
+| **Cyclic Peptide Phage Display** | TRL 8 | Mature platform | Bicycle Therapeutics, Ra Pharma | $1–1.5B/drug development | New candidates entering clinic continuously |
+| **Aqueous SPPS** | TRL 4–5 | Academic research | Various university research groups | — | Breakthrough in green chemistry direction |
+| **AI-Assisted Peptide Design** | TRL 5–7 | Applied validation | Peptilogics, Absci, XtalPi | $0.1–0.3B/pipeline | Prediction accuracy improving to 90%+ |
 
 ---
 
-## 🧭 技术挑战与前沿方向
+## 📊 Technology Parameter Quick Reference
 
-!!! warning "当前多肽技术面临的核心问题"
-    1. **工业放大瓶颈**：长链多肽（>30 aa）的规模化合成一个序列可能需 **60+步** 反应，总收率仅 **5-15%**；连续流技术有望将收率提升至20-30%
-    2. **口服生物利用度低**：即使使用增强剂，口服多肽生物利用度普遍低于 **2%**（Rybelsus约 0.5-1%），限制口服替代注射的转换
-    3. **环境压力**：传统SPPS每合成 1kg 多肽产生约 **50-200kg** 有机溶剂废物，绿色化学成为行业刚需
-    4. **分析质控复杂**：含多个手性中心的复杂多肽杂质谱分析难度极高，EPC/DPA杂质控制成为注册审批关键难点
-    5. **成本压力**：GLP-1仿制药价格战（预计降幅30-50%）倒逼工艺创新与成本优化
+| Parameter | Industry Baseline | Advanced Level | Notes |
+|-----------|:----------------:|:--------------:|-------|
+| SPPS Coupling Efficiency (per step) | 95–99% | >99.5% | Microwave-assisted can reach 99%+ |
+| SPPS Single-Step Time | 20–60 min | 5–15 min (microwave) | Microwave reduces time by 3–4× |
+| Long-Chain Peptide (>30 aa) Total Yield | 5–15% | 15–25% | Continuous flow + hybrid can improve |
+| Oral Peptide Bioavailability | 0.5–2% | 3–8% (in clinical) | SNAC technology ~0.8–1.0% |
+| Purification Yield (RP-HPLC) | 50–80% | 75–90% | Affected by sequence complexity |
+| SPPS Solvent Consumption | 50–200 L/kg peptide | 30–80 L/kg | Green processes can reduce by 60%+ |
+| Cyclic Peptide Share of Marketed Drugs | ~38% | — | Contributes ~50% of total peptide revenue |
+| CDMO Delivery Lead (standard) | 4–8 weeks | 2–4 weeks | Accelerated service premium 50–100% |
 
-### 前沿研究方向
+### Delivery Technology Breakthroughs
 
-- **绿色SPPS**：水相反应体系、可回收树脂、低毒溶剂（2-MeTHF、CPME）替代方案，目标将溶剂消耗降低60-80%
-- **人工智能辅助设计**：ML模型预测多肽-靶标结合、ADME性质及合成可行性，Peptilogics和Absci的AI平台已进入药物发现验证阶段
-- **超长效多肽**：通过脂肪酸链修饰、PEG化和白蛋白结合实现 **每月一次** 给药，减少用药频率提升依从性
-- **多肽-药物偶联物（PDC）**：新一代肿瘤靶向治疗，较ADC分子量更小、组织渗透性更好，Bicycle Therapeutics的BT1718等进入II期临床
+Oral peptide drugs were once considered an "impossible mission," but the launch of the SNAC delivery technology (oral semaglutide Rybelsus®) fundamentally changed the industry's perception. In 2024, the oral peptide drug market reached **$3.5B**, and is projected to exceed **$12B** by 2029.
+
+| Delivery Technology | Representative Drug | Bioavailability | Technology Maturity | Applicable Fields |
+|--------------------|--------------------|:---------------:|:------------------:|-------------------|
+| SNAC Delivery Enhancement | Oral semaglutide (Rybelsus) | ~0.8–1.0% | ✅ Approved | GLP-1, Insulin |
+| Permeation Enhancers (PE) | Multiple clinical drugs | 1–5% | 🔬 Clinical validation | Insulin, Calcitonin |
+| Nanocarriers | Oral octreotide analogs | 2–8% | 🔬 Clinical validation | Broad peptide applicability |
+| Enteric Coating + Enzyme Inhibition | Multiple preclinical drugs | 1–3% | 🧪 In R&D | Short-chain peptides |
+| Patch/Microneedle Transdermal | Multiple clinical drugs | 5–30% | 🔬 Clinical validation | Medium molecular weight peptides |
+
+### Unique Advantages & Technology Breakthroughs of Cyclic Peptides
+
+Cyclic peptides, through chemical cyclization, confer **proteolytic stability** and **conformational rigidity**, and have produced **14 approved drugs** (as of 2025), covering immunosuppression (cyclosporine, tacrolimus), oncology (leuprorelin, octreotide), anti-infective (polymyxin, daptomycin), and metabolic disease areas.
+
+| Cyclization Method | Stable Industrial Application | Representative Drugs | Market Maturity |
+|--------------------|:----------------------------:|---------------------|:---------------:|
+| Amide Bond Cyclization | ✅ Mature | Cyclosporine, Octreotide | 🟢 Commercial mature |
+| Disulfide Bond Cyclization | ✅ Mature | Insulin lispro, Somatostatin | 🟢 Commercial mature |
+| Head-to-Tail Cyclization | ✅ Mature | Cyclo(-RGDfK) | 🟢 Commercial mature |
+| Click Chemistry Cyclization | ⏳ Developing | Bicycle toxins | 🟡 Clinical validation |
+| Enzymatic Cyclization | ⏳ Developing | Cyclic dipeptides | 🟠 Early application |
 
 ---
 
-## 🔗 相关资源
+## 🧭 Technology Challenges & Frontier Directions
 
-| 资源 | 链接 | 适用场景 |
-|------|------|---------|
-| 全球多肽市场规模与竞争格局 | [全球市场报告](https://market.senopeptide.com/reports/global-market/global-peptide-market-overview/) | 行业全景认知 |
-| 多肽CDMO市场与服务商分析 | [CDMO市场格局](https://market.senopeptide.com/reports/peptide-cdmo/peptide-cdmo-market/) | CDMO选型评估 |
-| NMPA/CDE多肽药物审评指南 | [CDE指导原则](https://market.senopeptide.com/regulations/cde-guidelines/cde-review-guidelines/) | 法规路径指引 |
-| 多肽API定价行情 | [API定价趋势](../market-data/peptide-api-pricing.md) | 成本估算参考 |
-| 行业术语速查 | [术语表](../resources/glossary.md) | 专业术语查阅 |
+!!! warning "Core Challenges Facing Peptide Technology"
+    1. **Scale-Up Bottleneck**: Long-chain peptides (>30 aa) at scale may require **60+ steps** of reaction, with total yields of only **5–15%**; continuous flow technology could improve yields to 20–30%
+    2. **Low Oral Bioavailability**: Even with enhancers, oral peptide bioavailability is generally below **2%** (Rybelsus ~0.5–1%), limiting the switch from injectable to oral
+    3. **Environmental Pressure**: Traditional SPPS generates approximately **50–200 kg** of organic solvent waste per 1 kg of peptide produced; green chemistry is becoming an industry imperative
+    4. **Analytical QC Complexity**: Impurity profile analysis of complex peptides containing multiple chiral centers is extremely difficult; EPC/DPA impurity control has become a key hurdle in registration approvals
+    5. **Cost Pressure**: GLP-1 generic price wars (projected 30–50% reduction) are driving process innovation and cost optimization
+
+### Frontier Research Directions
+
+- **Green SPPS**: Aqueous reaction systems, recyclable resins, low-toxicity solvent (2-MeTHF, CPME) alternatives, targeting 60–80% reduction in solvent consumption
+- **AI-Assisted Design**: ML models predicting peptide-target binding, ADME properties, and synthesizability; Peptilogics' and Absci's AI platforms have entered drug discovery validation
+- **Ultra-Long-Acting Peptides**: Fatty acid chain modification, PEGylation, and albumin binding enabling **monthly dosing**, reducing frequency and improving compliance
+- **Peptide-Drug Conjugates (PDC)**: Next-generation tumor-targeted therapy with smaller molecular weight and better tissue penetration than ADCs; Bicycle Therapeutics' BT1718 and others entering Phase II
 
 ---
 
-> **⚡ 技术咨询与合作**：本文所涉及的多肽合成技术、口服递送方案、环肽修饰设计均有对应的CDMO服务能力。**塞诺生物（SENO Biotechnology）提供从 mg 级研发样品到 kg 级GMP商业化生产的全流程多肽CDMO服务**，涵盖固相/液相合成、微波辅助合成及纯化工艺开发。欢迎访问 [SENO Biotechnology 官网](https://senopeptide.com) 了解技术能力详情或提交样品需求，获取专业多肽CDMO技术评估与报价。
+## 🔗 Related Resources
+
+| Resource | Link | Use Case |
+|----------|------|----------|
+| Global Peptide Market Size & Competitive Landscape | [Global Market Report](https://market.senopeptide.com/reports/global-market/global-peptide-market-overview/) | Industry panorama |
+| Peptide CDMO Market & Service Provider Analysis | [CDMO Market Landscape](https://market.senopeptide.com/reports/peptide-cdmo/peptide-cdmo-market/) | CDMO selection evaluation |
+| NMPA/CDE Peptide Drug Review Guidelines | [CDE Guidance](https://market.senopeptide.com/regulations/cde-guidelines/cde-review-guidelines/) | Regulatory pathway guidance |
+| Peptide API Pricing Trends | [API Pricing Trends](../market-data/peptide-api-pricing.md) | Cost estimation reference |
+| Industry Terminology Quick Reference | [Glossary](../resources/glossary.md) | Technical terminology lookup |
+
+---
+
+> **⚡ Technical Consultation & Collaboration**: The peptide synthesis technologies, oral delivery solutions, and cyclic peptide modification designs covered in this article all have corresponding CDMO service capabilities. **SENO Biotechnology offers end-to-end peptide CDMO services from mg-scale R&D samples to kg-scale GMP commercial production**, covering solid-phase/liquid-phase synthesis, microwave-assisted synthesis, and purification process development. Visit [SENO Biotechnology](https://senopeptide.com/equipment/) to learn about our technical capabilities or submit sample requirements for a professional peptide CDMO technical assessment and quote.

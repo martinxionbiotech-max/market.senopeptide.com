@@ -1,194 +1,194 @@
-# 🏆 多肽行业头部企业深度分析
+# 🏆 Top Peptide Players — In-Depth Analysis
 
-> 中国多肽产业链前10大企业的全景竞争力分析——涵盖 CDMO 龙头、API 出口商和创新药企，2024年度核心经营数据与技术能力对比。本章包含SWOT分析及未来展望。
-
----
-
-## 1. 十大企业综合对比表
-
-| 排名 | 企业名称 | 英文名 | 总部位 | 2024营收（多肽相关, ¥亿） | 核心业务 | 关键产品 | 核心肽技术 | 竞争壁垒 |
-|:----:|---------|:------:|:------:|:------------------------:|---------|---------|:----------:|:--------:|
-| 1 | **药明康德** | WuXi AppTec | 上海/常州 | **~45** | CRO+CDMO全链 | GLP-1 API, TIDES平台 | SPPS+LPPS+酶促，微波辅助 | 全链一体化+全球客户 |
-| 2 | **诺泰生物** | Sinomartek | 杭州 | **~22** | CDMO+API出口 | 利拉鲁肽/司美格鲁肽API | 长链固相合成 | GLP-1 API大量供应 |
-| 3 | **凯莱英** | Asymchem | 天津 | **~15** | CDMO | 临床阶段多肽 | 连续流化学+SPPS | 连续流技术领先 |
-| 4 | **圣诺生物** | Sainuo Biotech | 成都/张家口 | **~12** | CDMO+自研 | 阿托西班、胸腺法新API | 固相合成+纯化 | 成本控制+品种丰富 |
-| 5 | **翰宇药业** | Hybio | 深圳 | **~10** | API出口+制剂 | 曲普瑞林、特利加压素 | SPPS+纯化 | 出口资质全+海外认可 |
-| 6 | **信达生物** | Innovent | 苏州 | **~8（肽管线）** | 创新药研发 | 玛仕度肽（IBI-362） | 新药设计+临床 | GLP-1创新管线 |
-| 7 | **恒瑞医药** | Hengrui Pharma | 上海 | **~7（肽管线）** | 创新药+仿制药 | 诺利糖肽、瑞格列汀 | 新药发现+制剂 | 强大临床+商业化能力 |
-| 8 | **双成药业** | Sunsom | 海口 | **~5** | API出口+制剂 | 胸腺法新、奥曲肽 | 仿制药合成+纯化 | 成本优势+出口 |
-| 9 | **奥锐特** | Aurisco | 成都 | **~4** | API出口+CDMO | GLP-1 API中间体 | 片段缩合+纯化 | GLP-1 AP中间体供应 |
-| 10 | **九洲药业** | Jiuzhou Pharma | 台州 | **~3（肽业务）** | CDMO+API | 多肽仿制药API | 色谱纯化+分离 | 特色纯化能力 |
-
-!!! tip "数据说明"
-    以上营收数据为 **2024自然年度** 基于上市公司年报、招股说明书及行业估算的综合数据。部分企业（如药明康德）的多肽相关收入含在 TIDES 平台口径中；恒瑞/信达为多肽新药管线投入相关收入估算值。
+> A comprehensive competitive analysis of the top 10 players in China's peptide value chain, covering CDMO leaders, API exporters, and innovative drug companies — with 2024 core operating data and technology capability comparisons. This chapter includes SWOT analysis and future outlook.
 
 ---
 
-## 2. 头部企业深度分析
+## 1. Top 10 Companies: Comprehensive Comparison Table
 
-### 2.1 药明康德（WuXi AppTec）— 全球多肽CDMO龙头
+| Rank | Company (Chinese) | Company (English) | Headquarters | 2024 Revenue (Peptide, ¥B) | Core Business | Key Products | Core Peptide Technology | Competitive Moat |
+|:----:|------------------|:-----------------:|:-----------:|:--------------------------:|--------------|--------------|:----------------------:|:----------------:|
+| 1 | **药明康德** | WuXi AppTec | Shanghai/Changzhou | **~45** | CRO+CDMO full chain | GLP-1 API, TIDES Platform | SPPS+LPPS+Enzymatic, Microwave-assisted | Full-chain integration + global clients |
+| 2 | **诺泰生物** | Sinomartek | Hangzhou | **~22** | CDMO+API export | Liraglutide/Semaglutide API | Long-chain SPPS | GLP-1 API bulk supply |
+| 3 | **凯莱英** | Asymchem | Tianjin | **~15** | CDMO | Clinical-stage peptides | Continuous flow chemistry + SPPS | Continuous flow technology leadership |
+| 4 | **圣诺生物** | Sainuo Biotech | Chengdu/Zhangjiakou | **~12** | CDMO + proprietary R&D | Atosiban, Thymalfasin API | SPPS + purification | Cost control + broad product portfolio |
+| 5 | **翰宇药业** | Hybio | Shenzhen | **~10** | API export + formulations | Triptorelin, Terlipressin | SPPS + purification | Full export certifications + global recognition |
+| 6 | **信达生物** | Innovent | Suzhou | **~8 (peptide pipeline)** | Innovative drug R&D | Mazdutide (IBI-362) | Drug design + clinical | GLP-1 innovative pipeline |
+| 7 | **恒瑞医药** | Hengrui Pharma | Shanghai | **~7 (peptide pipeline)** | Innovative + generic drugs | Noliglutide, Retagliptin | Drug discovery + formulations | Strong clinical + commercialization |
+| 8 | **双成药业** | Sunsom | Haikou | **~5** | API export + formulations | Thymalfasin, Octreotide | Generic synthesis + purification | Cost advantage + export |
+| 9 | **奥锐特** | Aurisco | Chengdu | **~4** | API export + CDMO | GLP-1 API intermediates | Fragment condensation + purification | GLP-1 API intermediate supply |
+| 10 | **九洲药业** | Jiuzhou Pharma | Taizhou | **~3 (peptide)** | CDMO + API | Peptide generic API | Chromatographic purification + separation | Specialty purification capability |
 
-| 维度 | 内容 |
-|------|------|
-| **多肽平台** | TIDES平台（肽+寡核苷酸），覆盖 **固相合成→液相片段缩合→酶促合成** 全方法 |
-| **关键产能** | 常州基地：固相合成釜总容量40,000L；2025年扩建至60,000L |
-| **技术亮点** | 微波辅助SPPS、连续流LPPS、绿色溶剂回收系统（DMF回收率85%） |
-| **核心客户** | 全球前20大药企中的18家，跨国大型生物技术公司 |
-| **竞争优势** | 🏆 **唯一**实现CRO（早期发现）+ CDMO（工艺放大）一体化闭环服务的企业 |
-
-### 2.2 诺泰生物（Sinomartek）— GLP-1 API细分龙头
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | GLP-1受体激动剂API（利拉鲁肽、司美格鲁肽、替尔泊肽中间体） |
-| **关键产能** | 德清基地：固相合成产能 **2,000 kg/年**，2025年扩至 **5,000 kg/年** |
-| **2024亮点** | GLP-1 API营收同比增长 **~120%**，受益于全球GLP-1仿制药备货需求 |
-| **竞争壁垒** | 长链多肽（>30 aa）SPPS工艺优化能力，成本控制领先 |
-
-### 2.3 圣诺生物（Sainuo Biotech）— 多肽品种类型最全的CDMO
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | 多肽原料药CDMO + 自研创新药双线驱动；拥有 **30+** 个多肽API品种 |
-| **代表品种** | 阿托西班、胸腺法新、奥曲肽、生长抑素、利拉鲁肽 |
-| **设施** | 成都研发中心 + 张家口GMP生产基地 |
-| **技术能力** | 固相合成（Fmoc方案为主）+ 制备型HPLC + 冻干全链条 |
-| **竞争优势** | 品种覆盖面广，成本控制能力强，CDMO出口业务持续增长 |
-
-### 2.4 翰宇药业（Hybio）
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | 多肽API出口（曲普瑞林、特利加压素、去氨加压素等全球市场） |
-| **市场定位** | 中国多肽API出口规模前3，产品获 **FDA/DMF + EU CEP** 等多国认证 |
-| **竞争壁垒** | 多国家法规注册能力，全球合规供应体系 |
-
-### 2.5 双成药业（Sunsom）
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | 多肽仿制药API + 制剂出口（胸腺法新、奥曲肽、生长抑素） |
-| **市场特征** | 以 **自主品牌 + 委托生产（CDMO）** 双模式运营 |
-| **亮点** | 胸腺法新API全球市场占有率领先 |
-
-### 2.6 奥锐特（Aurisco）
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | 特色多肽API及中间体供应（以GLP-1中间体为主力增长点） |
-| **技术能力** | 片段缩合工艺 + 手性纯化，GLP-1 API中间体纯度可达 **99.5%以上** |
-| **竞争优势** | GLP-1原料药布局早，产业链一体化程度高 |
-
-### 2.7 凯莱英（Asymchem）
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | CDMO（小分子+多肽+寡核苷酸）；连续流技术为特色 |
-| **技术亮点** | 多肽 **连续流合成** 工艺（连续3年技术创新投入>10%） |
-| **竞争壁垒** | 连续流技术在中长链多肽合成中的应用为行业领先 |
-
-### 2.8 九洲药业（Jiuzhou Pharma）
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | CDMO + 仿制药API（含多肽类），特色为色谱分离纯化能力 |
-| **增长点** | 多肽仿制药API出口及CDMO委托加工 |
-| **技术特色** | 制备型HPLC分离技术在大规模多肽纯化中的应用 |
-
-### 2.9 信达生物（Innovent）
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | 创新生物药研发（多肽管线占比约15%） |
-| **标杆产品** | 玛仕度肽（IBI-362）—— 中国首个国产GLP-1/GCG双靶点激动剂，III期进行中 |
-| **竞争优势** | 研发管线多元，GLP-1领域国内 **创新药** 先行者 |
-
-### 2.10 恒瑞医药（Hengrui Pharma）
-
-| 维度 | 内容 |
-|------|------|
-| **核心业务** | 创新药+仿制药综合性药企，多肽为重要扩展板块 |
-| **代表性肽管线** | 诺利糖肽（GLP-1口服）、瑞格列汀（DPP-4抑制剂复方） |
-| **竞争优势** | 强大的临床开发 + 商业化能力 + 大型药企合规体系 |
+!!! tip "Data Notes"
+    Revenue figures above are **2024 calendar year** estimates based on publicly listed company annual reports, IPO prospectuses, and industry data. Some companies (e.g., WuXi AppTec) report peptide-related revenue under the TIDES platform; Hengrui/Innovent figures are estimated peptide pipeline revenue.
 
 ---
 
-## 3. 头部企业SWOT分析
+## 2. In-Depth Analysis
 
-### 3.1 药明康德 SWOT
+### 2.1 WuXi AppTec — Global Peptide CDMO Leader
 
-| 维度 | 内容 |
-|:----:|------|
-| **💪 优势（Strengths）** | 1) 全产业链一体化（CRO+CDMO）全球唯一<br>2) TIDES平台产能60,000L，全球前三<br>3) 全球前20药企中18家为客户<br>4) 多技术路线（SPPS/LPPS/酶促）全覆盖 |
-| **⚠️ 劣势（Weaknesses）** | 1) 体量大，中小客户响应速度不如专业CDMO<br>2) GLP-1产能扩张资本支出高，ROI周期长<br>3) 美国市场地缘政治依赖度高 |
-| **🌟 机会（Opportunities）** | 1) GLP-1仿制药API需求2026年起爆发<br>2) 多肽+寡核苷酸偶联药物新赛道<br>3) 酶促合成绿色工艺商业化 |
-| **🔥 威胁（Threats）** | 1) 中美生物科技脱钩风险持续<br>2) 诺泰/圣诺等专业CDMO份额挤压<br>3) 欧美客户「中国+1」供应商策略 |
+| Dimension | Content |
+|-----------|---------|
+| **Peptide Platform** | TIDES Platform (peptide + oligonucleotide), covering **SPPS → LPPS fragment condensation → enzymatic synthesis** full methodology |
+| **Key Capacity** | Changzhou base: total solid-phase reactor volume 40,000L; expanding to 60,000L by 2025 |
+| **Technology Highlights** | Microwave-assisted SPPS, continuous-flow LPPS, green solvent recovery system (DMF recovery rate 85%) |
+| **Core Clients** | 18 of the top 20 global pharmaceutical companies, multinational biotech companies |
+| **Competitive Advantage** | 🏆 **Only** company offering CRO (early discovery) + CDMO (process scale-up) integrated closed-loop service |
 
-### 3.2 诺泰生物 SWOT
+### 2.2 Sinomartek — GLP-1 API Niche Leader
 
-| 维度 | 内容 |
-|:----:|------|
-| **💪 优势（Strengths）** | 1) GLP-1 API产能储备充足（5,000 kg/年）<br>2) 长链多肽合成工艺优化行业领先<br>3) 成本控制能力强（综合成本比Bachem低40%）<br>4) 2024年FDA DMF通过，国际客户破冰 |
-| **⚠️ 劣势（Weaknesses）** | 1) 管线高度集中于GLP-1，品类风险大<br>2) 液相片段缩合技术储备不足<br>3) 国际品牌认知度仍需提升 |
-| **🌟 机会（Opportunities）** | 1) 司美格鲁肽2026中国专利到期<br>2) 替尔泊肽API需求快速增长<br>3) 口服GLP-1 API定制开发 |
-| **🔥 威胁（Threats）** | 1) GLP-1产能过剩导致价格战<br>2) 竞品加速通过FDA认证<br>3) GLP-1新靶点（Retatrutide等）替代风险 |
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | GLP-1 receptor agonist APIs (Liraglutide, Semaglutide, Tirzepatide intermediates) |
+| **Key Capacity** | Deqing base: solid-phase synthesis capacity **2,000 kg/yr**, expanding to **5,000 kg/yr** by 2025 |
+| **2024 Highlights** | GLP-1 API revenue grew **~120%** YoY, driven by global GLP-1 generic drug stockpiling demand |
+| **Competitive Moat** | Long-chain peptide (>30 aa) SPPS process optimization capability, leading cost control |
 
-### 3.3 圣诺生物 SWOT
+### 2.3 Sainuo Biotech — Broadest Peptide Portfolio CDMO
 
-| 维度 | 内容 |
-|:----:|------|
-| **💪 优势（Strengths）** | 1) 品种类型最全（30+个API品种）<br>2) 双基地运营（成都研发+张家口GMP）<br>3) 成本控制能力强，灵活定价<br>4) CDMO+自研双线抗风险 |
-| **⚠️ 劣势（Weaknesses）** | 1) GLP-1领域布局晚于诺泰<br>2) 国际质量认证（FDA PAI）尚未完全通过<br>3) 产能规模相比头部较小 |
-| **🌟 机会（Opportunities）** | 1) 中小Biotech客户对灵活CDMO需求增加<br>2) 张家口二期扩产释放增量产能<br>3) 多肽仿制药全球化出口机遇 |
-| **🔥 威胁（Threats）** | 1) 头部CDMO降价挤压利润空间<br>2) GMP合规要求不断提高<br>3) 人才竞争加剧 |
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | Dual-driver: peptide API CDMO + proprietary innovative drugs; **30+** peptide API varieties |
+| **Representative Products** | Atosiban, Thymalfasin, Octreotide, Somatostatin, Liraglutide |
+| **Facilities** | Chengdu R&D center + Zhangjiakou GMP manufacturing base |
+| **Technical Capability** | SPPS (Fmoc-based) + preparative HPLC + lyophilization full chain |
+| **Competitive Advantage** | Broad product coverage, strong cost control, growing CDMO export business |
+
+### 2.4 Hybio
+
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | Peptide API export (Triptorelin, Terlipressin, Desmopressin for global markets) |
+| **Market Position** | Top 3 in China peptide API export scale; products hold **FDA/DMF + EU CEP** multi-country certifications |
+| **Competitive Moat** | Multi-country regulatory registration capability, global compliance supply system |
+
+### 2.5 Sunsom
+
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | Peptide generic API + formulation export (Thymalfasin, Octreotide, Somatostatin) |
+| **Market Profile** | Operates in **own brand + contract manufacturing (CDMO)** dual model |
+| **Highlights** | Leading global market share in Thymalfasin API |
+
+### 2.6 Aurisco
+
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | Specialty peptide API and intermediate supply (GLP-1 intermediates as primary growth driver) |
+| **Technical Capability** | Fragment condensation process + chiral purification; GLP-1 API intermediate purity up to **99.5%+** |
+| **Competitive Advantage** | Early mover in GLP-1 API, high degree of vertical integration |
+
+### 2.7 Asymchem
+
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | CDMO (small molecule + peptide + oligonucleotide); continuous flow technology hallmark |
+| **Technology Highlights** | Peptide **continuous flow synthesis** process (R&D investment >10% for 3 consecutive years) |
+| **Competitive Moat** | Industry-leading application of continuous flow technology in medium-to-long chain peptide synthesis |
+
+### 2.8 Jiuzhou Pharma
+
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | CDMO + generic API (including peptides); specialty in chromatographic separation and purification |
+| **Growth Driver** | Peptide generic API export and CDMO toll manufacturing |
+| **Technical Specialty** | Application of preparative HPLC separation in large-scale peptide purification |
+
+### 2.9 Innovent Biologics
+
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | Innovative biologic drug R&D (peptide pipeline ~15% of portfolio) |
+| **Flagship Product** | Mazdutide (IBI-362) — China's first domestic GLP-1/GCG dual agonist, Phase III ongoing |
+| **Competitive Advantage** | Diverse R&D pipeline, pioneering **innovative drug** developer in GLP-1 space in China |
+
+### 2.10 Hengrui Pharma
+
+| Dimension | Content |
+|-----------|---------|
+| **Core Business** | Innovative + generic pharmaceutical company; peptides as key expansion segment |
+| **Representative Peptide Pipeline** | Noliglutide (oral GLP-1), Retagliptin (DPP-4 inhibitor combination) |
+| **Competitive Advantage** | Strong clinical development + commercialization capabilities + large pharma compliance systems |
 
 ---
 
-## 4. 关键发现与行业洞察
+## 3. SWOT Analysis
 
-| 洞察维度 | 关键结论 |
-|---------|---------|
-| **GLP-1主导** | 前10大企业中 **8家** 将GLP-1 API/中间体作为核心增长引擎 |
-| **赛道分水岭** | CDMO vs 创新药企：CDMO靠规模/成本制胜，创新药企靠新靶点/新分子 |
-| **出口红利** | 中国多肽API出口2024年同比增长~35%，头部CDMO国际客户收入占比持续提升 |
-| **产能过剩风险** | 2025-2027年主要CDMO合计扩产规模>50,000L，可能引发价格竞争 |
-| **技术差异化** | 连续流合成 + 微波辅助 + 酶促合成是CDMO技术差异化的三大方向 |
-| **地缘政治影响** | 中美贸易摩擦下，欧美客户呈现「中国+1」供应商多元化趋势 |
-| **人才与资本** | 有经验的 **多肽工艺科学家** 供不应求，人才招聘是CDMO最大制约因素之一 |
+### 3.1 WuXi AppTec SWOT
+
+| Dimension | Content |
+|:---------:|---------|
+| **💪 Strengths** | 1) Only global full-chain integration (CRO+CDMO)<br>2) TIDES platform 60,000L, top 3 globally<br>3) 18 of top 20 pharma companies as clients<br>4) Full technology route coverage (SPPS/LPPS/enzymatic) |
+| **⚠️ Weaknesses** | 1) Large scale means slower response for small clients vs. specialist CDMOs<br>2) High CAPEX for GLP-1 capacity expansion, long ROI period<br>3) High geopolitical dependency on US market |
+| **🌟 Opportunities** | 1) GLP-1 generic API demand surge from 2026<br>2) Peptide+oligonucleotide conjugate drugs — new赛道<br>3) Commercialization of green enzymatic synthesis |
+| **🔥 Threats** | 1) Ongoing US-China biotech decoupling risk<br>2) Share erosion from specialist CDMOs (Sinomartek/Sainuo)<br>3) EU/US client "China+1" supplier strategy |
+
+### 3.2 Sinomartek SWOT
+
+| Dimension | Content |
+|:---------:|---------|
+| **💪 Strengths** | 1) Strong GLP-1 API capacity reserve (5,000 kg/yr)<br>2) Industry-leading long-chain peptide synthesis process optimization<br>3) Strong cost control (40% lower comprehensive cost vs. Bachem)<br>4) FDA DMF passed in 2024, international client breakthrough |
+| **⚠️ Weaknesses** | 1) Pipeline heavily concentrated in GLP-1, high category risk<br>2) Insufficient LPPS fragment condensation expertise<br>3) International brand recognition needs improvement |
+| **🌟 Opportunities** | 1) Semaglutide China patent expiry in 2026<br>2) Rapidly growing Tirzepatide API demand<br>3) Custom oral GLP-1 API development |
+| **🔥 Threats** | 1) GLP-1 capacity oversupply leading to price wars<br>2) Competitors accelerating FDA certification<br>3) New GLP-1 targets (Retatrutide etc.) substitution risk |
+
+### 3.3 Sainuo Biotech SWOT
+
+| Dimension | Content |
+|:---------:|---------|
+| **💪 Strengths** | 1) Broadest product range (30+ API varieties)<br>2) Dual-base operations (Chengdu R&D + Zhangjiakou GMP)<br>3) Strong cost control, flexible pricing<br>4) CDMO + proprietary R&D dual-line risk mitigation |
+| **⚠️ Weaknesses** | 1) Later GLP-1 market entry vs. Sinomartek<br>2) International quality certification (FDA PAI) not yet fully completed<br>3) Smaller capacity scale vs. top players |
+| **🌟 Opportunities** | 1) Growing demand from small/mid Biotech for flexible CDMO services<br>2) Zhangjiakou Phase II expansion unlocking incremental capacity<br>3) Global generic peptide export opportunities |
+| **🔥 Threats** | 1) Pricing pressure from top CDMOs squeezing margins<br>2) Increasing GMP compliance requirements<br>3) Intensifying talent competition |
 
 ---
 
-## 5. 企业层级图谱
+## 4. Key Findings & Industry Insights
+
+| Insight Dimension | Key Conclusion |
+|------------------|----------------|
+| **GLP-1 Dominance** | **8 out of 10** top companies rely on GLP-1 API/intermediates as core growth engine |
+| **Sector Divide** | CDMOs vs. Innovative drug companies: CDMOs win on scale/cost; innovators win on new targets/new molecules |
+| **Export Boom** | China's peptide API exports grew ~35% YoY in 2024; top CDMOs' international client revenue share continues rising |
+| **Overcapacity Risk** | 2025–2027 combined capacity expansion of major CDMOs exceeds 50,000L, potentially triggering price competition |
+| **Technology Differentiation** | Continuous flow + microwave-assisted + enzymatic synthesis are three key CDMO technology differentiation directions |
+| **Geopolitical Impact** | EU/US clients showing "China+1" supplier diversification amid US-China trade tensions |
+| **Talent & Capital** | Experienced **peptide process scientists** in short supply; talent acquisition is one of CDMOs' biggest constraints |
+
+---
+
+## 5. Corporate Tier Map
 
 ```mermaid
 graph TD
-    A[中国多肽企业图谱] --> B[CDMO/API供应商]
-    A --> C[创新药研发企业]
-    B --> B1[全链CDMO: 药明康德]
-    B --> B2[专业CDMO: 诺泰生物/圣诺生物/凯莱英]
-    B --> B3[API出口: 翰宇药业/双成药业/奥锐特/九洲药业]
-    C --> C1[信达生物]
-    C --> C2[恒瑞医药]
-    B1 -.-> D[全球客户: 跨国药企/Biotech]
+    A[China Peptide Corporate Map] --> B[CDMO/API Suppliers]
+    A --> C[Innovative Drug R&D Companies]
+    B --> B1[Full-chain CDMO: WuXi AppTec]
+    B --> B2[Specialist CDMO: Sinomartek/Sainuo/Asymchem]
+    B --> B3[API Export: Hybio/Sunsom/Aurisco/Jiuzhou]
+    C --> C1[Innovent]
+    C --> C2[Hengrui Pharma]
+    B1 -.-> D[Global Clients: Multinational Pharma/Biotech]
     B2 -.-> D
     B3 -.-> D
-    C1 -.-> E[本土+海外临床]
+    C1 -.-> E[Local + Overseas Clinical]
     C2 -.-> E
 ```
 
 ---
 
-## 6. 未来展望（2025–2030）
+## 6. Future Outlook (2025–2030)
 
-| 趋势 | 预期影响 | 时间线 | 受益企业类型 |
-|:----:|---------|:-----:|:-----------:|
-| **GLP-1仿制药API价格下行** | 利润率压缩→量增补利 | 2026–2028 | 规模成本领先者（诺泰、药明） |
-| **口服多肽递送突破** | 口服GLP-1+口服PDC新赛道 | 2027–2030 | 平台技术持有者 |
-| **产能过剩整合** | 小型CDMO被收购/退出 | 2026–2028 | 头部CDMO |
-| **AI辅助多肽设计** | 缩短先导发现周期50% | 2025–2027 | 创新药企 |
-| **连续流合成主流化** | 降低长链多肽成本20–30% | 2026–2028 | 连续流技术先行者（凯莱英） |
-| **欧美客户供应商多元化** | 中国CDMO份额短期承压 | 2025–2027 | 已在海外建厂企业 |
+| Trend | Expected Impact | Timeline | Beneficiary Company Type |
+|:-----:|----------------|:-------:|:-----------------------:|
+| **GLP-1 generic API price decline** | Margin compression → volume-driven profit | 2026–2028 | Scale cost leaders (Sinomartek, WuXi) |
+| **Oral peptide delivery breakthroughs** | New赛道 for oral GLP-1 + oral PDC | 2027–2030 | Platform technology holders |
+| **Overcapacity consolidation** | Small CDMO acquisitions/exits | 2026–2028 | Top-tier CDMOs |
+| **AI-assisted peptide design** | 50% reduction in lead discovery time | 2025–2027 | Innovative drug companies |
+| **Continuous flow synthesis mainstreaming** | 20–30% cost reduction for long-chain peptides | 2026–2028 | Continuous flow pioneers (Asymchem) |
+| **EU/US client supplier diversification** | Short-term pressure on China CDMO market share | 2025–2027 | Companies with overseas facilities |
 
 ---
 
-> **🏢 企业深度研究合作**：本页企业分析数据基于公开财报、年报、招股说明书及行业公告整理。如需针对特定企业的完整竞争对标报告或供应链审计，**塞诺生物（SENO Biotechnology）提供多肽行业专项分析服务**。欢迎访问塞诺生物官网 [senopeptide.com](https://senopeptide.com) 获取更多行业洞察。
+> **🏢 Enterprise Deep Research Collaboration**: The enterprise analysis data on this page is compiled from public financial reports, annual reports, IPO prospectuses, and industry announcements. For a complete competitive benchmarking report or supply chain audit on specific companies, **SENO Biotechnology offers specialized peptide industry analysis services**. Visit [senopeptide.com/about/manufacturing-capabilities/](https://senopeptide.com/about/manufacturing-capabilities/) for more industry insights.

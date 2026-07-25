@@ -1,184 +1,184 @@
-# 📋 CDE多肽药物审评指导原则
+# 📋 CDE Peptide Drug Review Guidelines
 
-> 中国国家药品监督管理局药品审评中心（CDE）近年来发布了一系列针对多肽药物研发和审评的技术指导原则。本章系统梳理CDE对多肽药物的审评要求、质量控制规范、提交资料指南及常见审评缺陷，为企业注册申报提供实操指引。
-
----
-
-## 1. CDE技术指导原则发展历程
-
-| 发布时间 | 指导原则名称 | 里程碑意义 | 当前状态 |
-|----------|-------------|-----------|---------|
-| 2008.08 | 《合成多肽药物药学研究技术指导原则（征求意见稿）》 | 首个多肽药学研究框架 | 已废止 |
-| 2018.07 | 《化学药物多肽药物药学研究技术指导原则》 | 正式发布多肽药学指导原则 | 现行有效 |
-| 2019.08 | 《合成多肽药物药学研究与评价技术指导原则》 | 细化合成工艺和质控要求 | 现行有效 |
-| 2020.06 | 《药物遗传毒性杂质研究技术指导原则》 | EPC/DPA杂质控制规范化 | 现行有效 |
-| 2021.05 | 《ICH Q3D（R2）元素杂质指南》实施 | 多肽药物元素杂质控制规范化 | 现行有效 |
-| 2022.03 | 《药物杂质研究技术指导原则（修订）》 | 补充多肽杂质特殊要求 | 现行有效 |
-| 2023.05 | 《多肽药物生物类似药研发与评价技术指导原则》 | 首个重组多肽生物类似药指南 | 现行有效 |
-| 2024.05 | 《多肽药物质量控制技术指导原则（试行）》 | 综合性质量控制基准定稿 | 现行有效 |
-| 2025.02 | 《化学药品注册分类及申报资料要求（修订）》 | 多肽注册分类进一步明确 | 现行有效 |
-| 2025E | 《合成多肽连续流生产工艺技术指导原则》（拟） | 连续流工艺审评规范化 | 征求意见中 |
-
-!!! info "指导原则演进脉络"
-    CDE多肽药物指导原则的发展经历了三个阶段：
-    - **第一阶段（2008-2018）**：探索期，以药学技术框架为主
-    - **第二阶段（2018-2023）**：细化期，补充杂质控制、生物类似药等专项指南
-    - **第三阶段（2024-）**：成熟期，质量控制基准定稿，前瞻性覆盖连续流等新工艺
+> China's Center for Drug Evaluation (CDE) under the National Medical Products Administration has issued a series of technical guidelines for peptide drug development and review in recent years. This chapter systematically compiles CDE's review requirements, quality control standards, submission guidance, and common review deficiencies, providing actionable direction for registration applications.
 
 ---
 
-## 2. 现行有效指导原则一览
+## 1. CDE Technical Guidance Development History
 
-| 指导原则名称 | 发布时间 | 主要内容 | 适用范围 |
-|-------------|----------|----------|----------|
-| 《多肽药物质量控制技术指导原则（试行）》 | 2024.05 | 多肽API质量控制、杂质分析、稳定性要求 | 化学合成多肽药物 |
-| 《化学药物多肽药物药学研究技术指导原则》 | 2018 | 多肽药物合成工艺、结构确证、制剂研究 | 合成多肽新药/仿制药 |
-| 《合成多肽药物药学研究与评价技术指导原则》 | 2019 | 合成路线设计、中间体质控、工艺验证 | 合成多肽NDA/ANDA |
-| 《多肽药物生物类似药研发与评价技术指导原则》 | 2023 | 多肽生物类似药可比性研究、临床桥接 | 重组多肽生物类似药 |
-| 《药物杂质研究技术指导原则》 | 2022（修订） | 有机杂质/无机杂质/残留溶剂限量 | 所有化学药品（含多肽） |
-| 《药物遗传毒性杂质研究技术指导原则》 | 2020 | EPC/DPA等遗传毒性杂质的评估与控制 | 合成多肽 |
+| Release Date | Guidance Title | Milestone Significance | Current Status |
+|:-----------:|:--------------|:----------------------|:--------------:|
+| 2008.08 | "Technical Guidelines for Synthetic Peptide Drug Pharmaceutical Research (Draft)" | First peptide pharmaceutical research framework | Superseded |
+| 2018.07 | "Technical Guidelines for Chemical Peptide Drug Pharmaceutical Research" | Officially released peptide pharmaceutical guidance | Current |
+| 2019.08 | "Technical Guidelines for Synthetic Peptide Drug Pharmaceutical Research and Evaluation" | Refined synthesis process and quality control requirements | Current |
+| 2020.06 | "Technical Guidelines for Drug Genotoxic Impurity Research" | Standardized EPC/DPA impurity control | Current |
+| 2021.05 | "ICH Q3D (R2) Elemental Impurities Guideline" Implementation | Standardized elemental impurity control for peptide drugs | Current |
+| 2022.03 | "Technical Guidelines for Drug Impurity Research (Revised)" | Supplemented special peptide impurity requirements | Current |
+| 2023.05 | "Technical Guidelines for Peptide Drug Biosimilar Development and Evaluation" | First recombinant peptide biosimilar guideline | Current |
+| 2024.05 | "Technical Guidelines for Peptide Drug Quality Control (Trial)" | Comprehensive quality control baseline finalized | Current |
+| 2025.02 | "Chemical Drug Registration Classification and Submission Requirements (Revised)" | Peptide registration classification further clarified | Current |
+| 2025E | "Technical Guidelines for Synthetic Peptide Continuous Flow Manufacturing Process" (Proposed) | Continuous flow process review standardization | Under consultation |
 
----
-
-## 3. 关键技术要求对比：多肽 vs 小分子化药 vs 生物药
-
-| 技术要求维度 | 多肽药物 | 小分子化药 | 生物药（单抗/蛋白） |
-|-------------|---------|-----------|-------------------|
-| **分子量范围** | 500-5,000 Da | <500 Da | >5,000 Da（通常>150K Da） |
-| **生产方式** | 化学合成（SPPS/LPPS） | 化学合成 | 生物表达（CHO/大肠杆菌等） |
-| **结构确证** | MS/MS+Edman+氨基酸分析 | NMR+X射线+质谱 | 高级结构（X射线/CD光谱） |
-| **杂质谱分析** | EPC/DPA/缺失肽/氧化肽 | 副产物/降解产物/基因毒杂质 | 聚集体/片段/糖基化变体 |
-| **纯度要求** | ≥98.0%（GMP级） | ≥99.0%（新药） | ≥95.0%（单体） |
-| **稳定性挑战** | 水解/氧化/二硫键异构 | 降解/光解 | 聚集/去折叠/脱酰胺 |
-| **免疫原性评估** | 长效/重组多肽需评估 | 通常不需要 | 必须评估（ADA/NAb） |
-| **BE/临床等效性** | 短肽BE/长肽临床桥接 | 通常BE即可 | 临床可比性研究 |
-| **与原研一致性评价** | 杂质谱+序列+晶型 | 杂质谱+晶型+溶出 | 结构+功能+PK+免疫原性 |
-| **制剂技术难度** | 中等（微球/缓释有挑战） | 中等 | 高（注射剂配液稳定性） |
+!!! info "Guideline Evolution Path"
+    CDE's peptide drug guidelines have evolved through three phases:
+    - **Phase 1 (2008–2018)**: Exploration, focused on pharmaceutical technical framework
+    - **Phase 2 (2018–2023)**: Refinement, adding specialized guidelines on impurity control, biosimilars, etc.
+    - **Phase 3 (2024–)**: Maturity, quality control baseline finalized, forward-looking coverage of continuous flow and other novel processes
 
 ---
 
-## 4. 多肽API质量控制指标要求
+## 2. Current Effective Guidelines Overview
 
-| 质量控制项目 | 技术要求 | 方法 | 限度要求 | 关注等级 |
-|-------------|----------|------|----------|---------|
-| **含量（纯度）** | 采用HPLC面积归一化法 | RP-HPLC（0.1% TFA/乙腈体系） | 原料药≥98.0%（GMP级） | 🔴 关键 |
-| **有关物质** | 杂质谱分析（EPC/DPA/缺失肽/氧化杂质） | HPLC-MS法 | 单个未知杂质≤0.5%，总杂质≤2.0% | 🔴 关键 |
-| **氨基酸组成分析** | 与理论序列一致 | 水解后AAA分析 | 各氨基酸摩尔比偏差±10% | 🟡 重要 |
-| **序列确认** | Edman降解+质谱多级裂解（MS/MS） | N端测序/LC-MS/MS | 序列覆盖率100% | 🔴 关键 |
-| **手性纯度** | D-氨基酸含量控制 | 手性HPLC或手性GC/MS | D-氨基酸≤0.5% | 🔴 关键 |
-| **EPC含量** | 差向肽杂质控制 | 特定手性HPLC方法 | 建议≤0.5%（每个EPC） | 🔴 关键 |
-| **DPA含量** | 缺失肽杂质控制 | HPLC-MS | 建议≤1.0% | 🔴 关键 |
-| **氧化杂质** | Met/Trp/Cys氧化产物 | HPLC-MS | 建议≤1.0% | 🟡 重要 |
-| **残留溶剂** | 按ICH Q3C分类 | GC顶空进样 | Class 1/2/3分别限值 | 🟡 重要 |
-| **元素杂质** | 按ICH Q3D分类 | ICP-MS | 按给药途径分类限值 | 🟡 重要 |
-| **水分** | 控制残余水分 | Karl Fischer法 | ≤5.0%（原料药） | 🟢 一般 |
-| **重金属** | 按ChP通则 | ICP-MS | 铅≤2ppm，镉≤1ppm，汞≤1ppm | 🟡 重要 |
-| **细菌内毒素** | 按ChP通则 | 鲎试剂法 | 按注射剂要求 | 🔴 关键 |
-| **微生物限度** | 按ChP通则 | 薄膜过滤法 | 非无菌≤100CFU/g | 🟡 重要 |
-| **多肽含量** | 对理论值的百分比 | UV定量/氮测定 | 95.0-105.0% | 🟡 重要 |
-| **二硫键连接** | 二硫键连接方式确认 | 非还原酶解+MS | 与理论连接方式一致 | 🔴 关键（含Cys多肽） |
-| **固相形态** | 晶型/无定形态表征 | XRPD/DSC/TGA | 记录形态特征 | 🟢 一般（一致性） |
-| **比旋度** | 光学活性控制 | 旋光仪 | 各品种特定限度 | 🟢 一般 |
-
-!!! danger "EPC/DPA杂质控制的特殊要求"
-    CDE在2022年后明确要求合成多肽需关注EPC（差向肽杂质）和DPA（缺失肽杂质）。EPC控制限度建议≤0.5%，DPA控制限度建议≤1.0%。对于含有多个手性中心的复杂多肽，需提交手性杂质表征的完整数据。2024年质量控制指导原则进一步强调EPC/DPA的鉴定和限量控制方法。
+| Guidance Title | Release Date | Key Content | Applicable Scope |
+|:--------------|:-----------:|:------------|:-----------------|
+| "Technical Guidelines for Peptide Drug Quality Control (Trial)" | 2024.05 | Peptide API quality control, impurity analysis, stability requirements | Chemically synthesized peptide drugs |
+| "Technical Guidelines for Chemical Peptide Drug Pharmaceutical Research" | 2018 | Peptide drug synthesis process, structural confirmation, formulation development | Synthetic peptide new drugs/generics |
+| "Technical Guidelines for Synthetic Peptide Drug Pharmaceutical Research and Evaluation" | 2019 | Synthetic route design, intermediate quality control, process validation | Synthetic peptide NDA/ANDA |
+| "Technical Guidelines for Peptide Drug Biosimilar Development and Evaluation" | 2023 | Peptide biosimilar comparability studies, clinical bridging | Recombinant peptide biosimilars |
+| "Technical Guidelines for Drug Impurity Research" | 2022 (revised) | Organic/inorganic impurities, residual solvent limits | All chemical drugs (including peptides) |
+| "Technical Guidelines for Drug Genotoxic Impurity Research" | 2020 | EPC/DPA and other genotoxic impurity assessment and control | Synthetic peptides |
 
 ---
 
-## 5. 注册分类与申报资料要求
+## 3. Key Technical Requirements: Peptide vs. Small Molecule vs. Biologic
 
-### 多肽新药（1类）
-
-| 资料模块 | 内容要求 | 重点 |
-|----------|----------|------|
-| **模块1** | 行政文件和药品信息 | 适应症选择依据、获益风险评估 |
-| **模块2** | 综述资料（药学/药理/毒理/临床） | 多肽结构-活性关系（SAR）分析 |
-| **模块3** | 药学研究资料 | 合成工艺详细描述、结构确证全谱、杂质谱分析 |
-| **模块4** | 药理毒理研究资料 | 安全药理、重复给药毒性、免疫原性评价 |
-| **模块5** | 临床研究资料 | 剂量探索、PK/PD、疗效确认试验 |
-
-### 多肽仿制药（4类）
-
-| 资料模块 | 内容要求 | 与创新药差异 |
-|----------|----------|-------------|
-| **模块1-2** | 同创新药 | — |
-| **模块3** | 药学可比性研究 | **需与原研药杂质谱、二级质谱比对** |
-| **模块4** | 毒理+BE/临床 | 可减免部分毒理；需BE试验或临床等效性 |
-| **模块5** | 简化临床 | 通常仅需BE试验（短半衰期肽）或等效性试验 |
-
-### 申报资料提交清单
-
-| 编号 | 资料项目 | 是否必须 | 多肽特殊要求 |
-|------|---------|---------|-------------|
-| M1 | 药品注册申请表 | ✅ 必须 | 明确多肽品种分类 |
-| M2 | 生产工艺资料 | ✅ 必须 | 合成路线图+各步中间体质量控制 |
-| M3 | 结构确证资料 | ✅ 必须 | MS/MS全序列覆盖+氨基酸分析 |
-| M4 | 质量研究资料 | ✅ 必须 | EPC/DPA杂质专项研究 |
-| M5 | 稳定性研究资料 | ✅ 必须 | 加速6个月+长期36个月 |
-| M6 | 原料药/制剂质量标准 | ✅ 必须 | HPLC方法学验证资料 |
-| M7 | 药效学研究资料 | 视注册分类 | 多肽特异性结合/活性数据 |
-| M8 | 药代动力学研究 | 视注册分类 | 代谢稳定性/代谢产物鉴定 |
-| M9 | 毒理学研究资料 | 视注册分类 | 多肽特有免疫原性评价 |
-| M10 | 临床研究方案/报告 | 视注册分类 | BE等效性设计要点 |
-| M11 | 原研对照品/参比制剂资料 | 仿制药必须 | 来源/批次/比对数据 |
-| M12 | 包装材料和容器资料 | ✅ 必须 | 吸附性研究（多肽易吸附） |
-| M13 | 样品检验报告 | ✅ 必须 | 连续3批验证批次数据 |
-| M14 | 外文资料翻译 | 如适用 | 确保术语准确 |
+| Technical Requirement Dimension | Peptide Drug | Small Molecule Chemical Drug | Biologic (mAb/Protein) |
+|:-------------------------------|:-----------:|:---------------------------:|:---------------------:|
+| **Molecular Weight Range** | 500–5,000 Da | <500 Da | >5,000 Da (typically >150K Da) |
+| **Manufacturing Method** | Chemical synthesis (SPPS/LPPS) | Chemical synthesis | Biological expression (CHO/E. coli, etc.) |
+| **Structural Confirmation** | MS/MS + Edman + amino acid analysis | NMR + X-ray + mass spectrometry | Higher-order structure (X-ray/CD spectroscopy) |
+| **Impurity Profile Analysis** | EPC/DPA/deletion peptides/oxidized peptides | By-products/degradants/genotoxic impurities | Aggregates/fragments/glycosylation variants |
+| **Purity Requirement** | ≥98.0% (GMP grade) | ≥99.0% (new drug) | ≥95.0% (monomer) |
+| **Stability Challenges** | Hydrolysis/oxidation/disulfide isomerization | Degradation/photolysis | Aggregation/unfolding/deamidation |
+| **Immunogenicity Assessment** | Required for long-acting/recombinant peptides | Usually not required | Mandatory (ADA/NAb) |
+| **BE/Clinical Equivalence** | Short peptides: BE; Long peptides: clinical bridging | Typically BE sufficient | Clinical comparability study |
+| **Originator Consistency Evaluation** | Impurity profile + sequence + polymorph | Impurity profile + polymorph + dissolution | Structure + function + PK + immunogenicity |
+| **Formulation Technical Difficulty** | Medium (microspheres/sustained release challenging) | Medium | High (injectable solution stability) |
 
 ---
 
-## 6. 多肽仿制药一致性评价要点
+## 4. Peptide API Quality Control Indicator Requirements
 
-| 评价维度 | 关键要求 | 可接受标准 |
-|----------|----------|-----------|
-| **结构一致性** | 一级序列确认、二硫键连接、翻译后修饰 | 与原研完全一致 |
-| **杂质谱一致性** | EPC/DPA/氧化杂质/聚合体比对 | 杂质种类和比例与原研一致 |
-| **晶型/固相形态** | 多肽原料药固相形态表征（XRPD/DSC） | 固相形态与原研一致 |
-| **制剂质量属性** | 释放曲线（多肽缓释制剂）、颗粒度 | f2因子≥50 |
-| **稳定性** | 加速/长期稳定性 | 不差于原研 |
-| **免疫原性评估** | 如果适用（重组多肽） | 抗体发生率不高于原研 |
+| Quality Control Item | Technical Requirement | Method | Limit Requirement | Attention Level |
+|:--------------------|:---------------------|:------|:----------------:|:--------------:|
+| **Assay (Purity)** | HPLC area normalization method | RP-HPLC (0.1% TFA/acetonitrile system) | API ≥98.0% (GMP grade) | 🔴 Critical |
+| **Related Substances** | Impurity profile analysis (EPC/DPA/deletion/oxidation) | HPLC-MS | Single unknown impurity ≤0.5%, total impurities ≤2.0% | 🔴 Critical |
+| **Amino Acid Composition** | Consistent with theoretical sequence | Hydrolysis + AAA analysis | Each amino acid molar ratio ±10% | 🟡 Important |
+| **Sequence Confirmation** | Edman degradation + MS/MS fragmentation | N-terminal sequencing / LC-MS/MS | 100% sequence coverage | 🔴 Critical |
+| **Chiral Purity** | D-amino acid content control | Chiral HPLC or chiral GC/MS | D-amino acid ≤0.5% | 🔴 Critical |
+| **EPC Content** | Epimeric impurity control | Specific chiral HPLC method | ≤0.5% recommended (per EPC) | 🔴 Critical |
+| **DPA Content** | Deletion peptide impurity control | HPLC-MS | ≤1.0% recommended | 🔴 Critical |
+| **Oxidation Impurities** | Met/Trp/Cys oxidation products | HPLC-MS | ≤1.0% recommended | 🟡 Important |
+| **Residual Solvents** | Per ICH Q3C classification | GC headspace | Class 1/2/3 respective limits | 🟡 Important |
+| **Elemental Impurities** | Per ICH Q3D classification | ICP-MS | Per route-of-administration limits | 🟡 Important |
+| **Water Content** | Residual moisture control | Karl Fischer | ≤5.0% (API) | 🟢 General |
+| **Heavy Metals** | Per ChP General Chapters | ICP-MS | Lead ≤2 ppm, Cadmium ≤1 ppm, Mercury ≤1 ppm | 🟡 Important |
+| **Bacterial Endotoxins** | Per ChP General Chapters | LAL test | Per injection requirements | 🔴 Critical |
+| **Microbial Limits** | Per ChP General Chapters | Membrane filtration | Non-sterile ≤100 CFU/g | 🟡 Important |
+| **Peptide Content** | Percentage of theoretical value | UV quantitation / nitrogen determination | 95.0–105.0% | 🟡 Important |
+| **Disulfide Bond Connectivity** | Disulfide linkage confirmation | Non-reducing digestion + MS | Consistent with theoretical connectivity | 🔴 Critical (Cys-containing) |
+| **Solid-State Morphology** | Polymorph/amorphous characterization | XRPD/DSC/TGA | Record morphological characteristics | 🟢 General (consistency) |
+| **Specific Optical Rotation** | Optical activity control | Polarimeter | Product-specific limits | 🟢 General |
 
----
-
-## 7. 常见审评缺陷（Top 10）
-
-| 排名 | 缺陷类型 | 涉及品种 | 出现频率 | 典型问题描述 |
-|------|---------|---------|---------|-------------|
-| 1 | **杂质控制不充分** | 合成多肽新药/仿制药 | ⭐⭐⭐⭐⭐ | EPC/DPA杂质未充分鉴定和定量，缺乏手性杂质控制方法 |
-| 2 | **工艺验证数据不足** | 合成多肽新药 | ⭐⭐⭐⭐ | 关键工艺参数（CPP）确定依据不充分，验证批次不足 |
-| 3 | **稳定性数据不完整** | 所有多肽品种 | ⭐⭐⭐⭐ | 长期稳定性数据未覆盖效期，降解产物鉴定不充分 |
-| 4 | **结构确证不全面** | 合成多肽仿制药 | ⭐⭐⭐⭐ | MS/MS覆盖率不足100%，氨基酸分析偏差超出±10% |
-| 5 | **参比制剂比对不充分** | 多肽仿制药 | ⭐⭐⭐ | 参比制剂的来源/批次信息缺失，批次间一致性数据不足 |
-| 6 | **分析方法验证不足** | 所有多肽品种 | ⭐⭐⭐ | HPLC方法专属性不足（EPC/DPA未完全分离），LOQ不达标 |
-| 7 | **BE/临床等效性设计缺陷** | 多肽仿制药 | ⭐⭐⭐ | 长链多肽盲目采用BE设计，未考虑PK非线性特征 |
-| 8 | **原料药理化性质表征缺失** | 新药/仿制药 | ⭐⭐ | 吸湿性/溶解性/pH-溶解度曲线等基础数据缺失 |
-| 9 | **残留溶剂/元素杂质报告不完整** | 所有多肽品种 | ⭐⭐ | ICH Q3C/Q3D执行不完整，未涵盖全部潜在残留溶剂 |
-| 10 | **制剂处方开发不充分** | 注射用多肽 | ⭐⭐ | 辅料选择依据不足，多肽吸附性研究缺失 |
-
-!!! tip "规避审评缺陷的实操建议"
-    1. **杂质控制前置**：在IND阶段即建立EPC/DPA控制策略，避免NDA阶段发补
-    2. **参比制剂全面表征**：至少选择3批不同批号的参比制剂进行杂质谱比对
-    3. **分析方法充分验证**：确保HPLC方法能有效分离所有已知杂质（包括EPC非对映异构体）
-    4. **稳定性预留足够时间**：NDA申报时至少提交12个月长期稳定性数据
-    5. **CDE沟通策略**：Pre-NDA会议重点讨论杂质控制和BE方案
+!!! danger "Special EPC/DPA Impurity Control Requirements"
+    CDE has required since 2022 that synthetic peptides must address EPC (epimeric peptide contaminants) and DPA (deletion peptide impurities) control. Recommended EPC limit: ≤0.5%. Recommended DPA limit: ≤1.0%. For complex peptides with multiple chiral centers, complete chiral impurity characterization data must be submitted. The 2024 Quality Control Guidelines further emphasize EPC/DPA identification and limit-setting methods.
 
 ---
 
-## 8. 审评沟通机制
+## 5. Registration Classification and Submission Requirements
 
-| 沟通方式 | 适用阶段 | 沟通内容 | 时限 |
-|----------|----------|----------|------|
-| **Pre-IND沟通** | IND申报前 | 临床前研究方案、CMC策略 | 60个工作日 |
-| **Pre-NDA沟通** | NDA申报前 | 资料完整性、审评关注点沟通 | 90个工作日 |
-| **III期临床前沟通** | III期临床启动前 | 关键临床终点的确认 | 60个工作日 |
-| **发补沟通** | 审评过程中 | 补充资料要求澄清 | 30个工作日 |
+### Peptide New Drug (Class 1)
 
-!!! tip "CDE沟通策略建议"
-    1. **IND前主动沟通**：多肽药物工艺复杂，IND前与CDE沟通CMC策略可显著降低发补概率
-    2. **杂质控制专项沟通**：对于EPC/DPA等难点，建议提交专项杂质控制策略
-    3. **境外临床试验数据利用**：注册策略中明确引用ICH E5/E17指导原则，利用境外数据加速中国上市
-    4. **类似品种审评历史参考**：研究已获批类似多肽品种的审评报告和发补记录
+| Module | Content Requirements | Key Points |
+|:-------|:---------------------|:-----------|
+| **Module 1** | Administrative documents and drug information | Indication selection rationale, benefit-risk assessment |
+| **Module 2** | Summaries (pharmaceutical/pharmacology/toxicology/clinical) | Peptide structure-activity relationship (SAR) analysis |
+| **Module 3** | Pharmaceutical research data | Detailed synthesis process, full structural confirmation spectra, impurity profile analysis |
+| **Module 4** | Pharmacology and toxicology data | Safety pharmacology, repeat-dose toxicity, immunogenicity evaluation |
+| **Module 5** | Clinical study data | Dose exploration, PK/PD, efficacy confirmation trials |
+
+### Peptide Generic Drug (Class 4)
+
+| Module | Content Requirements | Difference from Innovative Drug |
+|:-------|:---------------------|:-------------------------------|
+| **Module 1–2** | Same as innovative drug | — |
+| **Module 3** | Pharmaceutical comparability study | **Impurity profile and MS/MS comparison with originator required** |
+| **Module 4** | Toxicology + BE/Clinical | Some toxicology may be exempted; BE or clinical equivalence required |
+| **Module 5** | Simplified clinical | Typically only BE (short half-life peptides) or equivalence study |
+
+### Submission Document Checklist
+
+| No. | Document Item | Mandatory | Special Peptide Requirements |
+|:---:|:-------------|:---------:|:-----------------------------|
+| M1 | Drug Registration Application Form | ✅ Required | Specify peptide category |
+| M2 | Manufacturing Process Data | ✅ Required | Synthetic route map + intermediate quality control at each step |
+| M3 | Structural Confirmation Data | ✅ Required | Full MS/MS sequence coverage + amino acid analysis |
+| M4 | Quality Study Data | ✅ Required | EPC/DPA impurity special study |
+| M5 | Stability Study Data | ✅ Required | Accelerated 6 months + long-term 36 months |
+| M6 | API/Formulation Quality Standards | ✅ Required | HPLC method validation data |
+| M7 | Pharmacodynamic Study Data | Depending on registration class | Peptide-specific binding/activity data |
+| M8 | Pharmacokinetic Study | Depending on registration class | Metabolic stability / metabolite identification |
+| M9 | Toxicology Study Data | Depending on registration class | Peptide-specific immunogenicity evaluation |
+| M10 | Clinical Study Protocol/Report | Depending on registration class | BE equivalence design considerations |
+| M11 | Originator Reference / Reference Product Data | Required for generics | Source/batch/comparison data |
+| M12 | Packaging Materials and Container Data | ✅ Required | Adsorption study (peptides prone to adsorption) |
+| M13 | Sample Test Report | ✅ Required | Three consecutive validation batches data |
+| M14 | Foreign Document Translation | Where applicable | Ensure terminology accuracy |
 
 ---
 
-> **法规依据**：CDE官网发布的各项指导原则原文、《药品注册管理办法》（2020）、《药品生产质量管理规范》（GMP）。以上为通用性指导，具体品种需结合产品特性和注册策略定制研发方案。如需多肽药物的IND/NDA注册申报、CMC文件编写、杂质控制策略制定或CDE沟通策略支持——欢迎联系 [塞诺生物药品注册审评咨询服务](https://senopeptide.com) 获取专业的药品注册咨询服务及全面的多肽药物审评指导原则解读。
+## 6. Peptide Generic Consistency Evaluation Key Points
+
+| Evaluation Dimension | Key Requirements | Acceptance Criteria |
+|:--------------------|:----------------|:------------------|
+| **Structural Identity** | Primary sequence confirmation, disulfide bonding, post-translational modification | Fully consistent with originator |
+| **Impurity Profile Identity** | EPC/DPA/oxidation impurities/aggregate comparison | Impurity types and ratios consistent with originator |
+| **Polymorph/Solid-State Morphology** | Peptide API solid-state characterization (XRPD/DSC) | Solid-state morphology consistent with originator |
+| **Formulation Quality Attributes** | Release profile (for sustained-release), particle size | f2 factor ≥50 |
+| **Stability** | Accelerated/long-term stability | Not inferior to originator |
+| **Immunogenicity Assessment** | Where applicable (recombinant peptides) | Antibody incidence not exceeding originator |
+
+---
+
+## 7. Top 10 Common Review Deficiencies
+
+| Rank | Deficiency Type | Products Affected | Frequency | Typical Issue Description |
+|:---:|:---------------|:----------------:|:---------:|:--------------------------|
+| 1 | **Inadequate Impurity Control** | Synthetic peptide new drugs/generics | ⭐⭐⭐⭐⭐ | EPC/DPA impurities not fully identified or quantified; lack of chiral impurity control methods |
+| 2 | **Insufficient Process Validation Data** | Synthetic peptide new drugs | ⭐⭐⭐⭐ | Inadequate rationale for critical process parameter (CPP) determination; insufficient validation batches |
+| 3 | **Incomplete Stability Data** | All peptide products | ⭐⭐⭐⭐ | Long-term stability data not covering shelf life; incomplete degradation product identification |
+| 4 | **Incomplete Structural Confirmation** | Synthetic peptide generics | ⭐⭐⭐⭐ | MS/MS coverage less than 100%; amino acid analysis deviation exceeding ±10% |
+| 5 | **Insufficient Reference Product Comparison** | Peptide generics | ⭐⭐⭐ | Missing source/batch information for reference product; insufficient batch-to-batch consistency data |
+| 6 | **Insufficient Analytical Method Validation** | All peptide products | ⭐⭐⭐ | HPLC method specificity inadequate (EPC/DPA not fully resolved); LOQ not meeting standards |
+| 7 | **BE/Clinical Equivalence Design Flaws** | Peptide generics | ⭐⭐⭐ | Long-chain peptides blindly adopting BE design without considering PK nonlinearity |
+| 8 | **Missing API Physicochemical Characterization** | New drugs/generics | ⭐⭐ | Basic data missing: hygroscopicity/solubility/pH-solubility profile |
+| 9 | **Incomplete Residual Solvent / Elemental Impurity Reporting** | All peptide products | ⭐⭐ | ICH Q3C/Q3D incompletely executed; not covering all potential residual solvents |
+| 10 | **Insufficient Formulation Development** | Injectable peptides | ⭐⭐ | Inadequate excipient selection rationale; peptide adsorption study missing |
+
+!!! tip "Practical Tips to Avoid Review Deficiencies"
+    1. **Impurity control upfront**: Establish EPC/DPA control strategy at the IND stage to avoid NDA phase supplementary data requests
+    2. **Comprehensive reference product characterization**: Select at least 3 different batches of reference product for impurity profile comparison
+    3. **Full analytical method validation**: Ensure HPLC method can effectively separate all known impurities (including EPC diastereomers)
+    4. **Allow sufficient stability time**: Submit at least 12 months of long-term stability data at NDA filing
+    5. **CDE communication strategy**: Focus Pre-NDA meeting discussions on impurity control and BE plan
+
+---
+
+## 8. Review Communication Mechanism
+
+| Communication Method | Applicable Phase | Content | Timeline |
+|:--------------------|:---------------:|:--------|:--------:|
+| **Pre-IND Communication** | Before IND submission | Preclinical study plan, CMC strategy | 60 working days |
+| **Pre-NDA Communication** | Before NDA submission | Document completeness, review focus points | 90 working days |
+| **Phase III Pre-Initiation Communication** | Before Phase III start | Key clinical endpoint confirmation | 60 working days |
+| **Deficiency Response Communication** | Under review | Clarification of supplementary data requirements | 30 working days |
+
+!!! tip "CDE Communication Strategy Recommendations"
+    1. **Proactive Pre-IND engagement**: Given the complexity of peptide drug processes, discussing CMC strategy with CDE before IND significantly reduces the probability of deficiency letters
+    2. **Dedicated impurity control discussion**: For challenging areas like EPC/DPA, submit a dedicated impurity control strategy
+    3. **Leverage overseas clinical trial data**: Reference ICH E5/E17 guidelines in registration strategy to accelerate China market entry using foreign data
+    4. **Review precedent products**: Study review reports and deficiency records of similar previously approved peptide products
+
+---
+
+> **Regulatory Basis**: Original text of each guideline published on the CDE website, "Drug Registration Management Measures" (2020), "Good Manufacturing Practice for Drugs" (GMP). The above serves as general guidance; specific products require tailored R&D plans based on product characteristics and registration strategy. For peptide drug IND/NDA registration, CMC document preparation, impurity control strategy development, or CDE communication strategy support — contact the [drug registration consulting services](https://senopeptide.com/quality/) for professional regulatory consulting and comprehensive peptide drug review guideline interpretation.

@@ -1,5 +1,5 @@
-site_name: 多肽行业市场情报 — market.senopeptide.com
-site_description: 多肽（肽类）行业市场报告、行情数据、政策法规、产品分析、技术前沿与企业动态资料库 — SENO Biotechnology 行业情报站
+site_name: Peptide Market Intelligence — market.senopeptide.com
+site_description: Global and China peptide industry market reports, pricing data, regulatory analysis, product profiles, technology frontiers, and company intelligence — SENO Biotechnology Market Intelligence Hub
 site_url: https://market.senopeptide.com
 site_author: SENO Biotechnology
 copyright: © 2026 Zhangjiakou SENO Biotechnology Co., Ltd.
@@ -7,7 +7,7 @@ copyright: © 2026 Zhangjiakou SENO Biotechnology Co., Ltd.
 theme:
   name: material
   custom_dir: overrides
-  language: zh
+  language: en
   features:
     - navigation.top
     - navigation.sections
@@ -20,13 +20,13 @@ theme:
       accent: blue
       toggle:
         icon: material/brightness-7
-        name: 切换暗色模式
+        name: Switch to dark mode
     - scheme: slate
       primary: indigo
       accent: blue
       toggle:
         icon: material/brightness-4
-        name: 切换亮色模式
+        name: Switch to light mode
   logo: assets/images/logo.svg
   favicon: assets/images/favicon.png
 
@@ -51,68 +51,68 @@ extra:
   social:
     - icon: fontawesome/solid/globe
       link: https://senopeptide.com
-      name: SENO Biotechnology 官方网站
+      name: SENO Biotechnology Official Website
   tags:
-    report: 行业报告
-    market-data: 市场数据
-    glp1: GLP-1专题
-    cosmetic: 美容肽
+    report: Industry Report
+    market-data: Market Data
+    glp1: GLP-1
+    cosmetic: Cosmetic Peptides
     cdmo: CDMO
-    regulation: 政策法规
-    enterprise: 企业动态
-    technology: 技术前沿
-    product: 产品分析
+    regulation: Policy & Regulation
+    enterprise: Company Intelligence
+    technology: Technology Frontier
+    product: Product Analysis
 
 nav:
-  - 首页: index.md
-  - 行业报告:
-    - 全球市场: reports/global-market/index.md
-    - 全球多肽市场总览: reports/global-market/global-peptide-market-overview.md
-    - 中国多肽市场深度分析: reports/global-market/china-peptide-market-analysis.md
-    - 多肽产业竞争格局: reports/global-market/competitive-landscape.md
-    - GLP-1专题:
-      - GLP-1市场爆发分析: reports/glp-1/glp-1-market-boom.md
-      - GLP-1原料药供应链: reports/glp-1/glp-1-api-supply-chain.md
-      - GLP-1研发管线全景: reports/glp-1/glp-1-pipeline-landscape.md
-    - 美容肽市场报告: reports/cosmetic-peptides/cosmetic-peptide-market.md
-    - 多肽CDMO市场格局: reports/peptide-cdmo/peptide-cdmo-market.md
-    - 功能性食品肽报告: reports/functional-food-peptides/functional-food-peptide-market.md
-    - 抗肿瘤多肽市场: reports/anti-tumor-peptides/anti-tumor-peptide-market.md
-  - 市场数据:
-    - 总览: market-data/index.md
-    - 多肽原料药价格行情: market-data/peptide-api-pricing.md
-    - 供需格局分析: market-data/supply-demand-analysis.md
-    - 进出口贸易数据: market-data/import-export-data.md
-    - 企业营收对标分析: market-data/company-revenue-benchmark.md
-  - 政策法规:
-    - 总览: regulations/index.md
-    - NMPA多肽药物审批动态: regulations/nmpa-drug-approvals/nmpa-peptide-approvals.md
-    - 化妆品原料监管: regulations/cosmetic-ingredient-rules/cosmetic-peptide-regulation.md
-    - 保健食品法规: regulations/health-food-regulations/health-food-peptide-regulation.md
-    - CDE审评指导原则: regulations/cde-guidelines/cde-review-guidelines.md
-  - 产品类别:
-    - 总览: products/index.md
-    - GLP-1受体激动剂品种: products/glp-1-agonists/glp-1-drug-profiles.md
-    - 美容肽原料品种: products/cosmetic-peptides/cosmetic-peptide-ingredients.md
-    - 功能性食品肽品种: products/functional-peptides/functional-peptide-profiles.md
-    - 抗菌肽研究进展: products/antimicrobial-peptides/antimicrobial-peptide-advances.md
-    - 多肽偶联药物(PDC): products/pdc-drugs/pdc-drug-landscape.md
-  - 技术前沿:
-    - 总览: technology/index.md
-    - 多肽合成技术: technology/synthesis-technologies/peptide-synthesis-tech.md
-    - 口服递送系统: technology/oral-delivery/oral-peptide-delivery.md
-    - 环肽技术: technology/cyclic-peptides/cyclic-peptide-technology.md
-    - 全球研发管线追踪: technology/r-and-d-pipeline/global-peptide-pipeline.md
-  - 企业动态:
-    - 总览: companies/index.md
-    - 头部企业深度分析: companies/top-players/top-peptide-players.md
-    - CDMO产能布局: companies/cdmo-landscape/cdmo-capacity-landscape.md
-    - 初创企业融资动态: companies/startup-funding/peptide-startup-funding.md
-    - 供应链分析: companies/supply-chain/peptide-supply-chain.md
-  - 行业资讯: news/index.md
+  - Home: index.md
+  - Industry Reports:
+    - Global Market: reports/global-market/index.md
+    - Global Peptide Market Overview: reports/global-market/global-peptide-market-overview.md
+    - China Peptide Market Analysis: reports/global-market/china-peptide-market-analysis.md
+    - Competitive Landscape: reports/global-market/competitive-landscape.md
+    - GLP-1 Special Report:
+      - GLP-1 Market Boom: reports/glp-1/glp-1-market-boom.md
+      - GLP-1 API Supply Chain: reports/glp-1/glp-1-api-supply-chain.md
+      - GLP-1 Pipeline Landscape: reports/glp-1/glp-1-pipeline-landscape.md
+    - Cosmetic Peptide Market: reports/cosmetic-peptides/cosmetic-peptide-market.md
+    - Peptide CDMO Market: reports/peptide-cdmo/peptide-cdmo-market.md
+    - Functional Food Peptide Market: reports/functional-food-peptides/functional-food-peptide-market.md
+    - Anti-Tumor Peptide Market: reports/anti-tumor-peptides/anti-tumor-peptide-market.md
+  - Market Data:
+    - Overview: market-data/index.md
+    - Peptide API Pricing: market-data/peptide-api-pricing.md
+    - Supply & Demand Analysis: market-data/supply-demand-analysis.md
+    - Import & Export Data: market-data/import-export-data.md
+    - Company Revenue Benchmark: market-data/company-revenue-benchmark.md
+  - Policy & Regulations:
+    - Overview: regulations/index.md
+    - NMPA Peptide Drug Approvals: regulations/nmpa-drug-approvals/nmpa-peptide-approvals.md
+    - Cosmetic Ingredient Regulation: regulations/cosmetic-ingredient-rules/cosmetic-peptide-regulation.md
+    - Health Food Regulation: regulations/health-food-regulations/health-food-peptide-regulation.md
+    - CDE Review Guidelines: regulations/cde-guidelines/cde-review-guidelines.md
+  - Product Profiles:
+    - Overview: products/index.md
+    - GLP-1 Agonist Profiles: products/glp-1-agonists/glp-1-drug-profiles.md
+    - Cosmetic Peptide Ingredients: products/cosmetic-peptides/cosmetic-peptide-ingredients.md
+    - Functional Peptide Profiles: products/functional-peptides/functional-peptide-profiles.md
+    - Antimicrobial Peptide Advances: products/antimicrobial-peptides/antimicrobial-peptide-advances.md
+    - Peptide-Drug Conjugates (PDC): products/pdc-drugs/pdc-drug-landscape.md
+  - Technology Frontiers:
+    - Overview: technology/index.md
+    - Peptide Synthesis Technologies: technology/synthesis-technologies/peptide-synthesis-tech.md
+    - Oral Peptide Delivery: technology/oral-delivery/oral-peptide-delivery.md
+    - Cyclic Peptide Technology: technology/cyclic-peptides/cyclic-peptide-technology.md
+    - Global R&D Pipeline: technology/r-and-d-pipeline/global-peptide-pipeline.md
+  - Company Intelligence:
+    - Overview: companies/index.md
+    - Top Peptide Players: companies/top-players/top-peptide-players.md
+    - CDMO Capacity Landscape: companies/cdmo-landscape/cdmo-capacity-landscape.md
+    - Startup Funding: companies/startup-funding/peptide-startup-funding.md
+    - Supply Chain Analysis: companies/supply-chain/peptide-supply-chain.md
+  - News: news/index.md
   - FAQ: faq/index.md
-  - 资源:
-    - 术语表: resources/glossary.md
+  - Resources:
+    - Glossary: resources/glossary.md
     - llms.txt: resources/llms.txt
     - llms-full.txt: resources/llms-full.txt
 

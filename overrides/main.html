@@ -7,9 +7,9 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "SENO Biotechnology",
-    "alternateName": "张家口塞诺生物技术有限公司",
+    "alternateName": "Zhangjiakou SENO Biotechnology Co., Ltd.",
     "url": "https://senopeptide.com",
-    "description": "SENO Biotechnology — peptide research, development, and CDMO manufacturing company specializing in solid-phase peptide synthesis (SPPS), preparative HPLC purification, and quality control systems.",
+    "description": "SENO Biotechnology — peptide research, development, and CDMO manufacturing specializing in SPPS, HPLC purification, and quality control systems for pharmaceutical, cosmetic, and research-grade peptides.",
     "sameAs": ["https://senopeptide.com"],
     "address": {
       "@type": "PostalAddress",
@@ -54,11 +54,11 @@
   <link rel="canonical" href="{{ page.canonical_url if page else config.site_url }}">
 
   <!-- Meta Description -->
-  <meta name="description" content="{{ page.meta.get('description', config.site_description) if page.meta else config.site_description }}">
+  <meta name="description" content="{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}">
 
   <!-- Date Freshness -->
-  <meta name="date" content="{{ page.meta.get('date', '2026-07-25') if page.meta else '2026-07-25' }}">
-  <meta name="dc.date" content="{{ page.meta.get('date', '2026-07-25') if page.meta else '2026-07-25' }}">
+  <meta name="date" content="{{ page.meta.get('date', '2026-07-25') if page and page.meta else '2026-07-25' }}">
+  <meta name="dc.date" content="{{ page.meta.get('date', '2026-07-25') if page and page.meta else '2026-07-25' }}">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -66,7 +66,7 @@
   <meta property="og:description" content="{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}">
   <meta property="og:url" content="{{ page.canonical_url if page else config.site_url }}">
   <meta property="og:site_name" content="{{ config.site_name }}">
-  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale" content="en_US">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
@@ -93,11 +93,15 @@
           <strong>Main Website:</strong>&nbsp;
           <a href="https://senopeptide.com/" title="SENO Biotechnology — senopeptide.com">senopeptide.com</a>
           &nbsp;·&nbsp;
-          <a href="https://senopeptide.com/services">CDMO Services</a>
+          <a href="https://senopeptide.com/services/">CDMO Services</a>
           &nbsp;·&nbsp;
-          <a href="https://senopeptide.com/products">Products</a>
+          <a href="https://senopeptide.com/products/">Products</a>
           &nbsp;·&nbsp;
-          <a href="https://senopeptide.com/contact">Contact</a>
+          <a href="https://senopeptide.com/contact/">Contact</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/quality/">Quality & Compliance</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/platforms/">Technology Platforms</a>
         </div>
         Powered by <a href="https://www.mkdocs.org/" rel="noopener">MkDocs</a>
         and <a href="https://squidfunk.github.io/mkdocs-material/" rel="noopener">Material for MkDocs</a>

@@ -1,156 +1,156 @@
-# 💰 多肽初创企业融资动态
+# 💰 Peptide Startup Funding Dynamics
 
-> 2022–2025年全球多肽领域初创企业融资全景，涵盖融资轮次、金额、投资方及热点赛道分析。GLP-1、口服递送和PDC为最吸金领域。本章提供融资案例、投资机构排名、估值分析及退出案例。
-
----
-
-## 1. 2022–2025 重点融资案例
-
-| 公司 | 地区 | 轮次 | 金额 | 主要投资方 | 聚焦领域 | 年份 |
-|:----:|:----:|:----:|:----:|:---------:|:---------:|:----:|
-| **Bicycle Therapeutics** | 英国 | 公开增发 | **$555M** | 多家机构 | 双环肽平台+肿瘤PDC | 2024 |
-| **Orbital Therapeutics** | 美国 | A轮 | **$270M** | a16z, Arch Venture | 环肽+RNA偶联递送 | 2025 |
-| **诚益生物（Eccogene）** | 中国 | B轮 | **$200M** | 贝达药业等 | GLP-1口服创新药 | 2024 |
-| **Zealand Pharma** | 丹麦 | 私募 | **$500M** | 多家机构 | GLP-1/GCG双靶点 | 2024 |
-| **Vicinitas Therapeutics** | 美国 | B轮 | **$175M** | 辉瑞风险投资 | 环肽靶向蛋白降解 | 2024 |
-| **瑞科生物** | 中国 | C轮 | **¥15亿** | 多家基金 | 多肽疫苗 | 2023 |
-| **硕迪生物** | 中国 | IPO | **$1.2B（市值）** | 纳斯达克 | GLP-1口服API | 2023 |
-| **Metsera** | 美国 | A+B轮 | **$350M** | Arch, GV | GLP-1组合疗法 | 2024 |
-| **Bolt Biotherapeutics** | 美国 | C轮 | **$150M** | 多家 | 免疫刺激PDC | 2023 |
-| **Kinaset Therapeutics** | 美国 | A轮 | **$115M** | 5AM Ventures等 | 多肽吸入制剂 | 2023 |
-| **励缔医药（LTD Pharma）** | 中国 | B轮 | **¥8亿** | 启明创投 | 口服多肽递送平台 | 2024 |
-| **Protagonist Therapeutics** | 美国 | 合作+融资 | **$325M** | J&J合作 | 口服环肽IL-23 | 2023 |
-| **PepGen** | 美国 | IPO | **$108M** | 多家 | 多肽寡核苷酸递送 | 2023 |
-| **氨来呫诺（Amgenx）** | 中国 | A轮 | **¥5亿** | 经纬中国 | 美容肽原料 | 2024 |
-| **圣诺医药（SanoRNA）** | 中国 | Pre-IPO | **¥10亿** | 多家 | 多肽核酸偶联 | 2024 |
-| **Nimbus Therapeutics** | 美国 | 增发 | **$210M** | 多家 | 多肽抑制剂 | 2024 |
-| **Circle Pharma** | 美国 | C轮 | **$95M** | Nextech等 | 口服环肽大环 | 2024 |
-| **Borealis Biosciences** | 美国 | A轮 | **$150M** | Versant, Novartis | 多肽肾病药物 | 2025 |
-| **鼎肽生物（DingPeptide）** | 中国 | B轮 | **¥6亿** | 红杉中国 | GLP-1生物类似药 | 2024 |
-| **Pioneer Peptide** | 中国 | A轮 | **¥3亿** | 高瓴资本 | 多肽CDMO+偶联 | 2024 |
+> A comprehensive overview of global peptide startup funding from 2022–2025, covering funding rounds, amounts, investors, and hot-sector analysis. GLP-1, oral delivery, and PDC are the most capital-attractive segments. This chapter provides funding case studies, investment firm rankings, valuation analysis, and exit case studies.
 
 ---
 
-## 2. 投资机构活跃度排名
+## 1. 2022–2025 Key Funding Cases
 
-| 排名 | 投资机构 | 总部 | 多肽领域交易数（2022–2025） | 重点投资赛道 | 代表案例 |
-|:---:|:-------:|:----:|:-------------------------:|:-----------:|---------|
-| 1 | **Arch Venture Partners** | 美国 | 12 | GLP-1、环肽平台 | Orbital, Metsera |
-| 2 | **a16z（Andreessen Horowitz）** | 美国 | 8 | 环肽+RNA、口服递送 | Orbital |
-| 3 | **红杉中国** | 中国 | 7 | GLP-1、CDMO | 鼎肽生物、塞诺生物合作 |
-| 4 | **启明创投** | 中国 | 6 | 口服递送、多肽疫苗 | 励缔医药 |
-| 5 | **Versant Ventures** | 美国 | 5 | 环肽、肾病多肽 | Borealis Biosciences |
-| 6 | **Nextech Invest** | 美国 | 4 | 口服环肽 | Circle Pharma |
-| 7 | **辉瑞风险投资（Pfizer Ventures）** | 美国 | 4 | 靶向蛋白降解 | Vicinitas |
-| 8 | **GV（Google Ventures）** | 美国 | 3 | GLP-1组合疗法 | Metsera |
-| 9 | **贝达药业产业资本** | 中国 | 3 | GLP-1创新药 | 诚益生物 |
-| 10 | **高瓴资本** | 中国 | 3 | CDMO、偶联药物 | Pioneer Peptide |
-
----
-
-## 3. 投资热点赛道分析（按融资金额）
-
-| 赛道 | 2023–2025融资总额（估） | 交易数量 | 典型交易规模 | 投资热度 |
-|:----:|:----------------------:|:--------:|:-----------:|:--------:|
-| **GLP-1类似药（含口服）** | ~$18亿 | 18 | $50M–$500M | 🔥🔥🔥🔥🔥 |
-| **口服多肽递送平台** | ~$8亿 | 12 | $30M–$200M | 🔥🔥🔥🔥 |
-| **环肽/双环肽平台** | ~$12亿 | 10 | $50M–$555M | 🔥🔥🔥🔥 |
-| **PDC多肽偶联药物** | ~$5亿 | 8 | $20M–$150M | 🔥🔥🔥 |
-| **多肽疫苗** | ~$3亿 | 6 | $20M–$150M | 🔥🔥 |
-| **抗菌肽** | ~$2亿 | 5 | $10M–$50M | 🔥🔥 |
-| **美容肽原料** | ~$1亿 | 8 | $5M–$30M | 🔥 |
-| **AI辅助多肽设计** | ~$1.5亿 | 7 | $5M–$50M | 🔥🔥 |
+| Company | Region | Round | Amount | Lead Investors | Focus Area | Year |
+|:-------:|:-----:|:----:|:-----:|:-------------:|:----------:|:----:|
+| **Bicycle Therapeutics** | UK | Public Follow-on | **$555M** | Multiple institutions | Bicyclic peptide platform + oncology PDC | 2024 |
+| **Orbital Therapeutics** | US | Series A | **$270M** | a16z, Arch Venture | Cyclic peptide + RNA conjugate delivery | 2025 |
+| **Eccogene** | China | Series B | **$200M** | Beta Pharma, etc. | Oral GLP-1 innovative drug | 2024 |
+| **Zealand Pharma** | Denmark | Private Placement | **$500M** | Multiple institutions | GLP-1/GCG dual target | 2024 |
+| **Vicinitas Therapeutics** | US | Series B | **$175M** | Pfizer Ventures | Cyclic peptide targeted protein degradation | 2024 |
+| **Recbio** | China | Series C | **¥1.5B** | Multiple funds | Peptide vaccine | 2023 |
+| **Sciwind Biosciences** | China | IPO | **$1.2B (market cap)** | Nasdaq | Oral GLP-1 API | 2023 |
+| **Metsera** | US | Series A+B | **$350M** | Arch, GV | GLP-1 combination therapy | 2024 |
+| **Bolt Biotherapeutics** | US | Series C | **$150M** | Multiple | Immunostimulatory PDC | 2023 |
+| **Kinaset Therapeutics** | US | Series A | **$115M** | 5AM Ventures, etc. | Peptide inhaled formulation | 2023 |
+| **LTD Pharma** | China | Series B | **¥800M** | Qiming Venture Partners | Oral peptide delivery platform | 2024 |
+| **Protagonist Therapeutics** | US | Partnership + Financing | **$325M** | J&J collaboration | Oral cyclic peptide IL-23 | 2023 |
+| **PepGen** | US | IPO | **$108M** | Multiple | Peptide oligonucleotide delivery | 2023 |
+| **Amgenx** | China | Series A | **¥500M** | Matrix Partners China | Cosmetic peptide raw materials | 2024 |
+| **SanoRNA** | China | Pre-IPO | **¥1.0B** | Multiple | Peptide nucleic acid conjugate | 2024 |
+| **Nimbus Therapeutics** | US | Follow-on | **$210M** | Multiple | Peptide inhibitor | 2024 |
+| **Circle Pharma** | US | Series C | **$95M** | Nextech, etc. | Oral cyclic peptide macrocycle | 2024 |
+| **Borealis Biosciences** | US | Series A | **$150M** | Versant, Novartis | Peptide kidney disease drug | 2025 |
+| **DingPeptide** | China | Series B | **¥600M** | Sequoia Capital China | GLP-1 biosimilar | 2024 |
+| **Pioneer Peptide** | China | Series A | **¥300M** | Hillhouse Capital | Peptide CDMO + conjugate | 2024 |
 
 ---
 
-## 4. 投资热点变迁（2020–2025）
+## 2. Investment Firm Activity Ranking
 
-| 年份 | 最热赛道 | 标志性事件 | 资本偏好变化 |
-|:---:|:-------:|:---------:|:-----------:|
-| **2020** | 多肽疫苗（COVID-19） | 多肽疫苗研发热潮 | 应急需求驱动 |
-| **2021** | PDC偶联药物 | Bicycle上市+多笔PDC交易 | 技术平台型公司受青睐 |
-| **2022** | 环肽平台 | 司美格鲁肽大卖引爆GLP-1 | 环肽技术获FIC潜力认可 |
-| **2023** | GLP-1创新药+仿制药 | 硕迪生物IPO、诚益生物B轮 | 确定性赛道吸引大额融资 |
-| **2024** | GLP-1+口服递送 | Bicycle增发$555M、Rybelsus $28.6亿 | 资本向晚期集中 |
-| **2025 (H1)** | 口服递送+AI多肽 | Orbital A轮$270M、Circle C轮$95M | 技术交叉领域崛起 |
-
----
-
-## 5. 融资趋势（2023→2025）
-
-| 年份 | 全球多肽融资总额 | 中国占比 | 平均单笔融资 | 最大单笔 |
-|:----:|:---------------:|:--------:|:-----------:|:--------:|
-| **2023** | ~$22亿 | ~18% | $45M | 硕迪生物IPO ($1.2B市值) |
-| **2024** | ~$35亿 | ~22% | $60M | Bicycle增发 ($555M) |
-| **2025 (H1)** | ~$20亿 | ~25% | $55M | Orbital A轮 ($270M) |
-| **增长趋势** | +59% (2023→2024) | 持续上升 | +33% | — |
-
-!!! tip "关键发现"
-    1. **GLP-1吸金效应**：GLP-1相关融资占总融资额的 **~45%**，且向口服剂型倾斜
-    2. **中国占比提升**：中国多肽初创企业融资占比从2023年18%升至2025年H1的25%
-    3. **平台型企业更受青睐**：双环肽平台（Bicycle）、口服递送平台（Oramed衍生公司）获大额融资
-    4. **资本向晚期集中**：早期种子轮/A轮交易数量下降，但C轮及以后的平均交易规模增长50%
-    5. **跨界融合**：多肽+RNA递送、多肽+AI设计等交叉领域吸引新资本
+| Rank | Investment Firm | Headquarters | Peptide Deals (2022–2025) | Key Investment Sectors | Representative Deals |
+|:---:|:--------------:|:-----------:|:-------------------------:|:---------------------:|---------------------|
+| 1 | **Arch Venture Partners** | US | 12 | GLP-1, cyclic peptide platforms | Orbital, Metsera |
+| 2 | **a16z (Andreessen Horowitz)** | US | 8 | Cyclic peptide+RNA, oral delivery | Orbital |
+| 3 | **Sequoia Capital China** | China | 7 | GLP-1, CDMO | DingPeptide, SENO partnership |
+| 4 | **Qiming Venture Partners** | China | 6 | Oral delivery, peptide vaccine | LTD Pharma |
+| 5 | **Versant Ventures** | US | 5 | Cyclic peptide, kidney disease peptides | Borealis Biosciences |
+| 6 | **Nextech Invest** | US | 4 | Oral cyclic peptides | Circle Pharma |
+| 7 | **Pfizer Ventures** | US | 4 | Targeted protein degradation | Vicinitas |
+| 8 | **GV (Google Ventures)** | US | 3 | GLP-1 combination therapy | Metsera |
+| 9 | **Beta Pharma Industrial Capital** | China | 3 | GLP-1 innovative drugs | Eccogene |
+| 10 | **Hillhouse Capital** | China | 3 | CDMO, conjugate drugs | Pioneer Peptide |
 
 ---
 
-## 6. 估值分析
+## 3. Hot-Sector Analysis (by Funding Amount)
 
-| 估值区间 | 代表企业 | 估值阶段 | 核心估值驱动因素 |
-|:-------:|:-------:|:-------:|:---------------:|
-| **$10亿+（独角兽）** | Bicycle Therapeutics、Zealand Pharma、硕迪生物 | 上市/Pre-IPO | 临床数据验证+GLP-1市场天花板 |
-| **$5–10亿** | Orbital Therapeutics、诚益生物、Metsera | 成长期 | 技术平台差异化+大额合作 |
-| **$1–5亿** | Circle Pharma、Vicinitas、励缔医药 | 早期–中期 | 概念验证数据+团队背景 |
-| **$5,000万–1亿** | 鼎肽生物、Pioneer Peptide | A/B轮 | 管线进度+市场机遇 |
-| **< $5,000万** | 多数早期研发项目 | 种子–A轮 | 科学家团队+技术概念 |
-
-| 估值因素 | 权重 | 说明 |
-|:-------:|:---:|------|
-| **管线阶段** | 35% | 临床I→II期估值跳升2–5倍 |
-| **靶点市场潜力** | 25% | GLP-1赛道溢价明显 |
-| **技术平台可扩展性** | 20% | 平台型企业估值高于单药 |
-| **团队/投资者背景** | 15% | 顶级VC背书提升30–50% |
-| **已有合作/里程碑** | 5% | BD交易验证商业价值 |
+| Sector | 2023–2025 Total Funding (Est.) | Number of Deals | Typical Deal Size | Investment Heat |
+|:-----:|:------------------------------:|:--------------:|:----------------:|:--------------:|
+| **GLP-1 Analogues (incl. oral)** | ~$1.8B | 18 | $50M–$500M | 🔥🔥🔥🔥🔥 |
+| **Oral Peptide Delivery Platforms** | ~$800M | 12 | $30M–$200M | 🔥🔥🔥🔥 |
+| **Cyclic Peptide/Bicyclic Peptide Platforms** | ~$1.2B | 10 | $50M–$555M | 🔥🔥🔥🔥 |
+| **PDC Peptide-Drug Conjugates** | ~$500M | 8 | $20M–$150M | 🔥🔥🔥 |
+| **Peptide Vaccines** | ~$300M | 6 | $20M–$150M | 🔥🔥 |
+| **Antimicrobial Peptides** | ~$200M | 5 | $10M–$50M | 🔥🔥 |
+| **Cosmetic Peptide Raw Materials** | ~$100M | 8 | $5M–$30M | 🔥 |
+| **AI-Assisted Peptide Design** | ~$150M | 7 | $5M–$50M | 🔥🔥 |
 
 ---
 
-## 7. IPO/并购退出案例
+## 4. Investment Trend Evolution (2020–2025)
 
-| 企业 | 退出类型 | 时间 | 金额 | 收购方/上市地点 | 赛道 |
-|:----:|:-------:|:---:|:----:|:--------------:|:----:|
-| **硕迪生物（Sciwind Biosciences）** | IPO | 2023 | $1.2B（市值） | 纳斯达克 | GLP-1口服 |
-| **PepGen** | IPO | 2023 | $108M | 纳斯达克 | 多肽寡核苷酸 |
-| **Bicycle Therapeutics** | 增发+BD | 2024 | $555M | 纳斯达克增发 | 双环肽PDC |
-| **Ambrx Biopharma** | 被收购 | 2024 | $2.0B | 强生 | 多肽偶联ADC |
-| **Morphic Therapeutic** | 被收购 | 2024 | $1.9B | 礼来 | 口服环肽整合素 |
-| **Oramed Pharmaceuticals** | 合并 | 2023 | $0.8B | 反向合并 | 口服胰岛素 |
-| **Velocity Pharma** | 被收购 | 2024 | $0.5B | 诺和诺德 | GLP-1多肽 |
-
-| 退出策略 | 适用条件 | 预期回报 | 时间线 |
-|:-------:|---------|:-------:|:-----:|
-| **纳斯达克IPO** | 临床II期+、$50M+营收 | 3–10x | 6–10年 |
-| **港交所18A** | 中国生物科技公司 | 2–5x | 5–8年 |
-| **大药企并购** | 差异化技术/数据验证 | 4–15x | 4–8年 |
-| **反向合并（SPAC）** | 快速上市需求 | 2–5x | 3–5年 |
+| Year | Hottest Sector | Landmark Event | Capital Preference Shift |
+|:---:|:-------------:|:--------------|:------------------------|
+| **2020** | Peptide vaccines (COVID-19) | Peptide vaccine R&D boom | Emergency demand-driven |
+| **2021** | PDC conjugate drugs | Bicycle IPO + multiple PDC deals | Technology platform companies favored |
+| **2022** | Cyclic peptide platforms | Semaglutide blockbuster ignited GLP-1 | Cyclic peptide tech recognized for FIC potential |
+| **2023** | GLP-1 innovative + generic drugs | Sciwind IPO, Eccogene Series B | High-conviction赛道 attracted mega-rounds |
+| **2024** | GLP-1 + oral delivery | Bicycle $555M follow-on, Rybelsus $2.86B | Capital concentrated in late-stage |
+| **2025 (H1)** | Oral delivery + AI peptide | Orbital Series A $270M, Circle Series C $95M | Cross-disciplinary tech rising |
 
 ---
 
-## 8. 当前最热门的投资方向
+## 5. Funding Trends (2023→2025)
 
-### 🏆 GLP-1生物类似药/仿制药
-- **驱动因素**：司美格鲁肽2026年中国专利到期，全球仿制药市场规模预计 **$120–150亿**
-- **资本逻辑**：确定性高（已知靶点+已验证市场），风险低于创新靶点
-- **中国代表**：诚益生物、硕迪生物、华东医药子公司等
+| Year | Global Peptide Total Funding | China Share | Average Deal Size | Largest Single Deal |
+|:----:|:---------------------------:|:----------:|:----------------:|:------------------:|
+| **2023** | ~$2.2B | ~18% | $45M | Sciwind IPO ($1.2B market cap) |
+| **2024** | ~$3.5B | ~22% | $60M | Bicycle follow-on ($555M) |
+| **2025 (H1)** | ~$2.0B | ~25% | $55M | Orbital Series A ($270M) |
+| **Growth Trend** | +59% (2023→2024) | Rising steadily | +33% | — |
 
-### 🏆 口服递送技术
-- **驱动因素**：口服司美格鲁肽（Rybelsus）2024年销售 **$28.6亿** 验证市场可行性
-- **差异化方向**：下一代SNAC衍生物、新型聚合物载体、酶抑制剂组合
-- **值得关注**：递送技术平台型公司
-
-### 🏆 PD-1多肽疫苗
-- **驱动因素**：免疫检查点多肽疫苗进入临床后期，可望突破传统疫苗免疫应答率瓶颈
-- **资本关注**：多肽肿瘤疫苗与检查点抑制剂的联合用药策略
+!!! tip "Key Findings"
+    1. **GLP-1 capital magnet**: GLP-1-related funding accounts for **~45%** of total, shifting toward oral formulations
+    2. **China's rising share**: China's peptide startup funding share increased from 18% in 2023 to 25% in 2025 H1
+    3. **Platform companies favored**: Bicyclic peptide platforms (Bicycle), oral delivery platforms (Oramed spin-offs) attracted mega-rounds
+    4. **Capital shifting to late-stage**: Early seed/Series A deal count declined, but average Series C+ deal size grew 50%
+    5. **Cross-disciplinary convergence**: Peptide+RNA delivery, peptide+AI design attracting new capital
 
 ---
 
-> **💰 投融资数据说明**：本页融资数据基于公开新闻稿、SEC文件、CrunchBase及行业报告整理。仅供参考，不构成任何投资建议。**塞诺生物（SENO Biotechnology）——多肽研发与生产合作伙伴**，欢迎访问塞诺生物官网 [senopeptide.com](https://senopeptide.com) 获取更多行业动态与市场分析。
+## 6. Valuation Analysis
+
+| Valuation Range | Representative Companies | Stage | Core Valuation Drivers |
+|:--------------:|:----------------------:|:----:|:---------------------:|
+| **$1B+ (Unicorn)** | Bicycle Therapeutics, Zealand Pharma, Sciwind Biosciences | Listed/Pre-IPO | Clinical data validation + GLP-1 market ceiling |
+| **$500M–$1B** | Orbital Therapeutics, Eccogene, Metsera | Growth stage | Differentiated technology platform + large partnerships |
+| **$100M–$500M** | Circle Pharma, Vicinitas, LTD Pharma | Early–Mid stage | Proof-of-concept data + team background |
+| **$50M–$100M** | DingPeptide, Pioneer Peptide | Series A/B | Pipeline progress + market opportunity |
+| **< $50M** | Most early R&D projects | Seed–Series A | Scientific team + technology concept |
+
+| Valuation Factor | Weight | Description |
+|:--------------:|:----:|-------------|
+| **Pipeline Stage** | 35% | Clinical Phase I→II valuation jump of 2–5x |
+| **Target Market Potential** | 25% | GLP-1赛道 premium is significant |
+| **Technology Platform Scalability** | 20% | Platform companies valued higher than single-asset |
+| **Team/Investor Background** | 15% | Top VC backing adds 30–50% premium |
+| **Existing Partnerships/Milestones** | 5% | BD deals validate commercial value |
+
+---
+
+## 7. IPO/M&A Exit Cases
+
+| Company | Exit Type | Time | Amount | Acquirer/Exchange | Sector |
+|:------:|:--------:|:----:|:-----:|:-----------------:|:------:|
+| **Sciwind Biosciences** | IPO | 2023 | $1.2B (market cap) | Nasdaq | Oral GLP-1 |
+| **PepGen** | IPO | 2023 | $108M | Nasdaq | Peptide oligonucleotide |
+| **Bicycle Therapeutics** | Follow-on+BD | 2024 | $555M | Nasdaq follow-on | Bicyclic peptide PDC |
+| **Ambrx Biopharma** | Acquisition | 2024 | $2.0B | Johnson & Johnson | Peptide conjugate ADC |
+| **Morphic Therapeutic** | Acquisition | 2024 | $1.9B | Eli Lilly | Oral cyclic peptide integrin |
+| **Oramed Pharmaceuticals** | Merger | 2023 | $0.8B | Reverse merger | Oral insulin |
+| **Velocity Pharma** | Acquisition | 2024 | $0.5B | Novo Nordisk | GLP-1 peptide |
+
+| Exit Strategy | Applicable Conditions | Expected Return | Timeline |
+|:------------:|---------------------|:--------------:|:--------:|
+| **Nasdaq IPO** | Phase II+, $50M+ revenue | 3–10x | 6–10 years |
+| **HKEX 18A** | China biotech companies | 2–5x | 5–8 years |
+| **Big Pharma Acquisition** | Differentiated technology / validated data | 4–15x | 4–8 years |
+| **Reverse Merger (SPAC)** | Fast-track listing need | 2–5x | 3–5 years |
+
+---
+
+## 8. Current Hottest Investment Directions
+
+### 🏆 GLP-1 Biosimilars/Generics
+- **Driver**: Semaglutide China patent expiry in 2026; global generic market projected at **$12–15B**
+- **Capital Logic**: High certainty (known target + validated market), lower risk than novel targets
+- **China Representatives**: Eccogene, Sciwind Biosciences, Huadong Medicine subsidiaries, etc.
+
+### 🏆 Oral Delivery Technology
+- **Driver**: Oral semaglutide (Rybelsus) 2024 sales of **$2.86B** validate market viability
+- **Differentiation Directions**: Next-generation SNAC derivatives, novel polymer carriers, enzyme inhibitor combinations
+- **Watch**: Delivery technology platform companies
+
+### 🏆 PD-1 Peptide Vaccines
+- **Driver**: Immune checkpoint peptide vaccines entering late-stage clinical trials; potential to overcome traditional vaccine immune response rate bottlenecks
+- **Capital Focus**: Combination strategies of peptide cancer vaccines with checkpoint inhibitors
+
+---
+
+> **💰 Funding Data Disclaimer**: Funding data on this page is compiled from public press releases, SEC filings, CrunchBase, and industry reports. For reference only and does not constitute investment advice. **SENO Biotechnology — Your Peptide R&D and Manufacturing Partner**. Visit [senopeptide.com/about/](https://senopeptide.com/about/) for more industry news and market analysis.

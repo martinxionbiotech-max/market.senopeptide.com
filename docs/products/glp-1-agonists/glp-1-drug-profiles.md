@@ -1,171 +1,171 @@
-# 💉 GLP-1受体激动剂药物档案
+# 💉 GLP-1 Receptor Agonist Drug Profiles
 
-> GLP-1受体激动剂（GLP-1 RAs）是当代多肽药物领域的绝对核心。本章对全球已上市的**五大代表性GLP-1药物**进行全方位档案化记录，涵盖结构、临床数据、市场表现与后续竞争的完整信息。
+> GLP-1 receptor agonists (GLP-1 RAs) represent the absolute core of the contemporary peptide drug landscape. This chapter provides comprehensive profiles of the **five major marketed GLP-1 drugs**, covering structure, clinical data, market performance, and competitive dynamics.
 
 ---
 
-## 1. 司美格鲁肽 — Semaglutide
+## 1. Semaglutide
 
-### 基础信息
+### Basic Information
 
-| 属性 | 详情 |
-|------|------|
-| **结构类别** | 31个氨基酸GLP-1类似物，C18脂肪酸侧链（Aib8, Arg34） |
-| **CAS号** | 910463-68-2 |
-| **分子式** | C₁₈₇H₂₉₁N₄₅O₅₉ |
-| **分子量** | 4113.58 g/mol |
-| **商品名** | Ozempic（注射降糖 0.5/1.0mg）、Wegovy（注射减肥 2.4mg）、Rybelsus（口服 3/7/14mg） |
-| **原研企业** | 诺和诺德（Novo Nordisk） |
-| **作用机制** | GLP-1受体激动剂→促进胰岛素分泌→抑制胰高血糖素→延缓胃排空→抑制食欲 |
+| Attribute | Details |
+|-----------|---------|
+| **Structural Class** | 31-amino acid GLP-1 analog, C18 fatty acid side chain (Aib8, Arg34) |
+| **CAS Number** | 910463-68-2 |
+| **Molecular Formula** | C₁₈₇H₂₉₁N₄₅O₅₉ |
+| **Molecular Weight** | 4113.58 g/mol |
+| **Brand Names** | Ozempic (injectable glucose control 0.5/1.0 mg), Wegovy (injectable weight loss 2.4 mg), Rybelsus (oral 3/7/14 mg) |
+| **Originator** | Novo Nordisk |
+| **Mechanism of Action** | GLP-1 receptor agonist → promotes insulin secretion → suppresses glucagon → delays gastric emptying → reduces appetite |
 
-### 适应症与批准状态
+### Indications & Approval Status
 
-| 适应症 | 批准地区 | 批准年份 | 备注 |
-|--------|----------|----------|------|
-| 2型糖尿病（Ozempic） | 美国、欧盟、中国 | 2017-2021 | 全球首个1周1次GLP-1RA |
-| 肥胖/超重（Wegovy） | 美国、欧盟、中国 | 2021-2024 | 2023年中国上市 |
-| 2型糖尿病（Rybelsus口服） | 美国、欧盟、中国 | 2019-2024 | 首个口服GLP-1药物 |
-| 心血管获益（CVD） | 美国、欧盟 | 2024 | SELECT研究证实MACE风险降低20% |
-| 心力衰竭（HFpEF） | 美国 | 2025 | STEP-HFpEF阳性结果 |
-| MASH（代谢相关脂肪性肝炎） | 临床III期 | — | ESSENCE研究进行中 |
-| CKD（慢性肾病） | 临床III期 | — | FLOW研究已提前终止（阳性） |
+| Indication | Approved Regions | Approval Year | Notes |
+|------------|-----------------|:-------------:|-------|
+| Type 2 Diabetes (Ozempic) | US, EU, China | 2017–2021 | First once-weekly GLP-1 RA globally |
+| Obesity/Overweight (Wegovy) | US, EU, China | 2021–2024 | Launched in China 2023 |
+| Type 2 Diabetes (Rybelsus oral) | US, EU, China | 2019–2024 | First oral GLP-1 drug |
+| Cardiovascular Benefit (CVD) | US, EU | 2024 | SELECT study confirmed 20% MACE risk reduction |
+| Heart Failure (HFpEF) | US | 2025 | STEP-HFpEF positive results |
+| MASH (Metabolic Steatohepatitis) | Phase III | — | ESSENCE study ongoing |
+| CKD (Chronic Kidney Disease) | Phase III | — | FLOW study terminated early (positive) |
 
-### 销售数据
+### Sales Data
 
-| 年份 | Ozempic（$B） | Wegovy（$B） | Rybelsus（$B） | 合计（$B） | 同比增速 |
-|------|--------------|-------------|---------------|-----------|----------|
+| Year | Ozempic ($B) | Wegovy ($B) | Rybelsus ($B) | Total ($B) | YoY Growth |
+|:----:|:-----------:|:-----------:|:-------------:|:----------:|:----------:|
 | 2020 | 5.2 | — | 0.3 | 5.5 | — |
 | 2021 | 7.6 | 0.8 | 0.6 | 9.0 | +64% |
 | 2022 | 10.9 | 2.3 | 1.2 | 14.4 | +60% |
 | 2023 | 14.2 | 4.5 | 1.9 | 20.6 | +43% |
 | 2024 | 16.8 | 6.8 | 2.8 | 26.4 | +28% |
 
-### 专利与仿制药竞争
+### Patent & Generic Competition
 
-| 地区 | 核心专利到期 | 仿制药/生物类似药动态 |
-|------|-------------|---------------------|
-| 中国 | **2026年**（化合物专利） | 诺泰生物、圣诺生物、翰宇药业已提交注册申请 |
-| 美国 | 2031-2032年（美国专利延长） | 多家仿制药已在ANDA阶段 |
-| 欧盟 | 2026-2030年（分专利到期） | 2025年起已有仿制药提交EMA申请 |
+| Region | Core Patent Expiry | Generics / Biosimilars Activity |
+|--------|:-----------------:|-------------------------------|
+| China | **2026** (compound patent) | Nuotai Bio, Shengnuo Bio, Hybio Pharmaceutical have filed registration applications |
+| US | 2031–2032 (US patent extension) | Multiple generics in ANDA stage |
+| EU | 2026–2030 (staggered patent expiry) | Generics began filing EMA applications from 2025 |
 
 ---
 
-## 2. 替尔泊肽 — Tirzepatide
+## 2. Tirzepatide
 
-### 基础信息
+### Basic Information
 
-| 属性 | 详情 |
-|------|------|
-| **结构类别** | 39个氨基酸，GIP/GLP-1双受体激动剂（GIPR/GLP-1R双重激动） |
-| **CAS号** | 2023788-19-2 |
-| **分子量** | 4814.52 g/mol |
-| **商品名** | Mounjaro（降糖）、Zepbound（减肥） |
-| **原研企业** | 礼来（Eli Lilly） |
-| **作用机制** | 同时激活GIP和GLP-1受体→协同促进胰岛素分泌→更强抑制食欲→显著减重 |
+| Attribute | Details |
+|-----------|---------|
+| **Structural Class** | 39-amino acid GIP/GLP-1 dual receptor agonist (GIPR/GLP-1R dual activation) |
+| **CAS Number** | 2023788-19-2 |
+| **Molecular Weight** | 4814.52 g/mol |
+| **Brand Names** | Mounjaro (glucose control), Zepbound (weight loss) |
+| **Originator** | Eli Lilly |
+| **Mechanism of Action** | Simultaneously activates GIP and GLP-1 receptors → synergistic insulin secretion → stronger appetite suppression → significant weight loss |
 
-### 适应症与批准状态
+### Indications & Approval Status
 
-| 适应症 | 批准地区 | 批准年份 | 备注 |
-|--------|----------|----------|------|
-| 2型糖尿病 | 美国、欧盟、中国 | 2022-2024 | SURPASS系列研究 |
-| 肥胖/超重 | 美国、欧盟、中国 | 2023-2024 | SURMOUNT系列研究 |
-| MASH | 临床III期 | — | SYNERGY-NASH研究 |
-| 心力衰竭 | 临床III期 | — | SUMMIT研究 |
-| 睡眠呼吸暂停 | 2024年批准 | — | SURMOUNT-OSA研究 |
+| Indication | Approved Regions | Approval Year | Notes |
+|------------|-----------------|:-------------:|-------|
+| Type 2 Diabetes | US, EU, China | 2022–2024 | SURPASS trial series |
+| Obesity/Overweight | US, EU, China | 2023–2024 | SURMOUNT trial series |
+| MASH | Phase III | — | SYNERGY-NASH study |
+| Heart Failure | Phase III | — | SUMMIT study |
+| Sleep Apnea | 2024 Approved | — | SURMOUNT-OSA study |
 
-### 销售数据
+### Sales Data
 
-| 年份 | Mounjaro/Zepbound（$B） | 同比增速 |
-|------|------------------------|----------|
+| Year | Mounjaro/Zepbound ($B) | YoY Growth |
+|:----:|:----------------------:|:----------:|
 | 2022 | 0.5 | — |
 | 2023 | 5.2 | +940% |
 | 2024 | 11.5 | +121% |
 
-### 专利与竞争
+### Patent & Competition
 
-| 地区 | 核心专利到期 | 竞争动态 |
-|------|-------------|----------|
-| 全球 | 约2036-2039年 | 专利保护期较长，中国GLP-1双靶点新药（HRS9531等）积极追赶 |
+| Region | Core Patent Expiry | Competitive Dynamics |
+|--------|:-----------------:|---------------------|
+| Global | ~2036–2039 | Long patent life; Chinese dual-target GLP-1 drugs (HRS9531, etc.) actively catching up |
 
 ---
 
-## 3. 利拉鲁肽 — Liraglutide
+## 3. Liraglutide
 
-### 基础信息
+### Basic Information
 
-| 属性 | 详情 |
-|------|------|
-| **结构类别** | 31个氨基酸GLP-1类似物，C16脂肪酸侧链 |
-| **CAS号** | 204656-20-2 |
-| **商品名** | Victoza（降糖）、Saxenda（减肥） |
-| **原研企业** | 诺和诺德 |
+| Attribute | Details |
+|-----------|---------|
+| **Structural Class** | 31-amino acid GLP-1 analog, C16 fatty acid side chain |
+| **CAS Number** | 204656-20-2 |
+| **Brand Names** | Victoza (glucose control), Saxenda (weight loss) |
+| **Originator** | Novo Nordisk |
 
-| 年份 | Victoza+Saxenda（$B） |
-|------|---------------------|
+| Year | Victoza + Saxenda ($B) |
+|:----:|:----------------------:|
 | 2020 | 3.6 |
 | 2022 | 2.8 |
-| 2024 | 1.8（受司美格鲁肽替代效应下降） |
+| 2024 | 1.8 (declining due to semaglutide substitution effect) |
 
 ---
 
-## 4. 度拉糖肽 — Dulaglutide
+## 4. Dulaglutide
 
-### 基础信息
+### Basic Information
 
-| 属性 | 详情 |
-|------|------|
-| **结构类别** | GLP-1类似物-Fc融合蛋白（非纯多肽） |
-| **CAS号** | 923950-08-7 |
-| **商品名** | Trulicity |
-| **原研企业** | 礼来（Eli Lilly） |
+| Attribute | Details |
+|-----------|---------|
+| **Structural Class** | GLP-1 analog-Fc fusion protein (not a pure peptide) |
+| **CAS Number** | 923950-08-7 |
+| **Brand Name** | Trulicity |
+| **Originator** | Eli Lilly |
 
-| 年份 | Trulicity（$B） |
-|------|---------------|
+| Year | Trulicity ($B) |
+|:----:|:--------------:|
 | 2022 | 7.4 |
-| 2024 | 5.5（受替尔泊肽替代效应下降） |
+| 2024 | 5.5 (declining due to tirzepatide substitution effect) |
 
 ---
 
-## 5. 艾塞那肽 — Exenatide
+## 5. Exenatide
 
-### 基础信息
+### Basic Information
 
-| 属性 | 详情 |
-|------|------|
-| **结构类别** | 39个氨基酸，天然Exendin-4合成版本 |
-| **CAS号** | 141758-74-9 |
-| **商品名** | Byetta（每日2次）、Bydureon（每周1次） |
-| **原研企业** | 阿斯利康（原Amylin/BMS） |
+| Attribute | Details |
+|-----------|---------|
+| **Structural Class** | 39 amino acids, synthetic version of natural Exendin-4 |
+| **CAS Number** | 141758-74-9 |
+| **Brand Names** | Byetta (twice daily), Bydureon (once weekly) |
+| **Originator** | AstraZeneca (originally Amylin/BMS) |
 
-| 年份 | Byetta+Bydureon（$B） |
-|------|---------------------|
+| Year | Byetta + Bydureon ($B) |
+|:----:|:----------------------:|
 | 2020 | 0.5 |
 | 2024 | <0.2 |
 
 ---
 
-## 6. GLP-1药物横向对比
+## 6. GLP-1 Drug Comparative Analysis
 
-| 药物 | 分子大小 | 半衰期 | 给药频率 | HbA1c下降 | 减重效果 | 2024销售额（$B） |
-|------|---------|--------|----------|-----------|---------|----------------|
-| 司美格鲁肽 | 31aa | 7天 | QW/PO QD | 1.5-2.0% | 12-15% | 26.4 |
-| 替尔泊肽 | 39aa | 5天 | QW | 2.0-2.5% | 15-22% | 11.5 |
-| 利拉鲁肽 | 31aa | 13h | QD | 1.0-1.5% | 5-8% | 1.8 |
-| 度拉糖肽 | Fc融合 | 5天 | QW | 1.2-1.8% | 3-5% | 5.5 |
-| 艾塞那肽 | 39aa | 2.4h | BID/QW | 0.8-1.5% | 3-5% | <0.2 |
-
----
-
-## 7. 生物类似药与下一代GLP-1管线
-
-| 候选药物 | 企业 | 靶点 | 阶段 | 差异化 |
-|----------|------|------|------|--------|
-| Retatrutide | 礼来 | GLP-1/GIP/Glucagon | Ph3 | 三靶点激动，减重达24% |
-| Orforglipron | 礼来 | GLP-1RA（口服非肽小分子） | Ph3 | 口服小分子，日服1次 |
-| Survodutide | Boehringer/Zydus | GLP-1/Glucagon | Ph3 | MASH适应症领先 |
-| Mazdutide | 信达生物 | GLP-1/Glucagon | Ph3（中国） | 中国进度最快双靶点 |
-| Ecnoglutide | 先为达生物 | GLP-1RA（长效） | Ph3 | 3期数据显示优异疗效 |
+| Drug | Molecular Size | Half-Life | Dosing Frequency | HbA1c Reduction | Weight Loss | 2024 Sales ($B) |
+|------|:-------------:|:---------:|:----------------:|:---------------:|:----------:|:---------------:|
+| Semaglutide | 31aa | 7 days | QW / PO QD | 1.5–2.0% | 12–15% | 26.4 |
+| Tirzepatide | 39aa | 5 days | QW | 2.0–2.5% | 15–22% | 11.5 |
+| Liraglutide | 31aa | 13h | QD | 1.0–1.5% | 5–8% | 1.8 |
+| Dulaglutide | Fc fusion | 5 days | QW | 1.2–1.8% | 3–5% | 5.5 |
+| Exenatide | 39aa | 2.4h | BID / QW | 0.8–1.5% | 3–5% | <0.2 |
 
 ---
 
-> **数据来源**：诺和诺德/礼来/阿斯利康年报、FDA/EMA/NMPA批准信息、ClinicalTrials.gov、EvaluatePharma。如需查询GLP-1 API的供应链图谱、CDMO产能分配或仿制药注册进度，欢迎访问 [塞诺生物 SENO Biotechnology](https://senopeptide.com) 获取GLP-1专题深度报告与定制化市场情报。.
+## 7. Biosimilars & Next-Generation GLP-1 Pipeline
+
+| Candidate | Company | Target | Phase | Differentiation |
+|-----------|---------|:------:|:----:|----------------|
+| Retatrutide | Eli Lilly | GLP-1/GIP/Glucagon | Ph3 | Triple agonist, up to 24% weight loss |
+| Orforglipron | Eli Lilly | GLP-1 RA (oral non-peptide small molecule) | Ph3 | Oral small molecule, once daily |
+| Survodutide | Boehringer/Zydus | GLP-1/Glucagon | Ph3 | Leading in MASH indication |
+| Mazdutide | Innovent Biologics | GLP-1/Glucagon | Ph3 (China) | Fastest dual-target in China |
+| Ecnoglutide | Sciwind Biosciences | GLP-1 RA (long-acting) | Ph3 | Phase 3 data showing excellent efficacy |
+
+---
+
+> **Data Sources**: Novo Nordisk/Eli Lilly/AstraZeneca annual reports, FDA/EMA/NMPA approval information, ClinicalTrials.gov, EvaluatePharma. For GLP-1 API supply chain mapping, CDMO capacity allocation, or generic drug registration progress updates, visit [SENO Biotechnology](https://senopeptide.com/services/) for specialized GLP-1 deep-dive reports and customized market intelligence.

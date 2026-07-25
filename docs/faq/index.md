@@ -1,6 +1,6 @@
-# ❓ 多肽行业常见问题 (FAQ)
+# ❓ Peptide Industry — Frequently Asked Questions (FAQ)
 
-> 关于多肽（肽类）行业市场规模、GLP-1药物、CDMO服务、法规质量、定价与未来趋势的常见问答。
+> Frequently asked questions about the peptide industry — market size, GLP-1 drugs, CDMO services, regulatory & quality, pricing, and future trends.
 
 ---
 
@@ -12,145 +12,145 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "全球多肽市场规模有多大？主要增长驱动力是什么？",
+      "name": "What is the global peptide market size and what are the key growth drivers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "2024年全球多肽市场规模约450亿美元（含治疗性药物、化妆品肽和食品肽），2019-2024年CAGR为8.5%。核心增长驱动力为：GLP-1类药物爆发式增长（占多肽市场55%）、口服递送技术成熟、CDMO产能释放和慢性病治疗需求增加。中国多肽原料药市场规模约128亿元人民币，全球占比约35-40%。"
+        "text": "The global peptide market was approximately $45 billion in 2024 (including therapeutic drugs, cosmetic peptides, and food peptides), with a 2019–2024 CAGR of 8.5%. Core growth drivers include: explosive growth of GLP-1 drugs (55% of peptide market), maturation of oral delivery technologies, CDMO capacity release, and increasing chronic disease treatment demand. China's peptide API market is approximately ¥12.8 billion, representing about 35–40% of global share."
       }
     },
     {
       "@type": "Question",
-      "name": "GLP-1类药物为什么这么火爆？市场规模如何？",
+      "name": "Why are GLP-1 drugs so popular and what is their market size?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "GLP-1受体激动剂起初用于2型糖尿病治疗，后因显著的减重效果而市场爆发。司美格鲁肽（诺和诺德）2024年全球销售额约212亿美元，替尔泊肽（礼来）约115亿美元，合计占全部多肽市场的55%。适应症正从糖尿病/肥胖向心血管疾病、NASH、慢性肾病、阿尔茨海默症等扩展，市场规模有望在2029年突破800亿美元。"
+        "text": "GLP-1 receptor agonists were initially developed for type 2 diabetes treatment, then exploded in the market due to significant weight loss effects. Semaglutide (Novo Nordisk) had global sales of approximately $21.2 billion in 2024, and Tirzepatide (Eli Lilly) approximately $11.5 billion, together accounting for 55% of the total peptide market. Indications are expanding from diabetes/obesity to cardiovascular disease, NASH, chronic kidney disease, Alzheimer's disease, etc., with the market expected to surpass $80 billion by 2029."
       }
     },
     {
       "@type": "Question",
-      "name": "多肽CDMO的服务内容是什么？如何选择CDMO合作伙伴？",
+      "name": "What services do peptide CDMOs provide and how do you select a CDMO partner?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "多肽CDMO提供从工艺开发→GMP生产→纯化→冻干→质量分析到申报支持的端到端服务。选择CDMO需评估以下关键维度：合成技术能力（SPPS/LPPS/酶促）、大规模量产能力（反应釜容量/年产能）、质量认证（NMPA/FDA/EU GMP）、法规支持能力、知识产权保护机制、交付周期与成本结构。建议进行现场审计并索取质量标准文件。"
+        "text": "Peptide CDMOs provide end-to-end services from process development → GMP production → purification → lyophilization → quality analysis → regulatory filing support. Selecting a CDMO requires evaluating: synthesis technology capabilities (SPPS/LPPS/enzymatic), large-scale production capacity (reactor volume/annual capacity), quality certifications (NMPA/FDA/EU GMP), regulatory support capabilities, IP protection mechanisms, delivery timelines, and cost structure. On-site auditing and requesting quality documentation is recommended."
       }
     },
     {
       "@type": "Question",
-      "name": "中国多肽行业主要的监管机构和要求有哪些？",
+      "name": "What are the main regulatory agencies and requirements for China's peptide industry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "中国多肽行业主要监管机构包括NMPA（国家药品监督管理局）、CDE（药品审评中心）和各地药监部门。核心要求：创新药需遵循《药品注册管理办法》申报IND/NDA；多肽仿制药要求一致性评价；化妆品肽需完成NMPA备案并提交安全评估报告；保健食品肽需注册/备案。2024年CDE发布《多肽药物质量控制技术指导原则（试行）》，强化了杂质分析和稳定性要求。"
+        "text": "The primary regulatory agencies include NMPA (National Medical Products Administration), CDE (Center for Drug Evaluation), and local drug regulatory authorities. Core requirements: innovative drugs must follow the Drug Registration Regulation for IND/NDA filing; peptide generics require consistency evaluation; cosmetic peptides require NMPA filing with safety assessment reports; health food peptides require registration/filing. In 2024, CDE issued the 'Technical Guidelines for Quality Control of Peptide Drugs (Trial)', strengthening impurity analysis and stability requirements."
       }
     },
     {
       "@type": "Question",
-      "name": "多肽原料药（API）的质量标准主要包括哪些方面？",
+      "name": "What are the main quality standards for peptide active pharmaceutical ingredients (APIs)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "多肽API质量标准主要包括：纯度（通常≥98.0%）、各单个杂质限度（一般≤1.0%）、总杂质限度（一般≤3.0%）、残留溶剂（ICH Q3C）、EPC/DPA杂质控制、氨基酸组成分析、含量测定、水分、微生物限度、细菌内毒素等。EPA/DPA杂质的控制是近年监管重点，NMPA参考ICH Q3A/B提升了相关要求。中国药典2025年版（ChP 2025）进一步细化多肽通则标准。"
+        "text": "Peptide API quality standards primarily include: purity (typically ≥98.0%), individual impurity limits (generally ≤1.0%), total impurity limits (generally ≤3.0%), residual solvents (ICH Q3C), EPC/DPA impurity control, amino acid composition analysis, content determination, moisture, microbial limits, bacterial endotoxins, etc. EPC/DPA impurity control has become a recent regulatory focus. The Chinese Pharmacopoeia 2025 edition (ChP 2025) further refines general peptide standards."
       }
     },
     {
       "@type": "Question",
-      "name": "多肽药物的定价机制是怎样的？未来趋势如何？",
+      "name": "How is peptide drug pricing determined and what are the future trends?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "多肽药物的定价取决于分子复杂程度、合成难度、市场规模和竞争格局。创新肽药物的年治疗费用通常在1万-10万美元/年。仿制药/API的定价更多基于制造成本+合理利润。2024年GLP-1 API（非GMP级）市场价约$300-800/kg（视纯度和规模），GMP级更高。未来趋势：2026-2027年GLP-1仿制药上市将推动价格下降30-50%；口服多肽研发成本高但剂型差异化可维持定价溢价。"
+        "text": "Peptide drug pricing depends on molecular complexity, synthesis difficulty, market size, and competitive landscape. Annual treatment costs for innovative peptide drugs typically range from $10,000–$100,000/year. Generic/API pricing is more based on manufacturing cost plus reasonable margin. In 2024, GLP-1 API (non-GMP grade) market price was approximately $300–800/kg (depending on purity and scale), with GMP grade being higher. Future trends: 2026–2027 GLP-1 generic drug launches will drive prices down 30–50%; oral peptide R&D costs are high but formulation differentiation can maintain pricing premium."
       }
     },
     {
       "@type": "Question",
-      "name": "多肽行业未来5年的核心发展趋势是什么？",
+      "name": "What are the core development trends for the peptide industry in the next 5 years?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "核心趋势包括：（1）GLP-1多靶点药物（GLP-1/GIP/GCG三重激动剂）进入临床后期；（2）口服递送技术持续突破，更多口服多肽药物上市；（3）中国CDMO全球份额从32%向40%+增长，产能扩建加速；（4）绿色合成技术工业化（水相SPPS、连续流、酶促）；（5）环肽和PDC药物管线快速增长；（6）AI辅助多肽设计从早期发现延伸至工艺开发；（7）GLP-1仿制药的价格竞争重塑市场格局。"
+        "text": "Core trends include: (1) GLP-1 multi-target drugs (GLP-1/GIP/GCG triple agonists) entering late-stage clinical trials; (2) Continued breakthroughs in oral delivery technology with more oral peptide drugs reaching market; (3) China CDMO global share growing from 32% to 40%+ with accelerated capacity expansion; (4) Industrialization of green synthesis technologies (aqueous SPPS, continuous flow, enzymatic); (5) Rapid growth of cyclic peptide and PDC drug pipelines; (6) AI-assisted peptide design extending from early discovery to process development; (7) Price competition from GLP-1 generics reshaping the market landscape."
       }
     },
     {
       "@type": "Question",
-      "name": "多肽合成中的杂质控制难点在哪里？",
+      "name": "What are the main challenges in controlling impurities during peptide synthesis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "多肽合成杂质控制的主要难点：（1）消旋化——偶联过程中C-端氨基酸的手性中心可能消旋；（2）缺失序列——不完全偶联产生缺失氨基酸的副产物；（3）插入序列（插入肽，EPC）——保护氨基酸多次偶联导致的重复序列；（4）β-消除产物——天冬酰胺/谷氨酰胺脱水生成环酰亚胺；（5）氧化杂质——甲硫氨酸、色氨酸、半胱氨酸易氧化；（6）聚集/二级结构诱导的偶联困难——长肽或难溶序列。现代质控依赖UPLC-MS/MS进行杂质谱解析，CDMO需具备专业的分析方法开发能力。"
+        "text": "The main challenges in peptide synthesis impurity control include: (1) Racemization — the chiral center of the C-terminal amino acid may racemize during coupling; (2) Deletion sequences — incomplete coupling produces byproducts with missing amino acids; (3) Insertion sequences (EPC) — repeated coupling of protected amino acids generating repeat sequences; (4) β-elimination products — dehydration of asparagine/glutamine forming cyclic imides; (5) Oxidation impurities — methionine, tryptophan, cysteine are prone to oxidation; (6) Aggregation/secondary structure-induced coupling difficulties — long peptides or poorly soluble sequences. Modern quality control relies on UPLC-MS/MS for impurity profiling, requiring CDMOs to have professional analytical method development capabilities."
       }
     },
     {
       "@type": "Question",
-      "name": "多肽药物与化学小分子药物的核心区别是什么？",
+      "name": "What are the core differences between peptide drugs and small-molecule chemical drugs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "多肽药物介于小分子（<500 Da）和生物制剂（>5000 Da）之间：分子量通常500-5000 Da，可填补二者之间的\"化学空间\"。主要区别包括：（1）靶向性——多肽可通过多个侧链与靶点蛋白形成界面级相互作用，亲和力和选择性优于小分子；（2）毒性——多肽通常降解为氨基酸，代谢安全风险低于小分子；（3）稳定性——多肽易被酶解，口服生物利用度低；（4）合成——多肽合成步骤多、收率低、成本高；（5）给药途径——多肽以注射为主，小分子以口服为主。"
+        "text": "Peptide drugs fall between small molecules (<500 Da) and biologics (>5000 Da): molecular weight typically 500–5000 Da, filling the 'chemical space' between them. Key differences include: (1) Targeting — peptides can form interface-level interactions with target proteins through multiple side chains, offering superior affinity and selectivity over small molecules; (2) Toxicity — peptides typically degrade into amino acids with lower metabolic safety risk than small molecules; (3) Stability — peptides are easily degraded by enzymes with low oral bioavailability; (4) Synthesis — peptide synthesis involves more steps, lower yields, and higher costs; (5) Route of administration — peptides are primarily injectable while small molecules are primarily oral."
       }
     },
     {
       "@type": "Question",
-      "name": "如何评估一家多肽CDMO的专业能力？",
+      "name": "How do you evaluate a peptide CDMO's professional capabilities?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "评估多肽CDMO的关键指标：（1）技术平台——SPPS+Fmoc是否成熟？是否有微波辅助、连续流等先进工艺？（2）产能规模——固相反应釜总容量、制备型HPLC数量、冻干能力；（3）质量体系——是否通过NMPA GMP？是否获得FDA DMF备案/EU GMP证书？（4）项目经验——成功申报的NDA/ANDA案例数量、服务过哪些客户、最长合成序列的记录；（5）团队能力——工艺开发科学家的经验和规模；（6）合规记录——FDA/NMPA检查历史、有无483或警告信；（7）性价比——成本结构是否透明、交付周期是否可靠。建议安排现场审计并与已有客户了解实际合作体验。"
+        "text": "Key metrics for evaluating a peptide CDMO: (1) Technology platform — Is SPPS+Fmoc mature? Does it have advanced processes like microwave-assisted synthesis or continuous flow? (2) Capacity scale — Total solid-phase reactor volume, number of preparative HPLC systems, lyophilization capacity; (3) Quality system — Has it passed NMPA GMP? Does it hold FDA DMF filings/EU GMP certificates? (4) Project experience — Number of successful NDA/ANDA filings, types of clients served, longest synthesis sequence record; (5) Team capability — Experience and scale of process development scientists; (6) Compliance record — FDA/NMPA inspection history, any 483s or warning letters; (7) Value for money — Is the cost structure transparent? Is delivery reliable? On-site auditing and reference calls with existing clients are recommended."
       }
     }
   ]
 }
 </script>
 
-## 📋 FAQ 索引
+## 📋 FAQ Index
 
-| # | 问题 | 跳转 |
-|:-|------|:----:|
-| 1 | [全球多肽市场规模有多大？主要增长驱动力是什么？](#faq-1) | → |
-| 2 | [GLP-1类药物为什么这么火爆？市场规模如何？](#faq-2) | → |
-| 3 | [多肽CDMO的服务内容是什么？如何选择CDMO合作伙伴？](#faq-3) | → |
-| 4 | [中国多肽行业主要的监管机构和要求有哪些？](#faq-4) | → |
-| 5 | [多肽原料药（API）的质量标准主要包括哪些方面？](#faq-5) | → |
-| 6 | [多肽药物的定价机制是怎样的？未来趋势如何？](#faq-6) | → |
-| 7 | [多肽行业未来5年的核心发展趋势是什么？](#faq-7) | → |
-| 8 | [多肽合成中的杂质控制难点在哪里？](#faq-8) | → |
-| 9 | [多肽药物与化学小分子药物的核心区别是什么？](#faq-9) | → |
-| 10 | [如何评估一家多肽CDMO的专业能力？](#faq-10) | → |
-
----
-
-### <a id="faq-1">1. 全球多肽市场规模有多大？主要增长驱动力是什么？</a>
-
-2024年全球多肽市场规模约 **450亿美元**（含治疗性药物、化妆品肽和食品肽），2019-2024年CAGR为 **8.5%**。核心增长驱动力为：GLP-1类药物爆发式增长（占多肽市场55%）、口服递送技术成熟、CDMO产能释放和慢性病治疗需求增加。中国多肽原料药市场规模约 **128亿元人民币**，全球占比约 **35-40%**。
-
-### <a id="faq-2">2. GLP-1类药物为什么这么火爆？市场规模如何？</a>
-
-GLP-1受体激动剂起初用于2型糖尿病治疗，后因显著的减重效果而市场爆发。司美格鲁肽（Novo Nordisk）2024年全球销售额约 **$212亿**，替尔泊肽（Eli Lilly）约 **$115亿**，合计占全部多肽市场的 **55%**。适应症正从糖尿病/肥胖向心血管疾病、NASH、慢性肾病、阿尔茨海默症等扩展，市场规模有望在2029年突破 **$800亿**。
-
-### <a id="faq-3">3. 多肽CDMO的服务内容是什么？如何选择CDMO合作伙伴？</a>
-
-多肽CDMO提供从 **工艺开发→GMP生产→纯化→冻干→质量分析→申报支持** 的端到端服务。选择CDMO需评估：合成技术能力、大规模量产能力、质量认证（NMPA/FDA/EU GMP）、法规支持能力、知识产权保护、交付周期与成本结构。
-
-### <a id="faq-4">4. 中国多肽行业主要的监管机构和要求有哪些？</a>
-
-主要监管机构包括 **NMPA、CDE** 和各地药监部门。核心要求：创新药需申报IND/NDA；多肽仿制药要求一致性评价；化妆品肽需NMPA备案并提交安全评估报告；保健食品肽需注册/备案。2024年CDE发布《多肽药物质量控制技术指导原则（试行）》。
-
-### <a id="faq-5">5. 多肽原料药（API）的质量标准主要包括哪些方面？</a>
-
-主要包括：纯度（≥98.0%）、单个杂质（一般≤1.0%）、总杂质（一般≤3.0%）、残留溶剂（ICH Q3C）、**EPC/DPA杂质控制**、氨基酸组成分析、含量测定、水分、微生物限度等。中国药典2025年版（ChP 2025）进一步细化了多肽通则标准。
-
-### <a id="faq-6">6. 多肽药物的定价机制是怎样的？未来趋势如何？</a>
-
-创新肽药物年治疗费用 **$1万–10万**。2024年GLP-1 API（非GMP级）市场价约 **$300–800/kg**。未来趋势：2026–2027年GLP-1仿制药将推动价格下降 **30–50%**；口服多肽因技术溢价维持较高定价。
-
-### <a id="faq-7">7. 多肽行业未来5年的核心发展趋势是什么？</a>
-
-（1）GLP-1多靶点药物进入临床后期；（2）口服递送技术突破；（3）中国CDMO全球份额增长至40%+；（4）绿色合成工业化；（5）环肽和PDC管线增长；（6）AI辅助多肽设计；（7）GLP-1仿制药价格竞争。
-
-### <a id="faq-8">8. 多肽合成中的杂质控制难点在哪里？</a>
-
-包括消旋化、缺失序列、插入序列（EPC）、β-消除产物、氧化杂质和聚集问题。现代质控依赖 **UPLC-MS/MS** 进行杂质谱解析，CDMO需具备专业的分析方法开发能力。
-
-### <a id="faq-9">9. 多肽药物与化学小分子药物的核心区别是什么？</a>
-
-多肽介于小分子（<500 Da）和生物制剂（>5000 Da）之间。主要区别：靶向性更强、代谢安全性更高、易被酶解（口服利用度低）、合成成本更高、以注射给药为主。
-
-### <a id="faq-10">10. 如何评估一家多肽CDMO的专业能力？</a>
-
-评估指标包括：技术平台（SPPS/LPPS/微波辅助）、产能规模（反应釜容量/纯化线）、质量体系（NMPA/FDA/EU GMP）、项目经验（成功申报案例数）、合规记录（FDA 483/警告信）、性价比与交付周期。建议 **现场审计**。
+| # | Question | Jump |
+|:-|---------|:----:|
+| 1 | [What is the global peptide market size and what are the key growth drivers?](#faq-1) | → |
+| 2 | [Why are GLP-1 drugs so popular and what is their market size?](#faq-2) | → |
+| 3 | [What services do peptide CDMOs provide and how do you select a CDMO partner?](#faq-3) | → |
+| 4 | [What are the main regulatory agencies and requirements for China's peptide industry?](#faq-4) | → |
+| 5 | [What are the main quality standards for peptide active pharmaceutical ingredients (APIs)?](#faq-5) | → |
+| 6 | [How is peptide drug pricing determined and what are the future trends?](#faq-6) | → |
+| 7 | [What are the core development trends for the peptide industry in the next 5 years?](#faq-7) | → |
+| 8 | [What are the main challenges in controlling impurities during peptide synthesis?](#faq-8) | → |
+| 9 | [What are the core differences between peptide drugs and small-molecule chemical drugs?](#faq-9) | → |
+| 10 | [How do you evaluate a peptide CDMO's professional capabilities?](#faq-10) | → |
 
 ---
 
-> **更多问题？** 如果您对多肽行业有其他疑问，欢迎联系 **塞诺生物（SENO Biotechnology）** 行业分析团队。我们提供多肽CDMO服务及行业咨询服务。—— [访问 senopeptide.com](https://senopeptide.com) 提交您的问题
+### <a id="faq-1">1. What is the global peptide market size and what are the key growth drivers?</a>
+
+The global peptide market was approximately **$45 billion** in 2024 (including therapeutic drugs, cosmetic peptides, and food peptides), with a 2019–2024 CAGR of **8.5%**. Core growth drivers include: explosive growth of GLP-1 drugs (55% of peptide market), maturation of oral delivery technologies, CDMO capacity release, and increasing chronic disease treatment demand. China's peptide API market is approximately **¥12.8 billion**, representing about **35–40%** of global share.
+
+### <a id="faq-2">2. Why are GLP-1 drugs so popular and what is their market size?</a>
+
+GLP-1 receptor agonists were initially developed for type 2 diabetes treatment, then exploded in the market due to significant weight loss effects. Semaglutide (Novo Nordisk) had global sales of approximately **$21.2B** in 2024, and Tirzepatide (Eli Lilly) approximately **$11.5B**, together accounting for **55%** of the total peptide market. Indications are expanding from diabetes/obesity to cardiovascular disease, NASH, chronic kidney disease, Alzheimer's disease, etc., with the market expected to surpass **$80B** by 2029.
+
+### <a id="faq-3">3. What services do peptide CDMOs provide and how do you select a CDMO partner?</a>
+
+Peptide CDMOs provide end-to-end services from **process development → GMP production → purification → lyophilization → quality analysis → regulatory filing support**. Selecting a CDMO requires evaluating: synthesis technology capabilities, large-scale production capacity, quality certifications (NMPA/FDA/EU GMP), regulatory support capabilities, IP protection, delivery timelines, and cost structure.
+
+### <a id="faq-4">4. What are the main regulatory agencies and requirements for China's peptide industry?</a>
+
+The primary regulatory agencies include **NMPA, CDE**, and local drug regulatory authorities. Core requirements: innovative drugs must file IND/NDA; peptide generics require consistency evaluation; cosmetic peptides require NMPA filing with safety assessment reports; health food peptides require registration/filing. In 2024, CDE issued the Technical Guidelines for Quality Control of Peptide Drugs (Trial).
+
+### <a id="faq-5">5. What are the main quality standards for peptide active pharmaceutical ingredients (APIs)?</a>
+
+Primarily includes: purity (≥98.0%), individual impurities (generally ≤1.0%), total impurities (generally ≤3.0%), residual solvents (ICH Q3C), **EPC/DPA impurity control**, amino acid composition analysis, content determination, moisture, microbial limits, etc. The Chinese Pharmacopoeia 2025 edition (ChP 2025) further refines general peptide standards.
+
+### <a id="faq-6">6. How is peptide drug pricing determined and what are the future trends?</a>
+
+Innovative peptide drug annual treatment costs **$10K–$100K**. In 2024, GLP-1 API (non-GMP grade) market price was approximately **$300–800/kg**. Future trends: 2026–2027 GLP-1 generics will drive prices down **30–50%**; oral peptides will maintain higher pricing due to technology premiums.
+
+### <a id="faq-7">7. What are the core development trends for the peptide industry in the next 5 years?</a>
+
+(1) GLP-1 multi-target drugs entering late-stage clinical trials; (2) Oral delivery technology breakthroughs; (3) China CDMO global share growing to 40%+; (4) Green synthesis industrialization; (5) Cyclic peptide and PDC pipeline growth; (6) AI-assisted peptide design; (7) GLP-1 generic price competition.
+
+### <a id="faq-8">8. What are the main challenges in controlling impurities during peptide synthesis?</a>
+
+Includes racemization, deletion sequences, insertion sequences (EPC), β-elimination products, oxidation impurities, and aggregation issues. Modern quality control relies on **UPLC-MS/MS** for impurity profiling, requiring CDMOs to have professional analytical method development capabilities.
+
+### <a id="faq-9">9. What are the core differences between peptide drugs and small-molecule chemical drugs?</a>
+
+Peptides fall between small molecules (<500 Da) and biologics (>5000 Da). Key differences: stronger targeting, higher metabolic safety, easily degraded by enzymes (low oral bioavailability), higher synthesis costs, primarily injectable administration.
+
+### <a id="faq-10">10. How do you evaluate a peptide CDMO's professional capabilities?</a>
+
+Evaluation metrics include: technology platform (SPPS/LPPS/microwave-assisted), capacity scale (reactor volume/purification lines), quality system (NMPA/FDA/EU GMP), project experience (number of successful filings), compliance record (FDA 483/warning letters), value for money, and delivery timelines. **On-site auditing** is recommended.
+
+---
+
+> **More questions?** If you have additional questions about the peptide industry, please contact the **SENO Biotechnology** industry analysis team. We provide peptide CDMO services and industry consulting. — Visit [senopeptide.com/faq/](https://senopeptide.com/faq/) to submit your question

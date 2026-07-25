@@ -1,127 +1,127 @@
-# 💊 口服多肽递送系统
+# 💊 Oral Peptide Delivery Systems
 
-> 口服多肽药物曾经是行业「圣杯级」难题。SNAC 递送技术的成功商业化（口服司美格鲁肽 Rybelsus®）证明了口服多肽临床与商业可行性，带动全球研发热潮。
-
----
-
-## 1. 口服多肽的核心挑战
-
-多肽的口服生物利用度极低，主要障碍包括：
-
-| 障碍因素 | 程度 | 机制说明 |
-|----------|------|----------|
-| **胃酸变性** | 🔴 严重 | 胃中 pH 1.5–3.5 使多肽结构变性失活 |
-| **酶解降解** | 🔴 严重 | 胃蛋白酶、胰蛋白酶、糜蛋白酶等快速水解肽键 |
-| **黏膜屏障** | 🟡 中等 | 肠上皮细胞紧密连接限制大分子透过（>500 Da） |
-| **首过效应** | 🟡 中等 | 经肝脏首过代谢后全身利用度再降 50–90% |
-| **黏液层阻碍** | 🟡 中等 | 肠黏液层捕捉并清除多肽分子 |
-
-!!! note "结果"
-    未经递送技术的裸多肽口服生物利用度通常 <**0.1%**，即使使用增强剂也多在 **0.5–2%** 范围。但商业上 **1% 利用度对高活性的 GLP-1 类药物已足够产生疗效**。
+> Oral peptide drugs were once the industry's "Holy Grail" challenge. The successful commercialization of SNAC delivery technology (oral semaglutide Rybelsus®) has proven the clinical and commercial viability of oral peptides, sparking a global R&D boom.
 
 ---
 
-## 2. 主要口服递送技术
+## 1. Core Challenges of Oral Peptide Delivery
 
-### 2.1 渗透增强剂
+The oral bioavailability of peptides is extremely low, with major barriers including:
 
-| 技术类型 | 代表分子 | 作用机制 | 临床应用 |
-|---------|---------|---------|---------|
-| **SNAC**（N-乙酰水杨酰基氨基己酸） | 诺和诺德 | 疏水离子配对 + 减少胃酶降解 + 增加跨细胞转运 | ✔ 口服司美格鲁肽（Rybelsus®，2020上市） |
-| **癸酸钠 / 癸酸酯** | Oramed（POD™技术） | 瞬时打开紧密连接 + 抑制蛋白酶 | ✔ 口服胰岛素（ORMD-0801，临床III期） |
-| **C8/C10 中链脂肪酸盐** | 胆碱癸酸酯 | 膜流动性调节 + 紧密连接调节 | ✔ 口服 GLP-1（多项临床） |
-| **CapMate™** | Chiasma | 渗透增强剂 + pH调控 | ✔ 口服奥曲肽（Mycapssa®，2020上市） |
+| Barrier Factor | Severity | Mechanism Description |
+|---------------|:--------:|----------------------|
+| **Gastric Acid Denaturation** | 🔴 Severe | Stomach pH 1.5–3.5 denatures and inactivates peptide structure |
+| **Enzymatic Degradation** | 🔴 Severe | Pepsin, trypsin, chymotrypsin rapidly hydrolyze peptide bonds |
+| **Mucosal Barrier** | 🟡 Moderate | Tight junctions between intestinal epithelial cells restrict macromolecule passage (>500 Da) |
+| **First-Pass Effect** | 🟡 Moderate | Hepatic first-pass metabolism further reduces systemic availability by 50–90% |
+| **Mucus Layer Obstruction** | 🟡 Moderate | Intestinal mucus layer traps and clears peptide molecules |
 
-**SNAC 递送机制详解：**
+!!! note "Outcome"
+    The oral bioavailability of naked peptides (without delivery technology) is typically **<0.1%**. Even with enhancers, it generally falls in the **0.5–2%** range. However, commercially, **1% bioavailability is already sufficient to produce therapeutic efficacy for highly potent GLP-1 class drugs**.
+
+---
+
+## 2. Major Oral Delivery Technologies
+
+### 2.1 Permeation Enhancers
+
+| Technology Type | Representative Molecule | Mechanism of Action | Clinical Application |
+|:---------------:|:----------------------:|---------------------|:--------------------:|
+| **SNAC** (Sodium N-[8-(2-hydroxybenzoyl)amino]caprylate) | Novo Nordisk | Hydrophobic ion pairing + reduced gastric enzyme degradation + increased transcellular transport | ✔ Oral semaglutide (Rybelsus®, launched 2020) |
+| **Sodium Caprate / Caprate Esters** | Oramed (POD™ Technology) | Transient tight junction opening + protease inhibition | ✔ Oral insulin (ORMD-0801, Phase III) |
+| **C8/C10 Medium-Chain Fatty Acid Salts** | Choline caprate | Membrane fluidity modulation + tight junction regulation | ✔ Oral GLP-1 (multiple clinical trials) |
+| **CapMate™** | Chiasma | Permeation enhancer + pH modulation | ✔ Oral octreotide (Mycapssa®, launched 2020) |
+
+**SNAC Delivery Mechanism Detailed:**
 
 ```
-口服 → SNAC 在胃内形成疏水离子对 + 局部 pH 升高 → 保护多肽
-  → 跨胃上皮细胞转运（增加脂溶性） → 进入体循环
-  → 避免肠内酶解 → 生物利用度 ~0.5–1%
+Oral → SNAC forms hydrophobic ion pairs in stomach + local pH elevation → protects peptide
+  → Trans-gastric epithelial transport (increased lipophilicity) → enters systemic circulation
+  → Avoids intestinal enzymatic degradation → bioavailability ~0.5–1%
 ```
 
-### 2.2 酶抑制剂
+### 2.2 Enzyme Inhibitors
 
-| 抑制剂 | 靶向酶类 | 适用多肽 | 开发阶段 |
-|--------|---------|---------|---------|
-| 抑肽酶 (Aprotinin) | 蛋白酶广谱抑制 | 胰岛素、GLP-1 | 临床研究 |
-| Camostat mesylate | 丝氨酸蛋白酶 | 多种 | 获批药物（胰酶抑制剂） |
-| 大豆胰蛋白酶抑制剂 (SBTI) | 胰蛋白酶 | 多种 | 食品/保健品用 |
+| Inhibitor | Targeted Enzymes | Applicable Peptides | Development Stage |
+|:---------:|:---------------:|:-------------------:|:-----------------:|
+| Aprotinin | Broad-spectrum protease inhibition | Insulin, GLP-1 | Clinical research |
+| Camostat mesylate | Serine proteases | Multiple | Approved drug (pancreatic enzyme inhibitor) |
+| Soybean trypsin inhibitor (SBTI) | Trypsin | Multiple | Food / supplement grade |
 
-### 2.3 纳米颗粒载体
+### 2.3 Nanoparticle Carriers
 
-| 载体类型 | 材料 | 载药机制 | 优势 | 代表企业/项目 |
-|---------|------|---------|------|-------------|
-| 脂质纳米粒 (LNP) | 磷脂 + 胆固醇 | 包封于脂质双分子层 | 保护 + 缓释 | Acuitas |
-| 聚合物纳米粒 | PLGA / PEG-PLGA | 包封于聚合物基质 | 控释 + 长循环 | Novo Nordisk |
-| 壳聚糖纳米粒 | 壳聚糖 | 正电荷黏附 + 包封 | 黏膜粘附性好 | 学术/CMC |
-| 胶束载体 | 两亲性嵌段共聚物 | 疏水核心载药 | 粒径小（<100nm） | 多家Biotech |
+| Carrier Type | Material | Drug Loading Mechanism | Advantages | Representative Company/Project |
+|-------------|:--------:|:---------------------:|:----------:|:----------------------------:|
+| Lipid Nanoparticles (LNP) | Phospholipid + Cholesterol | Encapsulation in lipid bilayer | Protection + sustained release | Acuitas |
+| Polymer Nanoparticles | PLGA / PEG-PLGA | Encapsulation in polymer matrix | Controlled release + long circulation | Novo Nordisk |
+| Chitosan Nanoparticles | Chitosan | Positive charge adhesion + encapsulation | Good mucoadhesion | Academic / CMC |
+| Micelle Carriers | Amphiphilic block copolymers | Hydrophobic core drug loading | Small size (<100 nm) | Multiple Biotechs |
 
-### 2.4 肠溶包衣
+### 2.4 Enteric Coating
 
-**肠溶包衣** 保护多肽不受胃酸/胃蛋白酶降解，在肠道特定 pH 释放：
+**Enteric coatings** protect peptides from gastric acid/pepsin degradation, releasing them at specific intestinal pH:
 
-| 包衣材料 | 释放pH | 适用递送部位 | 商业案例 |
-|---------|-------|------------|---------|
-| Eudragit L100 | ≥6.0 | 十二指肠/空肠 | Mycapssa® |
-| Eudragit S100 | ≥7.0 | 回肠/结肠 | 临床研究 |
-| 醋酸琥珀羟丙甲纤维素（HPMCAS） | ≥5.5 | 十二指肠 | 多项 |
-
----
-
-## 3. 关键企业及产品
-
-| 企业 | 核心平台 | 主要管线 | 最高临床阶段 | 评价 |
-|------|---------|---------|------------|------|
-| **Novo Nordisk** | SNAC 递送 | 口服司美格鲁肽（Rybelsus®） | ✅ 已上市（2019 FDA） | 行业标杆 |
-| **Oramed Pharma** | POD™（辛酸+酶抑制） | 口服胰岛素 ORMD-0801 | III 期完成（2023） | 争议较大，需额外临床 |
-| **Chiasma** | TPE（辛酸衍生物+pH） | 口服奥曲肽 Mycapssa® | ✅ 已上市（2020 FDA） | 肢端肥大症 |
-| **Entera Bio** | NAC（N-乙酰半胱氨酸） | 口服 PTH（1-34） | II 期 | 骨质疏松 |
-| **Allergan/Aptalis** | MMX™ 促释放系统 | 口服结肠递送 | 临床应用 | 复方剂型 |
+| Coating Material | Release pH | Suitable Delivery Site | Commercial Case |
+|:----------------:|:----------:|:---------------------:|:---------------:|
+| Eudragit L100 | ≥6.0 | Duodenum / Jejunum | Mycapssa® |
+| Eudragit S100 | ≥7.0 | Ileum / Colon | Clinical studies |
+| HPMC-AS | ≥5.5 | Duodenum | Multiple |
 
 ---
 
-## 4. 临床数据对比：口服多肽生物利用度
+## 3. Key Companies & Products
 
-| 药物/候选物 | 递送技术 | 口服生物利用度 | 等效注射剂量比 | 临床状态 |
-|------------|---------|:-------------:|:-------------:|---------|
-| Rybelsus®（司美格鲁肽口服 14 mg） | SNAC | **~0.8–1.0%** | 1:50（14 mg vs 0.5 mg 注射） | ✅ 已上市 |
-| Mycapssa®（奥曲肽口服 20 mg） | TPE | **~0.5%** | 1:20 | ✅ 已上市 |
-| ORMD-0801（胰岛素口服） | POD™ | **~0.5–1.5%** | 1:30 | III 期完成 |
-| OG2023（GLP-1口服） | 脂质体 | **~1.2%** | 1:40 | I 期 |
-| 新型口服 PTH(1-34) | NAC | **~1.5–2.0%** | 1:25 | II 期 |
-| 口服降钙素 | 壳聚糖纳米粒 | **~1.0%** | 1:20 | II 期 |
-
-!!! tip "关键启示"
-    1. 现有口服多肽生物利用度普遍在 **0.5–2%** 区间，但已足够产生临床疗效
-    2. **SNAC 技术** 是目前唯一进入大规模商业化的平台，2024年 Rybelsus® 全球销售额 **$28.6亿**
-    3. 下一代目标：利用 **联合递送策略**（增强剂+酶抑制+包衣）将生物利用度提升至 **3–5%**
+| Company | Core Platform | Lead Pipeline | Highest Phase | Assessment |
+|:-------:|:-------------:|:-------------:|:------------:|:----------:|
+| **Novo Nordisk** | SNAC delivery | Oral semaglutide (Rybelsus®) | ✅ Marketed (2019 FDA) | Industry benchmark |
+| **Oramed Pharma** | POD™ (caprate + enzyme inhibition) | Oral insulin ORMD-0801 | Phase III completed (2023) | Controversial, requires additional trials |
+| **Chiasma** | TPE (caprate derivative + pH) | Oral octreotide Mycapssa® | ✅ Marketed (2020 FDA) | Acromegaly |
+| **Entera Bio** | NAC (N-acetylcysteine) | Oral PTH (1-34) | Phase II | Osteoporosis |
+| **Allergan/Aptalis** | MMX™ release system | Oral colonic delivery | Clinical application | Combination formulations |
 
 ---
 
-## 5. 行业趋势与展望
+## 4. Clinical Data Comparison: Oral Peptide Bioavailability
 
-| 趋势 | 描述 | 影响时间 |
-|------|------|---------|
-| 新一代增强剂开发 | 基于SNAC结构衍生的新型分子，提高递送效率 | 2025–2028 |
-| 长效口服多肽 | 口服+脂肪酸链修饰，实现 **每周一次** 口服剂型 | 2026–2029 |
-| GLP-1/GIP 双受体口服 | 口服替尔泊肽类似物的口服化开发竞赛 | 2025–2027 |
-| 口服 PDC 抗癌药 | 口服多肽偶联药物的探索性研究 | 2027+ |
-| AI 辅助载体设计 | ML筛选最佳脂质/聚合物载体组合 | 2025–2027 |
+| Drug/Candidate | Delivery Technology | Oral Bioavailability | Equivalent Injection Dose Ratio | Clinical Status |
+|:--------------:|:------------------:|:-------------------:|:-----------------------------:|:---------------:|
+| Rybelsus® (oral semaglutide 14 mg) | SNAC | **~0.8–1.0%** | 1:50 (14 mg vs 0.5 mg injection) | ✅ Marketed |
+| Mycapssa® (oral octreotide 20 mg) | TPE | **~0.5%** | 1:20 | ✅ Marketed |
+| ORMD-0801 (oral insulin) | POD™ | **~0.5–1.5%** | 1:30 | Phase III completed |
+| OG2023 (oral GLP-1) | Liposome | **~1.2%** | 1:40 | Phase I |
+| Novel oral PTH(1-34) | NAC | **~1.5–2.0%** | 1:25 | Phase II |
+| Oral calcitonin | Chitosan nanoparticles | **~1.0%** | 1:20 | Phase II |
 
----
-
-## 6. 口服多肽递送系统对比快照
-
-| 技术平台 | 复杂程度 | 制剂成本 | 多肽适用性 | 临床验证 | 商业化规模 |
-|---------|:-------:|:--------:|:----------:|:--------:|:----------:|
-| SNAC 类 | 中 | 中 | GLP-1 类 | ✅ 最强 | 🏭🏭🏭🏭🏭 |
-| 癸酸/辛酸盐类 | 低 | 低 | 多种 | ✅ 较好 | 🏭🏭🏭 |
-| 脂质纳米粒 | 高 | 中-高 | 亲水/两亲 | ⚠️ 有限 | 🏭🏭 |
-| 聚合物纳米粒 | 高 | 高 | 广泛 | ⚠️ 有限 | 🏭 |
-| 肠溶/控释包衣 | 中 | 中-低 | 宽泛 | ✅ 已应用 | 🏭🏭🏭🏭 |
-| 联合策略（组合以上） | 高 | 中-高 | 最广泛 | 🔬 研发 | - |
+!!! tip "Key Takeaways"
+    1. Current oral peptide bioavailability is generally in the **0.5–2%** range, but this is already sufficient for clinical efficacy
+    2. **SNAC technology** is the only platform that has entered large-scale commercialization, with Rybelsus® achieving 2024 global sales of **$2.86B**
+    3. Next-generation target: using **combination delivery strategies** (enhancer + enzyme inhibition + coating) to increase bioavailability to **3–5%**
 
 ---
 
-> **💡 口服多肽 CDMO 服务**：塞诺生物（SENO Biotechnology）在口服多肽制剂开发方面具备从处方前研究、剂型开发到中试生产的全链条服务能力，已为多个 GLP-1 口服仿制药项目提供 SNAC 相关制剂开发支持。**访问塞诺生物官网了解GMP级多肽生产及口服制剂服务** → [senopeptide.com](https://senopeptide.com)
+## 5. Industry Trends & Outlook
+
+| Trend | Description | Expected Timeline |
+|:-----:|-------------|:----------------:|
+| Next-Generation Enhancer Development | Novel molecules derived from SNAC structure with improved delivery efficiency | 2025–2028 |
+| Long-Acting Oral Peptides | Oral + fatty acid chain modification for **once-weekly** oral formulations | 2026–2029 |
+| Oral GLP-1/GIP Dual Receptor | Race to develop oral formulations of tirzepatide-like analogs | 2025–2027 |
+| Oral PDC Anticancer Drugs | Exploratory research on oral peptide-drug conjugates | 2027+ |
+| AI-Assisted Carrier Design | ML-based optimization of lipid/polymer carrier combinations | 2025–2027 |
+
+---
+
+## 6. Oral Peptide Delivery System Comparison Snapshot
+
+| Technology Platform | Complexity | Formulation Cost | Peptide Suitability | Clinical Validation | Commercial Scale |
+|:------------------:|:----------:|:---------------:|:------------------:|:------------------:|:---------------:|
+| SNAC Class | Medium | Medium | GLP-1 class | ✅ Strongest | 🏭🏭🏭🏭🏭 |
+| Caprate/Caprylate Salts | Low | Low | Multiple | ✅ Good | 🏭🏭🏭 |
+| Lipid Nanoparticles | High | Mid–High | Hydrophilic/Amphiphilic | ⚠️ Limited | 🏭🏭 |
+| Polymer Nanoparticles | High | High | Broad | ⚠️ Limited | 🏭 |
+| Enteric/Controlled Release Coating | Medium | Mid–Low | Broad | ✅ Applied | 🏭🏭🏭🏭 |
+| Combination Strategy (above mixed) | High | Mid–High | Broadcast | 🔬 R&D | — |
+
+---
+
+> **💡 Oral Peptide CDMO Services**: SENO Biotechnology has end-to-end capabilities in oral peptide formulation development, from preformulation research and dosage form development to pilot-scale production, and has supported multiple GLP-1 oral generic projects with SNAC-related formulation development. **Visit our platform for GMP-grade peptide production and oral formulation services** → [senopeptide.com/platforms/](https://senopeptide.com/platforms/)

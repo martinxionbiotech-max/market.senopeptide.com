@@ -1,120 +1,120 @@
-# 🧬 产品专区 — Products
+# 🧬 Products — Product Portal
 
-> 多肽（肽类）产品全品类数据库，涵盖治疗性多肽药物、化妆品功效肽、功能性食品肽、抗菌肽及多肽偶联药物（PDC）。每个品类提供分子结构、功能机制、市场状态与法规信息的完整档案。
-
----
-
-## 📋 产品目录
-
-| 产品类别 | 涵盖内容 | 应用领域 | 市场热度 | 目录页 |
-|---------|---------|---------|:-------:|:-----:|
-| [GLP-1受体激动剂药物档案](glp-1-agonists/glp-1-drug-profiles.md) | 司美格鲁肽、替尔泊肽、利拉鲁肽等 | 糖尿病/肥胖/心血管疾病 | 🔥🔥🔥🔥🔥 | 查看 → |
-| [美容肽原料成分档案](cosmetic-peptides/cosmetic-peptide-ingredients.md) | 信号肽、神经递质抑制肽、载体肽 | 抗衰/抗皱/修复护肤品 | 🔥🔥🔥🔥 | 查看 → |
-| [功能性食品肽档案](functional-peptides/functional-peptide-profiles.md) | 胶原蛋白肽、大豆肽、玉米肽等 | 保健食品/运动营养 | 🔥🔥🔥 | 查看 → |
-| [抗菌肽研究进展](antimicrobial-peptides/antimicrobial-peptide-advances.md) | AMP候选药物、临床阶段 | 抗感染药物/替代抗生素 | 🔥🔥🔥 | 查看 → |
-| [多肽偶联药物（PDC）全景](pdc-drugs/pdc-drug-landscape.md) | 靶向偶联药物、连接子技术 | 肿瘤靶向治疗 | 🔥🔥🔥 | 查看 → |
+> A comprehensive database of peptide product categories covering therapeutic peptide drugs, cosmetic active peptides, functional food peptides, antimicrobial peptides, and peptide-drug conjugates (PDCs). Each category provides complete profiles including molecular structure, mechanism of action, market status, and regulatory information.
 
 ---
 
-## 📊 产品品类规模对比
+## 📋 Product Directory
 
-| 品类 | 全球市场规模 (2024E) | 中国市场 (2024E) | CAGR (2024-2029E) | 毛利率范围 | 核心增长驱动力 |
-|------|:-----------------:|:--------------:|:----------------:|:---------:|--------------|
-| **GLP-1多肽药物** | ~$450亿 | ~¥280亿 | 18-22% | 65-85% | 适应症扩展、口服剂型、仿制药放量 |
-| **其他治疗性多肽** | ~$80亿 | ~¥50亿 | 6-9% | 50-70% | 罕见病药物、肿瘤靶向肽 |
-| **美容肽原料** | ~$54亿 | ~¥86亿 | 12-15% | 40-60% | 功效护肤意识增强、备案简化 |
-| **功能性食品肽** | ~$45亿 | ~¥380亿 | 8-10% | 20-40% | 健康老龄化、运动营养需求 |
-| **抗菌肽（临床阶段）** | ~$3亿 | ~¥5亿 | >25% | — | 抗生素替代、临床进展推进 |
-| **PDC药物** | ~$12亿 | ~¥15亿 | 15-20% | 55-75% | 靶向治疗升级、差异化于ADC |
-
-!!! tip "品类市场规模占比分析"
-    若将全球多肽市场按终端价值计算（$45.2B），**GLP-1类药物** 独占 **55%**（~$24.9B），是绝对主导品类。美容肽原料虽然终端规模较小（$5.4B），但在中国市场增速（14.5%）远超行业均值。功能性食品肽中的胶原蛋白肽在中国终端消费市场规模已达 **¥500亿+**，是消费者认知度最高的肽类产品。抗菌肽与PDC处于商业化早期，高增长率（>20%）反映发展潜力。
-
-### 各品类关键品种一览
-
-#### GLP-1受体激动剂（全球销售额 TOP3，2024）
-
-| 品种 | 原研企业 | 2024全球销售额 | 适应症 | 专利到期（中国） |
-|------|---------|:------------:|--------|:--------------:|
-| 司美格鲁肽 (Ozempic/Rybelsus/Wegovy) | Novo Nordisk | **$212亿** | T2DM、肥胖、心血管保护 | 2026-2027 |
-| 替尔泊肽 (Mounjaro/Zepbound) | Eli Lilly | **$115亿** | T2DM、肥胖 | 2028-2030 |
-| 利拉鲁肽 (Victoza/Saxenda) | Novo Nordisk | **~$25亿** | T2DM、肥胖 | 已到期 |
-
-#### 美容肽（中国备案成分 TOP5，2024）
-
-| 成分 | 类型 | 功能 | 主要供应商 |
-|------|:---:|------|-----------|
-| 乙酰基六肽-8 (Argireline) | 神经递质抑制肽 | 抗动态皱纹 | Lipotec/多家 |
-| 棕榈酰五肽-4 (Matrixyl) | 信号肽 | 刺激胶原蛋白合成 | Sederma/多家 |
-| 棕榈酰三肽-1 | 信号肽 | 皮肤修复 | 多家 |
-| 铜肽 (GHK-Cu) | 载体肽 | 伤口愈合/抗氧化 | 多家 |
-| 乙酰基四肽-5 | 神经递质抑制肽 | 眼周抗皱 | 多家 |
-
-#### 功能性食品肽（中国消费市场规模，2024）
-
-| 品种 | 终端市场规模 | CAGR (2021-2024) | 主要品牌 |
-|------|:----------:|:---------------:|---------|
-| 胶原蛋白肽 | ~¥500亿 | +12.3% | 汤臣倍健、Swisse、仁和 |
-| 大豆肽/植物肽 | ~¥80亿 | +9.5% | 白云山、同仁堂 |
-| 玉米低聚肽 | ~¥30亿 | +15.2% | 康恩贝、修正 |
-| 核桃肽/坚果肽 | ~¥15亿 | +20.5% | 多个新兴品牌 |
+| Product Category | Scope | Applications | Market Heat | Directory |
+|-----------------|-------|-------------|:-----------:|:---------:|
+| [GLP-1 Receptor Agonist Drug Profiles](glp-1-agonists/glp-1-drug-profiles.md) | Semaglutide, Tirzepatide, Liraglutide etc. | Diabetes / Obesity / CVD | 🔥🔥🔥🔥🔥 | View → |
+| [Cosmetic Peptide Ingredient Profiles](cosmetic-peptides/cosmetic-peptide-ingredients.md) | Signal peptides, neurotransmitter-inhibiting peptides, carrier peptides | Anti-aging / Anti-wrinkle / Skin repair | 🔥🔥🔥🔥 | View → |
+| [Functional Food Peptide Profiles](functional-peptides/functional-peptide-profiles.md) | Collagen peptides, soy peptides, corn peptides etc. | Health supplements / Sports nutrition | 🔥🔥🔥 | View → |
+| [Antimicrobial Peptide Advances](antimicrobial-peptides/antimicrobial-peptide-advances.md) | AMP candidates, clinical-stage agents | Anti-infective / Antibiotic alternatives | 🔥🔥🔥 | View → |
+| [Peptide-Drug Conjugate (PDC) Landscape](pdc-drugs/pdc-drug-landscape.md) | Targeted conjugates, linker technologies | Oncology targeted therapy | 🔥🔥🔥 | View → |
 
 ---
 
-## 🔑 市场热度指数与热点品种
+## 📊 Category Market Size Comparison
 
-!!! tip "2025-2026年热门品种聚焦"
-    - **GLP-1类药物**（🔥🔥🔥🔥🔥）：市占率占比 **55%**，2024年全球销售额超 **$450亿**，为多肽市场绝对核心。口服司美格鲁肽Rybelsus $28.6亿，验证口服多肽商业可行性。2026年中国专利到期后，20+家仿制药企业将申报，预计引发价格竞争与市场放量。
-    
-    - **美容肽**（🔥🔥🔥🔥）：中国备案成分超 **3,200个**，复合年增长率 **14.5%**，为多肽领域增速最亮的细分市场。含肽护肤品终端零售额超 **¥600亿**（2024）。信号肽与神经递质抑制肽为增长主力，市场向高纯度定制化方向升级。
-    
-    - **功能性肽**（🔥🔥🔥）：胶原蛋白肽市场规模超 **¥500亿**（中国），消费认知度最高的大众化肽产品。食品饮料赛道"肽化"趋势明显，蛋白肽、葛根肽等新兴品类快速增长。
-    
-    - **抗菌肽**（🔥🔥🔥）：全球抗生素耐药性危机推动研发加速，3款候选药物进入临床III期。新技术路线（β-发夹折叠、脂肽修饰）提升成药性。2024年全球抗菌肽研发投入超 **$12亿**。
-    
-    - **PDC药物**（🔥🔥🔥）：Melflufen等已获批，新一代PDC（Bicycle毒素偶联物、SC-002等）进入临床后期，有望突破ADC类药物毒性瓶颈。全球PDC市场预计2029年达 **$35-40亿**。
+| Category | Global Market Size (2024E) | China Market (2024E) | CAGR (2024-2029E) | Gross Margin Range | Core Growth Driver |
+|----------|:-------------------------:|:-------------------:|:-----------------:|:-----------------:|--------------------|
+| **GLP-1 Peptide Drugs** | ~$45B | ~¥28B | 18–22% | 65–85% | Indication expansion, oral formulations, generics |
+| **Other Therapeutic Peptides** | ~$8B | ~¥5B | 6–9% | 50–70% | Orphan drugs, tumor-targeting peptides |
+| **Cosmetic Peptide Ingredients** | ~$5.4B | ~¥8.6B | 12–15% | 40–60% | Efficacy skincare awareness, simplified registration |
+| **Functional Food Peptides** | ~$4.5B | ~¥38B | 8–10% | 20–40% | Healthy aging, sports nutrition demand |
+| **Antimicrobial Peptides (Clinical)** | ~$0.3B | ~¥0.5B | >25% | — | Antibiotic replacement, clinical progress |
+| **PDC Drugs** | ~$1.2B | ~¥1.5B | 15–20% | 55–75% | Targeted therapy upgrade, differentiation from ADC |
+
+!!! tip "Category Market Share Analysis"
+    Based on total end-value of the global peptide market ($45.2B), **GLP-1 drugs** command **55%** (~$24.9B), making them the dominant category by far. Although cosmetic peptides have a smaller end-market ($5.4B), their growth rate in China (14.5%) far exceeds the industry average. Within functional food peptides, collagen peptides have reached a China consumer market size of **¥50B+**, making them the most recognized peptide consumer product. Antimicrobial peptides and PDCs are in early commercialization stages, with high growth rates (>20%) reflecting their development potential.
+
+### Key Products by Category
+
+#### GLP-1 Receptor Agonists (Global Sales TOP3, 2024)
+
+| Product | Originator | 2024 Global Sales | Indications | Patent Expiry (China) |
+|---------|-----------|:----------------:|-------------|:--------------------:|
+| Semaglutide (Ozempic/Rybelsus/Wegovy) | Novo Nordisk | **$21.2B** | T2DM, Obesity, CV protection | 2026–2027 |
+| Tirzepatide (Mounjaro/Zepbound) | Eli Lilly | **$11.5B** | T2DM, Obesity | 2028–2030 |
+| Liraglutide (Victoza/Saxenda) | Novo Nordisk | **~$2.5B** | T2DM, Obesity | Expired |
+
+#### Cosmetic Peptides (China Registered Ingredients TOP5, 2024)
+
+| Ingredient | Type | Function | Key Suppliers |
+|------------|:----:|----------|--------------|
+| Acetyl Hexapeptide-8 (Argireline) | Neurotransmitter-inhibiting peptide | Anti-dynamic wrinkles | Lipotec / Multiple |
+| Palmitoyl Pentapeptide-4 (Matrixyl) | Signal peptide | Stimulates collagen synthesis | Sederma / Multiple |
+| Palmitoyl Tripeptide-1 | Signal peptide | Skin repair | Multiple |
+| Copper Peptide (GHK-Cu) | Carrier peptide | Wound healing / Antioxidant | Multiple |
+| Acetyl Tetrapeptide-5 | Neurotransmitter-inhibiting peptide | Periorbital anti-wrinkle | Multiple |
+
+#### Functional Food Peptides (China Consumer Market Size, 2024)
+
+| Product | End-Market Size | CAGR (2021–2024) | Key Brands |
+|---------|:--------------:|:---------------:|------------|
+| Collagen Peptides | ~¥50B | +12.3% | By-Health, Swisse, Renhe |
+| Soy Peptide / Plant Peptide | ~¥8B | +9.5% | Baiyunshan, Tongrentang |
+| Corn Oligopeptides | ~¥3B | +15.2% | Conba, Xiuzheng |
+| Walnut Peptide / Nut Peptide | ~¥1.5B | +20.5% | Multiple emerging brands |
 
 ---
 
-## 🧭 产品分类架构
+## 🔑 Market Heat Index & Hot Products
+
+!!! tip "2025–2026 Focus Products"
+    - **GLP-1 Drugs** (🔥🔥🔥🔥🔥): Market share **55%**, 2024 global sales exceeding **$45B**, the absolute core of the peptide market. Oral semaglutide (Rybelsus) at $2.86B validates oral peptide commercial feasibility. After 2026 patent expiry in China, 20+ generic companies will file, triggering price competition and market expansion.
+
+    - **Cosmetic Peptides** (🔥🔥🔥🔥): Over **3,200** registered ingredients in China, CAGR **14.5%**, the fastest-growing peptide segment. Peptide-containing skincare retail sales exceed **¥60B** (2024). Signal peptides and neurotransmitter-inhibiting peptides are the main growth drivers, with the market upgrading toward high-purity custom grades.
+
+    - **Functional Peptides** (🔥🔥🔥): Collagen peptide market exceeds **¥50B** (China), the most recognized mass-market peptide product. The "peptidization" trend in food & beverage is accelerating, with protein peptides, puerarin peptides and other emerging categories growing rapidly.
+
+    - **Antimicrobial Peptides** (🔥🔥🔥): The global antibiotic resistance crisis is driving accelerated R&D, with 3 candidates in Phase III. New technology approaches (β-hairpin folding, lipopeptide modification) are improving druggability. Global AMP R&D investment exceeded **$1.2B** in 2024.
+
+    - **PDC Drugs** (🔥🔥🔥): Melflufen and others approved, next-generation PDCs (Bicycle toxin conjugates, SC-002, etc.) entering late-stage clinical trials, potentially overcoming ADC toxicity bottlenecks. Global PDC market projected to reach **$3.5–4B** by 2029.
+
+---
+
+## 🧭 Product Classification Framework
 
 ```mermaid
 graph TD
-    A[多肽产品线] --> B[治疗性多肽药物]
-    A --> C[化妆品功效肽]
-    A --> D[功能性食品肽]
-    A --> E[抗菌肽/抗微生物肽]
-    A --> F[多肽偶联药物PDC]
-    B --> G[GLP-1受体激动剂]
-    B --> H[其他治疗性多肽]
-    C --> I[信号肽]
-    C --> J[载体肽]
-    C --> K[神经递质抑制肽]
-    D --> L[胶原蛋白肽]
-    D --> M[植物源功能肽]
-    D --> N[水产/动物源肽]
-    E --> O[天然AMP]
-    E --> P[工程化AMP]
-    F --> Q[Bicycle/PEG偶联]
-    F --> R[细胞毒性肽偶联]
+    A[Peptide Product Lines] --> B[Therapeutic Peptide Drugs]
+    A --> C[Cosmetic Active Peptides]
+    A --> D[Functional Food Peptides]
+    A --> E[Antimicrobial Peptides]
+    A --> F[Peptide-Drug Conjugates PDC]
+    B --> G[GLP-1 Receptor Agonists]
+    B --> H[Other Therapeutic Peptides]
+    C --> I[Signal Peptides]
+    C --> J[Carrier Peptides]
+    C --> K[Neurotransmitter-Inhibiting Peptides]
+    D --> L[Collagen Peptides]
+    D --> M[Plant-Derived Functional Peptides]
+    D --> N[Aquatic/Animal-Derived Peptides]
+    E --> O[Natural AMPs]
+    E --> P[Engineered AMPs]
+    F --> Q[Bicycle/PEG Conjugates]
+    F --> R[Cytotoxic Peptide Conjugates]
 ```
 
 ---
 
-## 🏆 产品档案覆盖内容
+## 🏆 Product Profile Coverage
 
-每个产品档案页均包含以下维度的完整信息：
+Each product profile page includes comprehensive information across the following dimensions:
 
-| 信息维度 | 覆盖内容 | 数据来源 |
-|---------|---------|---------|
-| **基础信息** | 名称、CAS号、分子量、氨基酸序列、结构式 | 公开文献 + 药典 |
-| **功能机制** | 靶点、作用机制、药理活性 | 科学文献 + 专利 |
-| **市场数据** | 全球/中国市场规模、主要品牌、价格范围 | 行业报告 + 企业财报 |
-| **法规状态** | 批准状态（FDA/NMPA/EMA）、备案号 | 监管机构公开数据 |
-| **专利信息** | 核心专利、到期日、中国专利状态 | 专利数据库 |
-| **供应链** | 主要API供应商、CDMO选择、定价趋势 | 企业公开信息 |
-| **技术挑战** | 合成难点、质量控制关键点、稳定性数据 | 技术文献 + CDMO经验 |
+| Dimension | Coverage | Data Source |
+|-----------|---------|------------|
+| **Basic Information** | Name, CAS number, molecular weight, sequence, structure | Public literature + Pharmacopoeia |
+| **Mechanism of Action** | Target, mechanism, pharmacological activity | Scientific literature + Patents |
+| **Market Data** | Global/China market size, key brands, price range | Industry reports + Corporate filings |
+| **Regulatory Status** | Approval status (FDA/NMPA/EMA), registration numbers | Regulatory agency public data |
+| **Patent Information** | Core patents, expiry dates, China patent status | Patent databases |
+| **Supply Chain** | Key API suppliers, CDMO options, pricing trends | Public company information |
+| **Technical Challenges** | Synthesis difficulties, QC key points, stability data | Technical literature + CDMO experience |
 
 ---
 
-> **💡 产品数据说明**：每个产品档案页均包含**分子结构信息、CAS号（如适用）、批准状态、市场数据、专利信息及监管动态**，由行业分析师团队持续维护更新。如需查询特定多肽产品的详细供应链分析、合成路线比较或定制化市场调研——欢迎联系 [塞诺生物 SENO Biotechnology](https://senopeptide.com) 获取专属分析服务与CDMO解决方案。
+> **💡 Product Data Notes**: Each product profile page includes **molecular structure information, CAS numbers (where applicable), approval status, market data, patent information, and regulatory developments**, maintained and updated by our industry analyst team. For in-depth supply chain analysis, synthetic route comparison, or customized market research on specific peptide products — please contact [SENO Biotechnology](https://senopeptide.com/products/) for dedicated analytical services and CDMO solutions.

@@ -1,178 +1,178 @@
-# 🌾 功能性食品肽市场深度报告
+# 🌾 Functional Food Peptide Market Deep Report
 
-> **报告编号**：MKI-FFP-2026-001 | **发布日期**：2026年7月  
-> **覆盖范围**：全球及中国食品用功能性多肽市场
-
----
-
-## 一、市场概览
-
-功能性食品肽是指具有特定健康促进功能的蛋白质水解产物（肽混合物）或特定序列的食源性活性肽。2024年全球功能性食品肽市场规模约 **$4.5B**，中国市场规模约 **¥12.5B（约$1.75B）**，是全球最大的生产国和消费国之一。
-
-!!! tip "市场结构特征"
-    功能性食品肽市场呈现出"以胶原蛋白肽为绝对主力、多种功能肽百花齐放"的格局。胶原蛋白肽占整体市场的 **55%** 以上，大豆肽和玉米肽为第二梯队。
+> **Report ID**: MKI-FFP-2026-001 | **Release Date**: July 2026  
+> **Coverage**: Global and China functional food peptide market
 
 ---
 
-## 二、主要产品类别
+## 1. Market Overview
 
-### 2.1 各类食品肽市场规模对比（2024·中国）
+Functional food peptides refer to protein hydrolysates (peptide mixtures) or food-derived bioactive peptides with specific health-promoting functions. In 2024, the global functional food peptide market size was approximately **$4.5B**, with China's market at approximately **¥12.5B (~$1.75B)**, making it one of the world's largest producers and consumers.
 
-| 品类 | 市场规模（¥B） | 占比 | 增速（YoY） | 主要功能定位 |
-|------|--------------|------|-----------|-------------|
-| 胶原蛋白肽 | ¥6.8 | 54.4% | +12% | 皮肤美容、关节健康 |
-| 大豆肽 | ¥2.0 | 16.0% | +8% | 运动营养、降血压 |
-| 玉米肽 | ¥1.2 | 9.6% | +15% | 降血压、醒酒护肝 |
-| 小麦肽 | ¥0.9 | 7.2% | +10% | 运动营养、抗氧化 |
-| 乳清蛋白肽 | ¥0.8 | 6.4% | +9% | 运动恢复、免疫力 |
-| 其他（鱼皮肽/卵白肽等） | ¥0.8 | 6.4% | +11% | 多种功能 |
+!!! tip "Market Structure Characteristics"
+    The functional food peptide market exhibits a pattern of "collagen peptide as the absolute主力, with multiple functional peptides blooming." Collagen peptide accounts for over **55%** of the overall market, with soy peptide and corn peptide forming the second tier.
 
 ---
 
-## 三、核心品类深度分析
+## 2. Major Product Categories
 
-### 3.1 胶原蛋白肽
+### 2.1 Food Peptide Market Size Comparison (2024 · China)
 
-| 指标 | 数据 |
-|------|------|
-| 2024中国市场规模 | **¥6.8B** |
-| 主要来源 | 鱼皮、鱼鳞、猪皮、牛骨 |
-| 分子量范围 | 1,000-5,000 Da（低分子量更优） |
-| 核心功效（循证） | 皮肤弹性↑28%/关节痛↓35%（6个月） |
-| 主要品牌 | 汤臣倍健、Swisse、资生堂、Five Star |
-| 出口占比 | 35%（日本、韩国、东南亚为主） |
-
-**功效证据概况**：
-
-| 功效方向 | 临床研究数量 | 证据等级 | 代表性研究结论 |
-|---------|------------|---------|-------------|
-| 皮肤保湿/弹性 | 30+ RCT | ★★★★☆ | 8周改善皮肤含水量+28% |
-| 关节健康 | 15+ RCT | ★★★★☆ | 6个月疼痛评分下降35% |
-| 骨骼健康 | 8 RCT | ★★★☆☆ | 骨密度改善趋势 |
-| 指甲/头发健康 | 5 RCT | ★★★☆☆ | 指甲生长速度+12% |
-
-### 3.2 大豆肽
-
-| 指标 | 数据 |
-|------|------|
-| 2024中国市场规模 | **¥2.0B** |
-| 主要来源 | 大豆分离蛋白酶解 |
-| 核心功效 | 降血压（ACE抑制活性）、运动恢复 |
-| 主要应用 | 运动营养粉、植物蛋白饮料 |
-| 趋势 | 植物基饮食驱动增长 |
-
-### 3.3 玉米肽
-
-| 指标 | 数据 |
-|------|------|
-| 2024中国市场规模 | **¥1.2B**（增长最快品类） |
-| 主要来源 | 玉米蛋白粉酶解 |
-| 核心功效 | L-丙氨酰-L-酪氨酸（醒酒/护肝）、ACE抑制 |
-| 主要应用 | 解酒产品、功能饮料 |
-| 增长驱动力 | 中国白酒消费文化+健康意识提升 |
-
-### 3.4 小麦肽
-
-| 指标 | 数据 |
-|------|------|
-| 2024中国市场规模 | **¥0.9B** |
-| 主要来源 | 小麦谷朊粉酶解 |
-| 核心功效 | 运动营养（谷氨酰胺肽）、抗氧化 |
-| 主要应用 | 蛋白棒、运动饮料 |
+| Category | Market Size (¥B) | Share | Growth (YoY) | Primary Functional Positioning |
+|----------|----------------|-------|-------------|-------------------------------|
+| Collagen Peptide | ¥6.8 | 54.4% | +12% | Skin beauty, joint health |
+| Soy Peptide | ¥2.0 | 16.0% | +8% | Sports nutrition, blood pressure reduction |
+| Corn Peptide | ¥1.2 | 9.6% | +15% | Blood pressure reduction, hangover/liver protection |
+| Wheat Peptide | ¥0.9 | 7.2% | +10% | Sports nutrition, antioxidant |
+| Whey Protein Peptide | ¥0.8 | 6.4% | +9% | Exercise recovery, immunity |
+| Others (fish skin peptide/egg white peptide, etc.) | ¥0.8 | 6.4% | +11% | Multiple functions |
 
 ---
 
-## 四、健康功能分类体系
+## 3. Core Category Deep Analysis
 
-功能性食品肽的主要健康功能可分为以下类别：
+### 3.1 Collagen Peptide
 
-| 功能类别 | 代表肽类 | 作用机制 | 循证强度 |
-|---------|---------|---------|---------|
-| **皮肤健康** | 胶原蛋白肽、弹性蛋白肽 | 刺激成纤维细胞合成基质 | ★★★★☆ |
-| **关节健康** | 胶原蛋白肽（II型） | 软骨基质修复 | ★★★★☆ |
-| **血压管理** | 大豆肽、玉米肽 | ACE抑制（血管紧张素转化酶抑制） | ★★★★☆ |
-| **运动营养** | 乳清肽、大豆肽、小麦肽 | 快速吸收的氨基酸来源 | ★★★★☆ |
-| **抗氧化** | 多种谷物肽 | 自由基清除、抗氧化酶活性 | ★★★☆☆ |
-| **免疫调节** | 乳源肽、大米肽 | 免疫细胞活性调节 | ★★★☆☆ |
-| **护肝/醒酒** | 玉米肽 | 酒精代谢加速、肝脏保护 | ★★★☆☆ |
-| **降血脂** | 大豆肽、豌豆肽 | 胆汁酸结合、胆固醇代谢 | ★★★☆☆ |
+| Metric | Data |
+|--------|------|
+| 2024 China Market Size | **¥6.8B** |
+| Main Sources | Fish skin, fish scales, pig skin, cattle bone |
+| Molecular Weight Range | 1,000-5,000 Da (lower MW preferred) |
+| Core Efficacy (Evidence-Based) | Skin elasticity ↑28% / Joint pain ↓35% (6 months) |
+| Major Brands | By-health, Swisse, Shiseido, Five Star |
+| Export Share | 35% (primarily Japan, Korea, Southeast Asia) |
 
----
+**Efficacy Evidence Overview**:
 
-## 五、监管与法规
+| Efficacy Direction | Clinical Study Count | Evidence Level | Representative Study Conclusion |
+|------------------|--------------------|---------------|-------------------------------|
+| Skin Hydration/Elasticity | 30+ RCT | ★★★★☆ | 8 weeks improved skin water content +28% |
+| Joint Health | 15+ RCT | ★★★★☆ | 6 months pain score decreased 35% |
+| Bone Health | 8 RCT | ★★★☆☆ | Bone density improvement trend |
+| Nail/Hair Health | 5 RCT | ★★★☆☆ | Nail growth rate +12% |
 
-### 5.1 中国功能性食品肽监管框架
+### 3.2 Soy Peptide
 
-| 类别 | 监管方式 | 审批要求 |
-|------|---------|---------|
-| 普通食品肽原料 | 食品原料管理 | 新食品原料需卫健委批准 |
-| 保健食品（含肽） | 注册/备案制 | 需功能评价+毒理报告 |
-| 运动营养食品 | 国家运动营养食品标准 | 需符合GB 24154 |
-| 特殊医学用途配方食品 | 注册制 | 严格临床验证 |
+| Metric | Data |
+|--------|------|
+| 2024 China Market Size | **¥2.0B** |
+| Main Sources | Soy protein isolate enzymatic hydrolysis |
+| Core Efficacy | Blood pressure reduction (ACE inhibitory activity), exercise recovery |
+| Primary Applications | Sports nutrition powder, plant protein beverages |
+| Trend | Plant-based diet driving growth |
 
-### 5.2 已公告为新食品原料的食品肽
+### 3.3 Corn Peptide
 
-| 原料名称 | 公告年份 | 来源 | 允许使用范围 |
-|---------|---------|------|-------------|
-| 玉米低聚肽 | 2010年 | 玉米蛋白 | 普通食品 |
-| 小麦低聚肽 | 2012年 | 小麦谷朊粉 | 普通食品 |
-| 大豆肽 | 2015年 | 大豆蛋白 | 普通食品（明确标准） |
-| 鱼胶原蛋白肽 | 2019年 | 鱼皮/鱼鳞 | 普通食品 |
-| 牡蛎肽 | 2020年 | 牡蛎 | 普通食品 |
+| Metric | Data |
+|--------|------|
+| 2024 China Market Size | **¥1.2B** (fastest growing category) |
+| Main Sources | Corn gluten meal enzymatic hydrolysis |
+| Core Efficacy | L-alanyl-L-tyrosine (hangover/liver protection), ACE inhibition |
+| Primary Applications | Hangover products, functional beverages |
+| Growth Driver | Chinese liquor consumption culture + rising health awareness |
 
----
+### 3.4 Wheat Peptide
 
-## 六、消费者趋势
-
-### 6.1 消费者认知与购买偏好
-
-| 维度 | 数据 | 趋势 |
-|------|------|------|
-| 中国消费者认知率（胶原蛋白肽） | 65% | 持续提升 |
-| 消费者愿意溢价比例 | 20-30% | 对"功效肽"支付意愿高 |
-| 购买渠道 | 电商（60%）、线下（25%）、社交电商（15%） | 线上占比持续扩大 |
-| 年龄段分布 | 25-45岁女性为主（70%） | 男性用户增长中 |
-
-### 6.2 消费升级趋势
-
-| 趋势 | 说明 | 影响 |
-|------|------|------|
-| 成分"内服美容" | 内服胶原蛋白肽替代部分外用护肤品 | 扩大市场边界 |
-| 精准营养 | 按年龄/性别/需求定制肽产品 | 促进产品高端化 |
-| 清洁标签 | 简短的成分表+功能性宣称 | 利好肽类原料 |
-| 植物基趋势 | 大豆肽、豌豆肽等替代动物源 | 拓展植物基赛道 |
-| 功能性零食 | 肽类能量棒、肽类果冻 | 全新增长点 |
+| Metric | Data |
+|--------|------|
+| 2024 China Market Size | **¥0.9B** |
+| Main Sources | Wheat gluten enzymatic hydrolysis |
+| Core Efficacy | Sports nutrition (glutamine peptides), antioxidant |
+| Primary Applications | Protein bars, sports drinks |
 
 ---
 
-## 七、2024-2028年市场展望
+## 4. Health Function Classification System
 
-### 7.1 市场规模预测（中国）
+The primary health functions of functional food peptides can be classified into the following categories:
 
-| 年份 | 总市场（¥B） | 胶原蛋白肽（¥B） | 大豆/玉米肽（¥B） | 其他（¥B） |
-|------|------------|----------------|-----------------|-----------|
+| Function Category | Representative Peptides | Mechanism of Action | Evidence Strength |
+|------------------|------------------------|-------------------|-----------------|
+| **Skin Health** | Collagen peptide, Elastin peptide | Stimulate fibroblast matrix synthesis | ★★★★☆ |
+| **Joint Health** | Collagen peptide (Type II) | Cartilage matrix repair | ★★★★☆ |
+| **Blood Pressure Management** | Soy peptide, Corn peptide | ACE inhibition | ★★★★☆ |
+| **Sports Nutrition** | Whey peptide, Soy peptide, Wheat peptide | Rapidly absorbed amino acid source | ★★★★☆ |
+| **Antioxidant** | Multiple grain peptides | Free radical scavenging, antioxidant enzyme activity | ★★★☆☆ |
+| **Immune Modulation** | Milk-derived peptide, Rice peptide | Immune cell activity regulation | ★★★☆☆ |
+| **Liver Protection/Hangover** | Corn peptide | Accelerated alcohol metabolism, liver protection | ★★★☆☆ |
+| **Blood Lipid Reduction** | Soy peptide, Pea peptide | Bile acid binding, cholesterol metabolism | ★★★☆☆ |
+
+---
+
+## 5. Regulatory Framework
+
+### 5.1 China Functional Food Peptide Regulatory Framework
+
+| Category | Regulatory Approach | Approval Requirements |
+|----------|-------------------|---------------------|
+| General Food Peptide Raw Materials | Food ingredient management | New food ingredients require NHC approval |
+| Health Food (containing peptides) | Registration/Filing system | Require functional evaluation + toxicology report |
+| Sports Nutrition Food | National sports nutrition food standard | Must comply with GB 24154 |
+| Foods for Special Medical Purposes | Registration system | Strict clinical validation |
+
+### 5.2 Food Peptides Announced as New Food Ingredients
+
+| Ingredient Name | Announcement Year | Source | Permitted Use Scope |
+|-----------------|-----------------|--------|-------------------|
+| Corn Oligopeptide | 2010 | Corn protein | General food |
+| Wheat Oligopeptide | 2012 | Wheat gluten | General food |
+| Soy Peptide | 2015 | Soy protein | General food (explicit standard) |
+| Fish Collagen Peptide | 2019 | Fish skin/fish scales | General food |
+| Oyster Peptide | 2020 | Oyster | General food |
+
+---
+
+## 6. Consumer Trends
+
+### 6.1 Consumer Awareness and Purchase Preferences
+
+| Dimension | Data | Trend |
+|-----------|------|-------|
+| Chinese Consumer Awareness (Collagen Peptide) | 65% | Continuously improving |
+| Consumer Willingness to Pay Premium | 20-30% | High willingness to pay for "efficacy peptides" |
+| Purchase Channels | E-commerce (60%), Offline (25%), Social Commerce (15%) | Online share continuously expanding |
+| Age Distribution | Primarily women aged 25-45 (70%) | Male users growing |
+
+### 6.2 Consumption Upgrade Trends
+
+| Trend | Description | Impact |
+|-------|------------|--------|
+| "Ingestible Beauty" | Oral collagen peptide replacing some topical skincare | Expanding market boundaries |
+| Precision Nutrition | Customized peptide products by age/gender/need | Driving product premiumization |
+| Clean Label | Short ingredient list + functional claims | Favorable for peptide ingredients |
+| Plant-Based Trend | Soy peptide, pea peptide replacing animal sources | Expanding plant-based track |
+| Functional Snacks | Peptide energy bars, peptide jelly | Entirely new growth point |
+
+---
+
+## 7. 2024-2028 Market Outlook
+
+### 7.1 Market Size Forecast (China)
+
+| Year | Total Market (¥B) | Collagen Peptide (¥B) | Soy/Corn Peptide (¥B) | Others (¥B) |
+|------|-----------------|---------------------|----------------------|------------|
 | 2024 | ¥12.5 | ¥6.8 | ¥3.2 | ¥2.5 |
 | 2025E | ¥14.0 | ¥7.6 | ¥3.6 | ¥2.8 |
 | 2026E | ¥15.8 | ¥8.5 | ¥4.1 | ¥3.2 |
 | 2028E | ¥20.0 | ¥10.8 | ¥5.2 | ¥4.0 |
 
-### 7.2 关键增长驱动力
+### 7.2 Key Growth Drivers
 
-1. **消费升级**：健康中国战略推动功能性食品消费
-2. **技术突破**：低分子量、高生物利用度肽生产技术成熟
-3. **新食品原料备案**：更多功能性肽获批为新食品原料
-4. **跨境电商**：国际品牌带动肽类食品认知
-5. **老龄化需求**：老年关节健康、肌少症预防等需求增长
-
----
-
-## 结论
-
-功能性食品肽是中国食品工业最活跃的增长赛道之一。胶原蛋白肽仍将保持绝对领先地位，但大豆肽、玉米肽等品类也在快速成长。消费者对内服美容、运动营养、精准健康的需求持续升级，功能性食品肽市场将在2028年突破 **¥20B** 规模。
+1. **Consumption Upgrade**: Healthy China strategy driving functional food consumption
+2. **Technology Breakthrough**: Low molecular weight, high bioavailability peptide production technology maturing
+3. **New Food Ingredient Filings**: More functional peptides approved as new food ingredients
+4. **Cross-Border E-commerce**: International brands driving peptide food awareness
+5. **Aging Population Demand**: Growing demand for senior joint health, sarcopenia prevention, etc.
 
 ---
 
-!!! info "数据来源"
-    数据综合自中国食品科学技术学会、Euromonitor、中商产业研究院及头部企业公开信息。
+## Conclusion
 
-    **功能性食品肽原料供应 → [咨询塞诺生物](https://senopeptide.com)**。SENO Biotechnology 提供高品质食品级多肽原料，涵盖胶原蛋白肽、大豆肽、玉米肽等品类，支持OEM定制和现货供应。
+Functional food peptides represent one of the most active growth tracks in China's food industry. Collagen peptide will maintain its absolute leading position, but soy peptide, corn peptide, and other categories are also growing rapidly. Consumer demand for ingestible beauty, sports nutrition, and precision health continues to upgrade, and the functional food peptide market will surpass **¥20B** by 2028.
+
+---
+
+!!! info "Data Sources"
+    Data compiled from China Food Science and Technology Society, Euromonitor, China Business Industry Research Institute, and publicly available information from leading companies.
+
+    **Functional Food Peptide Raw Material Supply → [Consult SENO Biotechnology](https://senopeptide.com/products/)**. SENO Biotechnology provides high-quality food-grade peptide raw materials covering collagen peptide, soy peptide, corn peptide, and other categories, supporting OEM customization and stock supply.

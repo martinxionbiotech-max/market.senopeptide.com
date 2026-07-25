@@ -1,13 +1,13 @@
-# 🌏 进出口贸易数据
+# 🌏 Import-Export Trade Data
 
-> 中国是全球最大的多肽API原料药出口国，占全球供应量的 **38%** 以上。本章汇总中国多肽API进出口数据，追踪贸易流向、出口价值变化及政策影响，并深入分析主要出口企业、目的地结构和贸易政策风险。
+> China is the world's largest exporter of peptide APIs, supplying **over 38%** of global volume. This chapter compiles China's peptide API import-export data, tracking trade flows, export value trends, and policy impacts, with in-depth analysis of major exporters, destination structures, and trade policy risks.
 
 ---
 
-## 1. 中国多肽API出口总值与年度数据（2018-2024）
+## 1. China Peptide API Export Value and Annual Data (2018–2024)
 
-| 年份 | 出口总额（$M） | 同比增速 | 出口总量（kg） | 平均单价（$/kg） | 占全球供应份额 |
-|------|--------------|----------|--------------|-----------------|---------------|
+| Year | Total Export Value ($M) | YoY Growth | Total Export Volume (kg) | Average Unit Price ($/kg) | Share of Global Supply |
+|:----:|:----------------------:|:----------:|:------------------------:|:------------------------:|:---------------------:|
 | 2018 | 620 | — | 320 | 1,938 | 22% |
 | 2019 | 680 | +9.7% | 340 | 2,000 | 24% |
 | 2020 | 880 | +29.4% | 360 | 2,445 | 28% |
@@ -16,145 +16,145 @@
 | 2023 | 1,580 | +19.7% | 410 | 3,854 | 36% |
 | 2024 | 1,820 | +15.2% | 433 | 4,203 | 38% |
 
-!!! note "关键发现"
-    2018-2024年，中国多肽API出口总值 **CAGR达19.7%**，从$620M增长至$1.82B。值得关注的是：
-    - **出口单价提升显著**：从2018年的$1,938/kg增至2024年的$4,203/kg（+117%），说明产品结构向高价值长链多肽转移
-    - **出口量增速放缓**：2023-2024年出口量增速趋缓（2023年甚至同比下降3.5%），反应产能瓶颈制约了量的增长
-    - **单价驱动的价值增长**：2020年后的价值增长主要来自单价提升而非出口量扩张
+!!! note "Key Findings"
+    Between 2018 and 2024, China's peptide API export value grew at a **CAGR of 19.7%**, from $620M to $1.82B. Notable observations:
+    - **Significant unit price appreciation**: From $1,938/kg in 2018 to $4,203/kg in 2024 (+117%), reflecting a product mix shift toward higher-value long-chain peptides
+    - **Volume growth slowing**: Export volume growth moderated in 2023–2024 (with 2023 even seeing a 3.5% year-on-year decline), indicating capacity constraints limiting volume expansion
+    - **Value growth driven by unit price**: Post-2020, value growth has come primarily from unit price increases rather than volume expansion
 
 ---
 
-## 2. 出口目的地分布（2024年）
+## 2. Export Destination Distribution (2024)
 
-### 2024年Top 10出口目的地
+### Top 10 Export Destinations (2024)
 
-| 排名 | 目的地/地区 | 出口额（$M） | 占比 | 同比增速 | 主要需求品种 |
-|------|------------|-------------|------|----------|-------------|
-| 1 | **美国** | 620 | 34.1% | +22% | GLP-1 API、美容肽中间体 |
-| 2 | **欧盟** | 420 | 23.1% | +12% | 司美格鲁肽中间体、利拉鲁肽API |
-| 3 | **印度** | 290 | 15.9% | +28% | GLP-1 API、非GLP-1仿制药API |
-| 4 | **日本** | 180 | 9.9% | +8% | 美容肽、功能性食品肽 |
-| 5 | **韩国** | 95 | 5.2% | +18% | 化妆品肽、GLP-1临床API |
-| 6 | **瑞士** | 55 | 3.0% | +5% | 高端定制肽 |
-| 7 | **巴西** | 32 | 1.8% | +25% | 利拉鲁肽仿制药API |
-| 8 | **澳大利亚** | 25 | 1.4% | +15% | 研究级多肽 |
-| 9 | **俄罗斯** | 20 | 1.1% | +30% | 胸腺法新等免疫多肽 |
-| 10 | **以色列** | 18 | 1.0% | +10% | 创新药临床阶段多肽 |
-| | **Top 10合计** | **1,755** | **96.4%** | — | — |
-| | **其他** | 65 | 3.6% | — | — |
+| Rank | Destination / Region | Export Value ($M) | Share | YoY Growth | Key Product Demand |
+|:----:|:-------------------:|:-----------------:|:----:|:----------:|--------------------|
+| 1 | **United States** | 620 | 34.1% | +22% | GLP-1 APIs, cosmetic peptide intermediates |
+| 2 | **European Union** | 420 | 23.1% | +12% | Semaglutide intermediates, Liraglutide API |
+| 3 | **India** | 290 | 15.9% | +28% | GLP-1 APIs, non-GLP-1 generic APIs |
+| 4 | **Japan** | 180 | 9.9% | +8% | Cosmetic peptides, functional food peptides |
+| 5 | **South Korea** | 95 | 5.2% | +18% | Cosmetic peptides, GLP-1 clinical APIs |
+| 6 | **Switzerland** | 55 | 3.0% | +5% | High-end custom peptides |
+| 7 | **Brazil** | 32 | 1.8% | +25% | Liraglutide generic API |
+| 8 | **Australia** | 25 | 1.4% | +15% | Research-grade peptides |
+| 9 | **Russia** | 20 | 1.1% | +30% | Thymalfasin and other immune peptides |
+| 10 | **Israel** | 18 | 1.0% | +10% | Innovative drug clinical-stage peptides |
+| | **Top 10 Total** | **1,755** | **96.4%** | — | — |
+| | **Other** | 65 | 3.6% | — | — |
 
-### 目的地增长趋势（2020-2024）
+### Destination Growth Trends (2020–2024)
 
-| 目的地 | 2020（$M） | 2021（$M） | 2022（$M） | 2023（$M） | 2024（$M） | CAGR |
-|--------|-----------|-----------|-----------|-----------|-----------|------|
-| 美国 | 260 | 320 | 440 | 510 | 620 | 24.3% |
-| 欧盟 | 230 | 260 | 340 | 380 | 420 | 16.3% |
-| 印度 | 100 | 130 | 180 | 230 | 290 | 30.5% |
-| 日本 | 110 | 130 | 150 | 165 | 180 | 13.1% |
-| 韩国 | 40 | 50 | 65 | 80 | 95 | 24.1% |
-| 瑞士 | 25 | 30 | 38 | 48 | 55 | 21.7% |
-| 巴西 | 8 | 12 | 18 | 25 | 32 | 41.4% |
-| 澳大利亚 | 10 | 12 | 16 | 20 | 25 | 25.7% |
-
----
-
-## 3. 主要出口企业及出口规模（2024年估算）
-
-| 排名 | 企业 | 多肽API出口额（$M） | 主要出口品种 | 主要出口目的地 | 出口占比 |
-|------|------|-------------------|-------------|--------------|---------|
-| 1 | **药明康德**（WuXi Tides） | ~380 | GLP-1 API、定制多肽 | 美国、欧盟 | 21% |
-| 2 | **诺泰生物** | ~280 | 司美格鲁肽、替尔泊肽API | 美国、印度 | 15% |
-| 3 | **圣诺生物** | ~120 | 美容肽、GLP-1仿制药API | 日本、韩国、美国 | 7% |
-| 4 | **翰宇药业** | ~110 | 利拉鲁肽、特利加压素API | 欧盟、美国 | 6% |
-| 5 | **金斯瑞** | ~95 | 研究级多肽、定制合成 | 美国、欧盟 | 5% |
-| 6 | **奥锐特** | ~80 | GLP-1中间体、特色API | 印度、欧盟 | 4% |
-| 7 | **双成药业** | ~45 | 胸腺法新、生长抑素API | 俄罗斯、印度 | 2.5% |
-| 8 | **吉尔生化** | ~40 | 短链美容肽、中间体 | 日本、韩国 | 2.2% |
-| 9 | **昂博制药** | ~35 | 中链治疗性多肽 | 美国 | 1.9% |
-| 10 | **中肽生化** | ~30 | 短链定制肽 | 美国、欧盟 | 1.6% |
-| | **Top 10合计** | **~1,215** | — | — | **66.8%** |
-| | **其他企业** | ~605 | 多品种 | 多地区 | 33.2% |
-
-!!! tip "行业集中度分析"
-    中国多肽API出口市场集中度较高，Top 10企业占出口总额的66.8%。药明康德和诺泰生物两家即贡献了36%的出口额，反映出头部CDMO的竞争优势和规模效应。中小企业主要集中在美容肽、短链研究级多肽等细分市场。
+| Destination | 2020 ($M) | 2021 ($M) | 2022 ($M) | 2023 ($M) | 2024 ($M) | CAGR |
+|:-----------:|:---------:|:---------:|:---------:|:---------:|:---------:|:----:|
+| United States | 260 | 320 | 440 | 510 | 620 | 24.3% |
+| European Union | 230 | 260 | 340 | 380 | 420 | 16.3% |
+| India | 100 | 130 | 180 | 230 | 290 | 30.5% |
+| Japan | 110 | 130 | 150 | 165 | 180 | 13.1% |
+| South Korea | 40 | 50 | 65 | 80 | 95 | 24.1% |
+| Switzerland | 25 | 30 | 38 | 48 | 55 | 21.7% |
+| Brazil | 8 | 12 | 18 | 25 | 32 | 41.4% |
+| Australia | 10 | 12 | 16 | 20 | 25 | 25.7% |
 
 ---
 
-## 4. 中国多肽API进口数据
+## 3. Major Exporters and Export Scale (2024 Estimated)
 
-### 进口年度数据（2018-2024）
+| Rank | Company | Peptide API Export Value ($M) | Key Export Products | Main Destinations | Export Share |
+|:----:|:-------:|:----------------------------:|:------------------:|:-----------------:|:-----------:|
+| 1 | **WuXi AppTec** (WuXi Tides) | ~380 | GLP-1 APIs, custom peptides | US, EU | 21% |
+| 2 | **Sinopeptide** | ~280 | Semaglutide, Tirzepatide APIs | US, India | 15% |
+| 3 | **Shenggene** | ~120 | Cosmetic peptides, GLP-1 generic APIs | Japan, South Korea, US | 7% |
+| 4 | **Hybio** | ~110 | Liraglutide, Terlipressin APIs | EU, US | 6% |
+| 5 | **GenScript** | ~95 | Research-grade peptides, custom synthesis | US, EU | 5% |
+| 6 | **Aurisco** | ~80 | GLP-1 intermediates, specialty APIs | India, EU | 4% |
+| 7 | **Shuangcheng Pharma** | ~45 | Thymalfasin, Somatostatin APIs | Russia, India | 2.5% |
+| 8 | **GL Biochem** | ~40 | Short-chain cosmetic peptides, intermediates | Japan, South Korea | 2.2% |
+| 9 | **AmbioPharm** | ~35 | Medium-chain therapeutic peptides | US | 1.9% |
+| 10 | **CPC Scientific** | ~30 | Short-chain custom peptides | US, EU | 1.6% |
+| | **Top 10 Total** | **~1,215** | — | — | **66.8%** |
+| | **Other Companies** | ~605 | Multiple product types | Multiple regions | 33.2% |
 
-| 年份 | 进口总额（$M） | 同比增速 | 主要来源国 | 主要品种 |
-|------|--------------|----------|-----------|----------|
-| 2018 | 180 | — | 瑞士、美国 | 专利保护期创新药API |
-| 2019 | 195 | +8.3% | 瑞士、美国、比利时 | 创新多肽API |
-| 2020 | 210 | +7.7% | 瑞士、美国、比利时 | 专利保护期内创新药API |
-| 2021 | 230 | +9.5% | 瑞士、美国、丹麦 | 司美格鲁肽原研API |
-| 2022 | 260 | +13.0% | 瑞士、比利时、丹麦 | 创新多肽药物进口API |
-| 2023 | 240 | -7.7% | 瑞士、美国 | 进口开始替代化 |
-| 2024 | 220 | -8.3% | 瑞士、美国 | 国产替代加速 |
-
-### 进口来源国结构（2024年）
-
-| 来源国 | 进口额（$M） | 占比 | 主要品种 |
-|--------|-------------|------|----------|
-| **瑞士** | 98 | 44.5% | Bachem高端长链肽、创新药API |
-| **美国** | 62 | 28.2% | 专利保护期创新多肽API |
-| **丹麦** | 28 | 12.7% | 诺和诺德原研GLP-1 API |
-| **比利时** | 18 | 8.2% | 创新药临床阶段API |
-| **其他** | 14 | 6.4% | 特种多肽、诊断用肽 |
-
-!!! tip "进口替代趋势"
-    中国多肽API进口自2022年达到$260M峰值后开始回落，2024年降至$220M（较峰值下降15.4%）。进口替代加速主要受以下因素驱动：
-    - 中国GMP产能提升满足本土需求
-    - 药明康德、诺泰生物取得多家跨国药企的API供应合同
-    - 本土仿制药企业自建API产能
-    - CDE接受国产API替代进口API的关联审评
+!!! tip "Industry Concentration"
+    China's peptide API export market is moderately concentrated, with the top 10 companies accounting for 66.8% of total export value. WuXi AppTec and Sinopeptide alone contribute 36% of exports, reflecting the competitive advantages and scale effects of top-tier CDMOs. SMEs are primarily active in niche markets such as cosmetic peptides and short-chain research-grade peptides.
 
 ---
 
-## 5. 贸易政策与地缘政治影响
+## 4. China Peptide API Import Data
 
-| 政策/事件 | 时间 | 影响评估 | 应对策略 |
-|-----------|------|----------|----------|
-| 美国《生物安全法案》（BIOSECURE Act）讨论 | 2024-2025 | 中长期或将限制部分中国CDMO承接美国政府资助项目 | 头部CDMO加速海外建厂（新加坡、欧洲） |
-| 中国《药品管理法》修订（API关联审评） | 2020 | 提升API出口合规门槛，利好GMP合规企业 | 合规企业加速获取FDA/EMA/PMDA认证 |
-| EU API进口新规（GMP等效性声明） | 2023 | 要求第三国API出口欧盟需等效性声明 | 头部企业提前通过欧盟GMP现场检查 |
-| 印度多肽API关税调整 | 2024 | 对进口GLP-1 API征收10%关税，鼓励本土化 | 中国企业在印度设立合资厂 |
-| 美国301关税（对华加征） | 2025（拟议） | 拟对多肽API额外加征7.5-25%关税 | 供应链重构，第三国转口布局 |
-| 欧盟FMD（药品防伪指令） | 2025（全面实施） | 要求每批次API具有唯一标识码 | 投资追溯系统，增加合规成本 |
-| 印度PLI多肽计划 | 2024启动 | 印度政府补贴本土多肽API产能建设 | 中国对印出口增速或将趋缓 |
-| RCEP框架下的原产地规则 | 2022生效 | 中日韩间多肽原料药关税优惠 | 对日韩出口竞争力提升 |
+### Annual Import Data (2018–2024)
 
-### 贸易政策量化影响评估
+| Year | Total Import Value ($M) | YoY Growth | Key Source Countries | Key Products |
+|:----:|:----------------------:|:----------:|:-------------------:|:------------|
+| 2018 | 180 | — | Switzerland, US | Patent-protected innovative drug APIs |
+| 2019 | 195 | +8.3% | Switzerland, US, Belgium | Innovative peptide APIs |
+| 2020 | 210 | +7.7% | Switzerland, US, Belgium | Patent-protected innovative drug APIs |
+| 2021 | 230 | +9.5% | Switzerland, US, Denmark | Semaglutide originator API |
+| 2022 | 260 | +13.0% | Switzerland, Belgium, Denmark | Innovative peptide drug imported APIs |
+| 2023 | 240 | −7.7% | Switzerland, US | Import substitution beginning |
+| 2024 | 220 | −8.3% | Switzerland, US | Import substitution accelerating |
 
-| 政策情景 | 对中国多肽API出口影响 | 概率评估 | 时间窗口 |
-|----------|---------------------|---------|---------|
-| 基准情景（现行政策延续） | 2025E出口$2.1-2.3B | 55% | 2025-2027 |
-| 贸易摩擦加剧（美国关税25%） | 对美出口下降15-30% | 25% | 2025-2026 |
-| 印度本土化加速（PLI效果显现） | 对印出口增速从28%降至5-10% | 15% | 2026-2028 |
-| 最不利情景（双线冲击） | 总出口下降10-20% | 5% | 2026-2027 |
+### Import Source Country Breakdown (2024)
 
----
+| Source Country | Import Value ($M) | Share | Key Products |
+|:--------------:|:-----------------:|:----:|:-------------|
+| **Switzerland** | 98 | 44.5% | Bachem high-end long-chain peptides, innovative drug APIs |
+| **United States** | 62 | 28.2% | Patent-protected innovative peptide APIs |
+| **Denmark** | 28 | 12.7% | Novo Nordisk originator GLP-1 APIs |
+| **Belgium** | 18 | 8.2% | Innovative drug clinical-stage APIs |
+| **Other** | 14 | 6.4% | Specialty peptides, diagnostic-grade peptides |
 
-## 6. 贸易展望（2025-2027）
-
-| 年份 | 预计出口额（$M） | 增速 | 核心逻辑 |
-|------|-----------------|------|----------|
-| 2025E | 2,100-2,300 | +15-20% | GLP-1 API出口量持续增长，高价值品种占比提升 |
-| 2026E | 2,500-2,800 | +12-18% | 司美格鲁肽中国专利到期，仿制药API出口激增 |
-| 2027E | 2,800-3,200 | +10-15% | 印度/欧洲本土产能逐步释放，增速放缓但仍保持领先 |
-
-### 分品种出口展望
-
-| 品种类别 | 2024出口额（$M） | 2027E出口额（$M） | CAGR | 核心驱动 |
-|----------|-----------------|------------------|------|----------|
-| GLP-1 API | 680 | 1,450 | 28.7% | 专利到期后仿制药API出口激增 |
-| 美容肽中间体 | 250 | 310 | 7.4% | 化妆品市场稳步增长 |
-| 非GLP-1治疗性API | 320 | 380 | 5.9% | 经典品种稳定需求 |
-| 研究级多肽 | 180 | 200 | 3.6% | 市场竞争加剧，单价下降 |
-| 保健食品肽 | 130 | 155 | 6.0% | 日本/东南亚功能性食品需求 |
+!!! tip "Import Substitution Trend"
+    China's peptide API imports peaked at $260M in 2022 and have since declined, reaching $220M in 2024 (down 15.4% from peak). The accelerating import substitution is driven by:
+    - Improved domestic GMP capacity meeting local demand
+    - WuXi AppTec and Sinopeptide securing API supply contracts with multinational pharma companies
+    - Domestic generic manufacturers building captive API capacity
+    - CDE acceptance of domestic API substitution for imported APIs through joint review
 
 ---
 
-> **数据来源**：中国海关总署HS编码2937（多肽激素类）、2934（其他多肽）进出口数据。出口额基于FOB（船上交货价）统计。企业级出口数据为基于公开信息及行业协会数据的合理估算。如需按HS编码、供应商或化合物维度定制进出口数据分析——欢迎访问 [塞诺生物进出口贸易数据服务](https://senopeptide.com) 获取专属贸易数据服务，包括全球多肽API贸易流地图和竞争对手出口追踪。
+## 5. Trade Policy and Geopolitical Impacts
+
+| Policy / Event | Timing | Impact Assessment | Response Strategy |
+|:---------------|:------:|:------------------|:------------------|
+| US BIOSECURE Act Debate | 2024–2025 | Medium- to long-term may restrict some China CDMOs from US government-funded projects | Top CDMOs accelerating overseas plant construction (Singapore, Europe) |
+| China Drug Administration Law Revision (API Joint Review) | 2020 | Raised API export compliance threshold; benefits GMP-compliant companies | Compliant firms accelerating FDA/EMA/PMDA certification acquisition |
+| EU API Import New Rules (GMP Equivalence Declaration) | 2023 | Third-country API exports to EU require equivalence declaration | Top firms passing EU GMP site inspections early |
+| India Peptide API Tariff Adjustment | 2024 | 10% tariff on imported GLP-1 APIs to encourage localization | Chinese companies establishing joint ventures in India |
+| US Section 301 Tariffs (on China) | 2025 (proposed) | Proposed additional 7.5–25% tariffs on peptide APIs | Supply chain restructuring; third-country transshipment planning |
+| EU FMD (Falsified Medicines Directive) | 2025 (full implementation) | Requires unique identifier on each batch of API | Investment in traceability systems; increased compliance costs |
+| India PLI Peptide Scheme | 2024 launch | Indian government subsidies for domestic peptide API capacity | China's export growth rate to India may moderate |
+| RCEP Rules of Origin | 2022 effective | Tariff preferences for peptide APIs among China, Japan, South Korea | Enhanced export competitiveness to Japan and South Korea |
+
+### Trade Policy Quantitative Impact Assessment
+
+| Policy Scenario | Impact on China Peptide API Exports | Probability | Time Window |
+|:----------------|:-----------------------------------:|:----------:|:-----------:|
+| Baseline (Current Policies Continue) | 2025E exports $2.1–2.3B | 55% | 2025–2027 |
+| Escalated Trade Friction (US Tariffs 25%) | Exports to US decline 15–30% | 25% | 2025–2026 |
+| India Localization Accelerates (PLI Takes Effect) | Export growth to India drops from 28% to 5–10% | 15% | 2026–2028 |
+| Worst Case (Dual Shock) | Total exports decline 10–20% | 5% | 2026–2027 |
+
+---
+
+## 6. Trade Outlook (2025–2027)
+
+| Year | Estimated Export Value ($M) | Growth Rate | Core Rationale |
+|:----:|:--------------------------:|:-----------:|:---------------|
+| 2025E | 2,100–2,300 | +15–20% | GLP-1 API export volume continues growing; higher-value products increase share |
+| 2026E | 2,500–2,800 | +12–18% | Semaglutide China patent expires; generic API exports surge |
+| 2027E | 2,800–3,200 | +10–15% | India/Europe domestic capacity gradually releases; growth moderates but China stays ahead |
+
+### Product-Level Export Outlook
+
+| Product Category | 2024 Export Value ($M) | 2027E Export Value ($M) | CAGR | Core Driver |
+|:-----------------|:---------------------:|:----------------------:|:----:|:------------|
+| GLP-1 APIs | 680 | 1,450 | 28.7% | Post-patent-expiry generic API export surge |
+| Cosmetic Peptide Intermediates | 250 | 310 | 7.4% | Steady cosmetics market growth |
+| Non-GLP-1 Therapeutic APIs | 320 | 380 | 5.9% | Stable demand for classic products |
+| Research-Grade Peptides | 180 | 200 | 3.6% | Intensified market competition; unit price decline |
+| Health Food Peptides | 130 | 155 | 6.0% | Functional food demand in Japan/Southeast Asia |
+
+---
+
+> **Data Sources**: China General Administration of Customs HS codes 2937 (peptide hormones) and 2934 (other peptides) import-export statistics. Export values based on FOB (Free on Board) reporting. Company-level export data are reasonable estimates based on public information and industry association data. For custom import-export data analysis by HS code, supplier, or compound — visit the [dedicated trade data service](https://senopeptide.com/about/) for exclusive trade intelligence, including global peptide API trade flow maps and competitor export tracking.

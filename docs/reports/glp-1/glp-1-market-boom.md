@@ -1,172 +1,172 @@
-# 💉 GLP-1市场爆发分析（2023-2030）
+# 💉 GLP-1 Market Boom Analysis (2023-2030)
 
-> **报告编号**：MKI-GLP1-2026-001 | **发布日期**：2026年7月  
-> **覆盖范围**：GLP-1受体激动剂全球销售数据、适应证扩展、竞争格局
-
----
-
-## 一、GLP-1市场全景
-
-GLP-1受体激动剂（GLP-1 RAs）已成为全球医药市场有史以来增长最快的药物类别之一。2024年GLP-1类药物全球销售额突破 **$36B**，占全多肽市场的 **55%**，预计2028年将达 **$65B+**。
-
-!!! warning "市场里程碑"
-    - 2023年：司美格鲁肽全年销售额 **$212亿**，超越K药（Keytruda）成为全球最畅销药品
-    - 2024年：替尔泊肽肥胖适应证（Zepbound）放量，全年销售 **$115亿**
-    - 2025E：口服司美格鲁肽销售额有望突破 **$30B**
+> **Report ID**: MKI-GLP1-2026-001 | **Release Date**: July 2026  
+> **Coverage**: GLP-1 receptor agonist global sales data, indication expansion, competitive landscape
 
 ---
 
-## 二、作用机制与产品演变
+## 1. GLP-1 Market Panorama
 
-### 2.1 GLP-1/GIP双靶机制
+GLP-1 receptor agonists (GLP-1 RAs) have become one of the fastest-growing drug categories in global pharmaceutical history. In 2024, GLP-1 drug global sales surpassed **$36B**, accounting for **55%** of the total peptide market, projected to exceed **$65B+** by 2028.
 
-| 靶点组合 | 代表药物 | 公司 | 获批年份 | 减重效果（vs 安慰剂） |
-|----------|---------|------|---------|---------------------|
-| GLP-1单靶 | 司美格鲁肽 | Novo Nordisk | 2017（T2D）/2021（Obesity） | -15% @68周 |
-| GIP/GLP-1双靶 | 替尔泊肽 | Eli Lilly | 2022（T2D）/2023（Obesity） | -22.5% @72周 |
-| GCG/GLP-1双靶 | 玛仕度肽 | 信达生物 | NDA审评中 | -15.4% @48周 |
-| GIP/GLP-1/GCG三靶 | Retatrutide | Eli Lilly | III期进行中 | -24.2% @48周（II期） |
-| 口服GLP-1 | Rybelsus（司美格鲁肽） | Novo Nordisk | 2019（T2D） | -5.4% @26周（降糖） |
-
-### 2.2 每周一次制剂的优势
-
-| 参数 | 每日注射 | 每周注射 | 每日口服 | 优势 |
-|------|---------|---------|---------|------|
-| 依从性 | 低 | 高 | 中 | 周制剂依从性最高 |
-| 血药波动 | 大 | 平稳 | 小 | 周制剂峰谷比低 |
-| 用量 | 1次/日 | 1次/周 | 1次/日 | 周制剂年注射52次 vs 365次 |
-| 生物利用度 | 100% | ~55% | ~1% | 口服制剂吸收率极低 |
+!!! warning "Market Milestones"
+    - 2023: Semaglutide annual sales **$21.2B**, surpassing Keytruda as the world's best-selling drug
+    - 2024: Tirzepatide obesity indication (Zepbound) volume ramp, full-year sales **$11.5B**
+    - 2025E: Oral semaglutide sales expected to break **$3.0B**
 
 ---
 
-## 三、全球销售数据分析
+## 2. Mechanism of Action and Product Evolution
 
-### 3.1 主要GLP-1药物全球销售额（2023-2025E）
+### 2.1 GLP-1/GIP Dual-Target Mechanism
 
-| 药物 | 品牌名 | 公司 | 2023（$B） | 2024（$B） | 2025E（$B） | CAGR |
-|------|--------|------|-----------|-----------|-----------|------|
-| 司美格鲁肽 | Ozempic | Novo Nordisk | $9.6 | $12.8 | $15.5 | +27% |
-| 司美格鲁肽 | Wegovy | Novo Nordisk | $4.5 | $8.4 | $12.0 | +63% |
-| 司美格鲁肽口服 | Rybelsus | Novo Nordisk | $2.3 | $2.8 | $3.5 | +23% |
-| 替尔泊肽 | Mounjaro | Eli Lilly | $5.2 | $8.5 | $12.0 | +52% |
-| 替尔泊肽 | Zepbound | Eli Lilly | $0.2 | $3.0 | $7.5 | — |
-| 度拉糖肽 | Trulicity | Eli Lilly | $6.3 | $5.5 | $4.5 | -15% |
-| 利拉鲁肽 | Victoza/Saxenda | Novo Nordisk | $1.8 | $1.5 | $1.2 | -18% |
-| **合计** | — | — | **$29.9** | **$42.5** | **$56.2** | **+37%** |
+| Target Combination | Representative Drug | Company | Approval Year | Weight Loss (vs Placebo) |
+|-------------------|--------------------|---------|--------------|------------------------|
+| GLP-1 mono-target | Semaglutide | Novo Nordisk | 2017 (T2D) / 2021 (Obesity) | -15% @ 68 weeks |
+| GIP/GLP-1 dual-target | Tirzepatide | Eli Lilly | 2022 (T2D) / 2023 (Obesity) | -22.5% @ 72 weeks |
+| GCG/GLP-1 dual-target | Mazdutide | Innovent Biologics | NDA under review | -15.4% @ 48 weeks |
+| GIP/GLP-1/GCG triple-target | Retatrutide | Eli Lilly | Phase III ongoing | -24.2% @ 48 weeks (Phase II) |
+| Oral GLP-1 | Rybelsus (semaglutide) | Novo Nordisk | 2019 (T2D) | -5.4% @ 26 weeks (glycemic) |
 
-!!! tip "关键发现"
-    司美格鲁肽系列（Ozempic+Wegovy+Rybelsus）2024年合计销售额约 **$24B**，占GLP-1总市场的 **57%**。替尔泊肽系列（Mounjaro+Zepbound）2024年合计 **$11.5B**，占比 **27%**。两巨头合计占 **84%**。
+### 2.2 Advantages of Once-Weekly Formulations
 
-### 3.2 中国GLP-1市场规模
-
-| 年份 | 中国GLP-1市场（¥B） | 同比增长 | 主力产品 |
-|------|--------------------|---------|---------|
-| 2020 | ¥3.8 | — | 利拉鲁肽、度拉糖肽 |
-| 2021 | ¥5.2 | +36.8% | 度拉糖肽纳入医保 |
-| 2022 | ¥8.5 | +63.5% | 司美格鲁肽纳入医保 |
-| 2023 | ¥13.8 | +62.4% | 司美格鲁肽、利拉鲁肽 |
-| 2024 | ¥19.5 | +41.3% | 司美格鲁肽、替尔泊肽 |
-| 2025E | ¥28.0 | +43.6% | 国产GLP-1 + 进口双轮驱动 |
+| Parameter | Daily Injection | Weekly Injection | Daily Oral | Advantage |
+|-----------|----------------|-----------------|-----------|-----------|
+| Compliance | Low | High | Medium | Weekly formulation has highest compliance |
+| Blood Drug Fluctuation | Large | Stable | Small | Weekly formulation has low peak-to-trough ratio |
+| Dosage Frequency | 1x/day | 1x/week | 1x/day | Weekly: 52 injections/year vs 365 |
+| Bioavailability | 100% | ~55% | ~1% | Oral formulation absorption rate extremely low |
 
 ---
 
-## 四、适应证扩展图谱
+## 3. Global Sales Data Analysis
 
-GLP-1药物正从单一的降血糖药物，向多种心血管代谢疾病的全能药物进化：
+### 3.1 Major GLP-1 Drug Global Sales (2023-2025E)
 
-### 4.1 已获批及开发中的适应证
+| Drug | Brand Name | Company | 2023 ($B) | 2024 ($B) | 2025E ($B) | CAGR |
+|------|-----------|---------|-----------|-----------|-----------|------|
+| Semaglutide | Ozempic | Novo Nordisk | $9.6 | $12.8 | $15.5 | +27% |
+| Semaglutide | Wegovy | Novo Nordisk | $4.5 | $8.4 | $12.0 | +63% |
+| Semaglutide Oral | Rybelsus | Novo Nordisk | $2.3 | $2.8 | $3.5 | +23% |
+| Tirzepatide | Mounjaro | Eli Lilly | $5.2 | $8.5 | $12.0 | +52% |
+| Tirzepatide | Zepbound | Eli Lilly | $0.2 | $3.0 | $7.5 | — |
+| Dulaglutide | Trulicity | Eli Lilly | $6.3 | $5.5 | $4.5 | -15% |
+| Liraglutide | Victoza/Saxenda | Novo Nordisk | $1.8 | $1.5 | $1.2 | -18% |
+| **Total** | — | — | **$29.9** | **$42.5** | **$56.2** | **+37%** |
 
-| 适应证 | 司美格鲁肽 | 替尔泊肽 | 临床证据强度 |
-|--------|-----------|---------|-------------|
-| 2型糖尿病（T2D） | ✅ 已获批 | ✅ 已获批 | ★★★★★ |
-| 肥胖/超重 | ✅ 已获批 | ✅ 已获批 | ★★★★★ |
-| 心血管疾病（CVD） | ✅ SELECT研究阳性 | ⭕ III期 | ★★★★☆ |
-| 慢性肾病（CKD） | ✅ FLOW研究阳性 | ⭕ III期 | ★★★★☆ |
-| 非酒精性脂肪性肝炎（MASH） | ⭕ III期 | ⭕ III期 | ★★★☆☆ |
-| 射血分数保留性心衰（HFpEF） | ✅ STEP-HFpEF阳性 | ⭕ II期 | ★★★★☆ |
-| 阿尔茨海默病（AD） | ⭕ II期 | ⭕ II期 | ★★☆☆☆ |
-| 睡眠呼吸暂停综合征（OSA） | ✅ SURMOUNT-OSA阳性 | ✅ 已获批（2025） | ★★★★☆ |
-| 外周动脉疾病（PAD） | ⭕ II期 | — | ★★☆☆☆ |
+!!! tip "Key Findings"
+    Semaglutide series (Ozempic+Wegovy+Rybelsus) combined 2024 sales of approximately **$24B**, accounting for **57%** of the total GLP-1 market. Tirzepatide series (Mounjaro+Zepbound) combined 2024 sales of **$11.5B**, accounting for **27%**. The two giants together hold **84%**.
 
-### 4.2 适应证市场规模增量
+### 3.2 China GLP-1 Market Size
 
-| 适应证扩展 | 对应新增患者群（全球） | 2028E潜在新增市场（$B） |
-|-----------|---------------------|----------------------|
-| T2D（已覆盖） | 5.4亿 | $35（存量） |
-| 肥胖（已覆盖） | 8.9亿 | $50（快速增长） |
-| CVD | 5.2亿（心血管疾病史） | $12-15 |
-| CKD | 8.5亿（慢性肾病） | $8-10 |
-| MASH | 1.1亿（进展性MASH） | $5-8 |
-| HFpEF | 3,200万 | $3-5 |
-| OSA | 9.4亿（全球OSA患者） | $3-5 |
-| AD | 5,500万 | $2-5（不确定性强） |
+| Year | China GLP-1 Market (¥B) | YoY Growth | Leading Products |
+|------|------------------------|------------|-----------------|
+| 2020 | ¥3.8 | — | Liraglutide, Dulaglutide |
+| 2021 | ¥5.2 | +36.8% | Dulaglutide included in medical insurance |
+| 2022 | ¥8.5 | +63.5% | Semaglutide included in medical insurance |
+| 2023 | ¥13.8 | +62.4% | Semaglutide, Liraglutide |
+| 2024 | ¥19.5 | +41.3% | Semaglutide, Tirzepatide |
+| 2025E | ¥28.0 | +43.6% | Domestic GLP-1 + imported dual engine |
 
 ---
 
-## 五、中国GLP-1研发管线
+## 4. Indication Expansion Map
 
-### 5.1 国内GLP-1在研药物进展
+GLP-1 drugs are evolving from simple glucose-lowering agents toward multi-functional drugs for various cardiometabolic diseases:
 
-| 企业 | 药品代号/名称 | 靶点 | 适应证 | 当前阶段 |
-|------|-------------|------|--------|---------|
-| 信达生物 | 玛仕度肽（Mazdutide/IBI362） | GCG/GLP-1 | T2D+肥胖 | NDA |
-| 恒瑞医药 | 诺利糖肽（Noliglipin/HR170331） | GLP-1 | T2D+肥胖 | III期 |
-| 甘李药业 | GZR18 | GLP-1 | T2D+肥胖 | III期 |
-| 常山药业 | 艾本那肽（Ebnbapitide） | GLP-1 | T2D | III期 |
-| 豪森药业 | 聚乙二醇洛塞那肽 | GLP-1 | T2D | 已上市 |
-| 仁会生物 | 贝那鲁肽 | GLP-1（人源） | T2D+肥胖 | 已上市（肥胖获批） |
-| 翰宇药业 | 利拉鲁肽仿制 | GLP-1 | T2D | 已获批 |
-| 九源基因 | 司美格鲁肽仿制 | GLP-1 | T2D | III期 |
-| 丽珠集团 | 司美格鲁肽仿制 | GLP-1 | T2D | III期 |
-| 石药集团 | 司美格鲁肽仿制 | GLP-1 | T2D | III期 |
+### 4.1 Approved and Developing Indications
 
-### 5.2 中国GLP-1市场2025-2027年关键事件
+| Indication | Semaglutide | Tirzepatide | Clinical Evidence Strength |
+|-----------|------------|------------|--------------------------|
+| Type 2 Diabetes (T2D) | ✅ Approved | ✅ Approved | ★★★★★ |
+| Obesity/Overweight | ✅ Approved | ✅ Approved | ★★★★★ |
+| Cardiovascular Disease (CVD) | ✅ SELECT positive | ⭕ Phase III | ★★★★☆ |
+| Chronic Kidney Disease (CKD) | ✅ FLOW positive | ⭕ Phase III | ★★★★☆ |
+| Non-Alcoholic Steatohepatitis (MASH) | ⭕ Phase III | ⭕ Phase III | ★★★☆☆ |
+| Heart Failure with Preserved Ejection Fraction (HFpEF) | ✅ STEP-HFpEF positive | ⭕ Phase II | ★★★★☆ |
+| Alzheimer's Disease (AD) | ⭕ Phase II | ⭕ Phase II | ★★☆☆☆ |
+| Obstructive Sleep Apnea (OSA) | ✅ SURMOUNT-OSA positive | ✅ Approved (2025) | ★★★★☆ |
+| Peripheral Artery Disease (PAD) | ⭕ Phase II | — | ★★☆☆☆ |
 
-| 时间 | 事件 | 市场影响 |
-|------|------|---------|
-| 2025H2 | 玛仕度肽获批（预期） | 国产首个GCG/GLP-1双靶 |
-| 2025H2 | 利拉鲁肽仿制药上市 | 价格降至¥200-400/月 |
-| 2026H1 | 诺利糖肽获批（预期） | 国产GLP-1单靶 |
-| 2026H1 | 替尔泊肽中国肥胖适应证获批 | 进口双靶占据高端市场 |
-| 2026-2027 | 多个司美格鲁肽仿制药上市 | 仿制药价格战开始 |
-| 2027 | 口服司美格鲁肽中国获批（预期） | 口服GLP-1进入中国市场 |
+### 4.2 Indication Market Size Increment
+
+| Indication Expansion | Corresponding New Patient Population (Global) | 2028E Potential New Market ($B) |
+|--------------------|----------------------------------------------|--------------------------------|
+| T2D (covered) | 540 million | $35 (existing) |
+| Obesity (covered) | 890 million | $50 (fast growing) |
+| CVD | 520 million (CVD history) | $12-15 |
+| CKD | 850 million (CKD) | $8-10 |
+| MASH | 110 million (advanced MASH) | $5-8 |
+| HFpEF | 32 million | $3-5 |
+| OSA | 940 million (global OSA patients) | $3-5 |
+| AD | 55 million | $2-5 (high uncertainty) |
 
 ---
 
-## 六、供需紧张与产能瓶颈
+## 5. China GLP-1 R&D Pipeline
 
-### 6.1 GLP-1 API供需缺口
+### 5.1 Domestic GLP-1 Drug Candidates in Development
 
-| 年份 | 全球需求量（kg） | 全球供应量（kg） | 缺口（kg） | 产能利用率 |
-|------|----------------|----------------|-----------|-----------|
+| Company | Drug Code/Name | Target | Indication | Current Phase |
+|---------|--------------|--------|-----------|---------------|
+| Innovent Biologics | Mazdutide (IBI362) | GCG/GLP-1 | T2D+Obesity | NDA |
+| Hengrui Medicine | Noliglipin (HR170331) | GLP-1 | T2D+Obesity | Phase III |
+| Gan & Lee Pharma | GZR18 | GLP-1 | T2D+Obesity | Phase III |
+| Changshan Pharma | Ebnbapitide | GLP-1 | T2D | Phase III |
+| Hansoh Pharma | PEG-Loxenatide | GLP-1 | T2D | Marketed |
+| Renhui Biotech | Benaglutide | GLP-1 (human) | T2D+Obesity | Marketed (obesity approved) |
+| Hybio Pharma | Liraglutide generic | GLP-1 | T2D | Approved |
+| Jiuyuan Gene | Semaglutide generic | GLP-1 | T2D | Phase III |
+| Livzon Group | Semaglutide generic | GLP-1 | T2D | Phase III |
+| CSPC Pharma | Semaglutide generic | GLP-1 | T2D | Phase III |
+
+### 5.2 China GLP-1 Market 2025-2027 Key Events
+
+| Date | Event | Market Impact |
+|------|-------|--------------|
+| 2025 H2 | Mazdutide approval (expected) | First domestic GCG/GLP-1 dual target |
+| 2025 H2 | Liraglutide generic market entry | Price drops to ¥200-400/month |
+| 2026 H1 | Noliglipin approval (expected) | Domestic GLP-1 mono-target |
+| 2026 H1 | Tirzepatide China obesity indication approval | Imported dual target occupies premium market |
+| 2026-2027 | Multiple semaglutide generics launch | Generic price war begins |
+| 2027 | Oral semaglutide China approval (expected) | Oral GLP-1 enters China market |
+
+---
+
+## 6. Supply-Demand Tension and Capacity Bottlenecks
+
+### 6.1 GLP-1 API Supply-Demand Gap
+
+| Year | Global Demand (kg) | Global Supply (kg) | Gap (kg) | Capacity Utilization |
+|------|-------------------|-------------------|---------|-------------------|
 | 2023 | 6,500 | 5,800 | 700 | 89% |
 | 2024 | 12,000 | 10,200 | 1,800 | 85% |
 | 2025E | 20,000 | 16,000 | 4,000 | 80% |
 | 2026E | 28,000 | 25,000 | 3,000 | 89% |
 | 2028E | 45,000 | 45,000 | 0 | 100% |
 
-!!! warning "API瓶颈分析"
-    司美格鲁肽API的固相合成路线需要 **45-50步化学反应**，总收率仅 **1-3%**，产能扩张受限。替尔泊肽的合成路线更复杂（**60+步**），单批次生产周期长达 **3-4个月**。API供应已成为GLP-1行业发展的最大瓶颈。
+!!! warning "API Bottleneck Analysis"
+    Semaglutide API requires a solid-phase synthesis route of **45-50 chemical steps** with an overall yield of only **1-3%**, limiting capacity expansion. Tirzepatide's synthesis route is even more complex (**60+ steps**), with a single batch production cycle of up to **3-4 months**. API supply has become the biggest bottleneck for GLP-1 industry development.
 
-### 6.2 主要API制造商产能
+### 6.2 Major API Manufacturer Capacity
 
-| 企业 | GLP-1 API产能（kg/年） | 主要品种 |
-|------|----------------------|---------|
-| Novo Nordisk（自有） | 15,000 | 司美格鲁肽 |
-| Eli Lilly（自有） | 8,000 | 替尔泊肽 |
-| 药明康德 | 3,500 | 司美格鲁肽、替尔泊肽 |
-| 诺泰生物 | 2,000 | 司美格鲁肽API |
-| Bachem（瑞士） | 1,500 | 多品种 |
-| 其他中国CDMO | 4,000 | 仿制药API |
+| Company | GLP-1 API Capacity (kg/year) | Main Varieties |
+|---------|-----------------------------|----------------|
+| Novo Nordisk (in-house) | 15,000 | Semaglutide |
+| Eli Lilly (in-house) | 8,000 | Tirzepatide |
+| WuXi AppTec | 3,500 | Semaglutide, Tirzepatide |
+| Sinopeptide | 2,000 | Semaglutide API |
+| Bachem (Switzerland) | 1,500 | Multiple varieties |
+| Other China CDMOs | 4,000 | Generic API |
 
 ---
 
-## 七、全球销售额预测（2024-2030）
+## 7. Global Sales Forecast (2024-2030)
 
-### 7.1 GLP-1药物全球市场规模预测
+### 7.1 GLP-1 Drug Global Market Size Forecast
 
-| 年度 | 市场规模（$B） | 同比增长 | 注射剂占比 | 口服占比 | 仿制药占比 |
-|------|---------------|---------|-----------|---------|-----------|
+| Year | Market Size ($B) | YoY Growth | Injectable Share | Oral Share | Generic Share |
+|------|-----------------|-----------|----------------|-----------|--------------|
 | 2024 | $42.5 | +42% | 85% | 10% | 5% |
 | 2025E | $56.2 | +32% | 82% | 11% | 7% |
 | 2026E | $68.0 | +21% | 78% | 13% | 9% |
@@ -174,37 +174,37 @@ GLP-1药物正从单一的降血糖药物，向多种心血管代谢疾病的全
 | 2028E | $85.0 | +9% | 65% | 17% | 18% |
 | 2030E | $95.0 | — | 55% | 20% | 25% |
 
-### 7.2 各类GLP-1产品预测（2030E）
+### 7.2 GLP-1 Product Category Forecast (2030E)
 
-| 类别 | 2030E市场规模（$B） | 代表产品 |
-|------|-------------------|---------|
-| 注射型创新药 | $52 | 司美格鲁肽、替尔泊肽、Retatrutide |
-| 口服GLP-1 | $19 | 口服司美格鲁肽、口服替尔泊肽、Orforglipron |
-| GLP-1仿制药 | $24 | 利拉鲁肽仿制、司美格鲁肽仿制 |
-
----
-
-## 八、风险与挑战
-
-### 8.1 关键风险
-
-| 风险因素 | 影响程度 | 说明 |
-|---------|---------|------|
-| 供给侧瓶颈 | ★★★★★ | API产能限制市场增速 |
-| 专利诉讼 | ★★★★☆ | 司美格鲁肽美国专利2026年到期面临挑战 |
-| 仿制药价格竞争 | ★★★★☆ | 2026-2028年价格降幅30-50% |
-| 不良反应舆情 | ★★★☆☆ | 胃肠道不良反应、甲状腺C细胞肿瘤风险 |
-| 保险覆盖限制 | ★★★☆☆ | 肥胖药物保险覆盖不足 |
+| Category | 2030E Market Size ($B) | Representative Products |
+|----------|----------------------|------------------------|
+| Injectable innovative drugs | $52 | Semaglutide, Tirzepatide, Retatrutide |
+| Oral GLP-1 | $19 | Oral semaglutide, oral tirzepatide, Orforglipron |
+| GLP-1 generics | $24 | Liraglutide generic, Semaglutide generic |
 
 ---
 
-## 结论
+## 8. Risks and Challenges
 
-GLP-1市场正处于有史以来最火爆的医药市场增长周期。2024年全球市场规模已达 **$42.5B**，预计2030年将突破 **$95B**。适应证从T2D单线程扩展到肥胖、CVD、CKD、MASH等重磅领域，赋予市场持续性增长动力。API产能瓶颈和中国市场的爆发是中国企业当前最重要的两个结构性机遇。
+### 8.1 Key Risks
+
+| Risk Factor | Impact Level | Description |
+|------------|-------------|-------------|
+| Supply-side bottleneck | ★★★★★ | API capacity constraining market growth rate |
+| Patent litigation | ★★★★☆ | Semaglutide US patent expiration in 2026 facing challenges |
+| Generic price competition | ★★★★☆ | 2026-2028 price decline 30-50% |
+| Adverse event public opinion | ★★★☆☆ | GI adverse reactions, thyroid C-cell tumor risk |
+| Insurance coverage limitations | ★★★☆☆ | Obesity drug insurance coverage insufficient |
 
 ---
 
-!!! info "数据来源"
-    本报告数据基于诺和诺德、礼来公司年报（2023-2024）、Evaluate Pharma、Frost & Sullivan、药智网等公开渠道。GLP-1相关产业数据由SENO Biotechnology 行业研究院整理分析。
+## Conclusion
 
-    **GLP-1原料药供应咨询 → [联系塞诺生物](https://senopeptide.com)**。SENO Biotechnology 专业提供司美格鲁肽、替尔泊肽等GLP-1原料药及多肽CDMO服务，助力全球GLP-1供应链稳定发展。
+The GLP-1 market is experiencing the hottest pharmaceutical market growth cycle in history. The global market reached **$42.5B** in 2024 and is expected to surpass **$95B** by 2030. Indications have expanded from a T2D single track to obesity, CVD, CKD, MASH, and other major therapeutic areas, providing sustained growth momentum. API capacity bottlenecks and the explosion of China's market represent the two most important structural opportunities for Chinese companies today.
+
+---
+
+!!! info "Data Sources"
+    This report data is based on Novo Nordisk and Eli Lilly annual reports (2023-2024), Evaluate Pharma, Frost & Sullivan, Yaozhi.com, and other publicly available channels. GLP-1 related industry data compiled and analyzed by SENO Biotechnology Industry Research Institute.
+
+    **GLP-1 API Supply Inquiries → [Contact SENO Biotechnology](https://senopeptide.com/services/)**. SENO Biotechnology professionally provides semaglutide, tirzepatide, and other GLP-1 APIs along with peptide CDMO services, supporting stable development of the global GLP-1 supply chain.

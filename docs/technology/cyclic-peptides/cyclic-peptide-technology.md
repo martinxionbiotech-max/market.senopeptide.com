@@ -1,100 +1,100 @@
-# 🔄 环肽技术
+# 🔄 Cyclic Peptide Technology
 
-> 环肽（Cyclic Peptides）通过将线性多肽的 N端 与 C端 或侧链进行化学环化，赋予分子 **构象刚性**、**抗酶解稳定性** 和 **受体结合选择性**，是多肽药物开发中最有效的修饰策略之一。
-
----
-
-## 1. 环肽的核心优势
-
-| 优势维度 | 线性肽 | 环肽 | 改善幅度 |
-|----------|:------:|:----:|:--------:|
-| 代谢稳定性（血浆半衰期） | t₁/₂ < 30 min | t₁/₂ 2–24 h | **↑ 5–50倍** |
-| 构象自由度 | 高（随机卷曲） | 低（刚性结构） | **↓ 构象熵** |
-| 受体结合亲和力 | nM–μM | pM–nM | **↑ 10–1000倍** |
-| 口服潜力 | 极低 | 中等（环孢素: 30% BA） | **显著提升** |
-| 细胞膜穿透性 | 极低 | 部分环肽可穿透 | **有案例** |
-| 选择性 | 中等 | 高 | **↑ 脱靶效应降低** |
-
-!!! note "环肽的理化特性"
-    环化使分子的 **极性表面降低**、**柔韧性受限**、**构象骨架预组织**，这些变化共同提升了与靶标蛋白的结合亲和力。著名的环孢素（Cyclosporine A，11 aa 环肽）就是口服环肽的成功典范，口服生物利用度可达 **30%**，远超绝大多数线性多肽。
+> Cyclic peptides are formed by chemically cyclizing the N-terminus and C-terminus (or side chains) of linear peptides, conferring **conformational rigidity**, **proteolytic stability**, and **receptor binding selectivity**. Cyclization is one of the most effective modification strategies in peptide drug development.
 
 ---
 
-## 2. 环肽合成方法
+## 1. Core Advantages of Cyclic Peptides
 
-### 2.1 合成策略对比
+| Advantage Dimension | Linear Peptides | Cyclic Peptides | Improvement |
+|--------------------|:---------------:|:---------------:|:-----------:|
+| Metabolic Stability (Plasma Half-Life) | t₁/₂ < 30 min | t₁/₂ 2–24 h | **↑ 5–50×** |
+| Conformational Freedom | High (random coil) | Low (rigid structure) | **↓ Conformational entropy** |
+| Receptor Binding Affinity | nM–μM | pM–nM | **↑ 10–1000×** |
+| Oral Potential | Very low | Moderate (Cyclosporine: 30% BA) | **Significantly improved** |
+| Cell Membrane Permeability | Very low | Some cyclic peptides can penetrate | **Case-specific** |
+| Selectivity | Moderate | High | **↑ Reduced off-target effects** |
 
-| 环化方式 | 连接位点 | 实验难度 | 收率 | 适用场景 |
-|----------|---------|:--------:|:----:|---------|
-| **头-尾环化** | N端↔C端 | 中 | 30–70% | 一般环肽 |
-| **侧链-侧链环化** | 侧链基团（Lys/Asp等） | 中-高 | 20–50% | 桥接环肽 |
-| **头-侧链环化** | N端↔侧链（Lys侧链） | 中 | 30–60% | 选择环化 |
-| **侧链-尾环化** | 侧链↔C端 | 中 | 25–55% | 保护侧链环化 |
-| **二硫键环化** | Cys–Cys 二硫键 | 低 | 40–80% | 天然肽模拟 |
-| **点击化学环化** | 叠氮-炔基（CuAAC/SPAAC） | 中 | 50–90% | 正交合成 |
-
-### 2.2 工业化方法
-
-| 方法 | 设备要求 | 规模可达 | 纯度 | 成本 |
-|------|---------|:-------:|:----:|:----:|
-| 固相环化（on-resin） | 标准 SPPS 合成仪 | mg–10 g | 中 | 中 |
-| 液相稀释环化 | 反应釜 | 10 g–kg | 高 | 中-高 |
-| 伪稀释连续流 | 连续流反应器 | kg 级 | 很高 | 高 |
-| 酶促环化 | 酶反应器 | mg–g | 很高 | 高 |
-
-!!! tip "工业规模生产的挑战"
-    液相环化需 **高度稀释**（通常 <1 mM）以避免分子间聚合，这限制了规模经济性。连续流反应器通过精准控制混合与反应时间，可实现 **10–50 mM** 的高浓度环化，是工业化的理想方案。
+!!! note "Physicochemical Properties of Cyclic Peptides"
+    Cyclization reduces the molecule's **polar surface area**, restricts **flexibility**, and **pre-organizes the conformational backbone** — changes that collectively enhance binding affinity to target proteins. The well-known cyclosporine A (Cyclosporine A, an 11 aa cyclic peptide) is a successful example of an oral cyclic peptide, with oral bioavailability reaching **30%**, far exceeding the vast majority of linear peptides.
 
 ---
 
-## 3. 已上市关键环肽药物
+## 2. Cyclic Peptide Synthesis Methods
 
-| 药物（商品名） | 氨基酸数 | 环化类型 | 适应症 | 公司 | 2024销售额 |
-|--------------|:-------:|:--------:|--------|:----:|:---------:|
-| **环孢素 A**（Neoral®） | 11 aa | 头尾环化 | 免疫抑制 | 诺华 | ~$15亿 |
-| **奥曲肽**（Sandostatin®） | 8 aa | 二硫键环化+环化 | 肢端肥大症/NET | 诺华 | ~$12亿 |
-| **兰瑞肽**（Somatuline®） | 8 aa | 二硫键环化+环化 | 肢端肥大症/NET | Ipsen | ~$10亿 |
-| **卡非佐米**（Kyprolis®） | 4 aa | 环氧酮环化 | 多发性骨髓瘤 | 安进 | ~$13亿 |
-| **替柯加普肽**（Tezacaftor） | 修饰肽 | 多种环化 | 囊性纤维化 | Vertex | ~$12亿 |
-| **万古霉素** | 环状糖肽 | 多交叉环化 | 细菌感染 | 多家 | ~$15亿 |
-| **多黏菌素 B/E** | 环脂肽 | 环化 | 耐药菌感染 | 多家 | ~$5亿 |
-| **达托霉素** | 13 aa 环脂肽 | 环化 | 耐药菌感染 | 默克 | ~$10亿 |
-| **利那洛肽**（Linaclotide） | 14 aa | 二硫键环化 | IBS-C/CIC | 艾伯维 | ~$10亿+ |
-| **普利环肽**（Plecanatide） | 16 aa | 二硫键环化 | CIC | Bausch | ~$3亿 |
-| **Bicycle® 候选药物** | 10–15 aa | 双环化 | 肿瘤/炎症 | Bicycle Tx | 临床阶段 |
+### 2.1 Synthesis Strategy Comparison
 
-!!! tip "环肽药物占比"
-    截至2025年，全球已上市的 **~80个** 多肽药物中，约 **30个（38%）** 含有环状结构，贡献了多肽市场 **~50%** 的销售收入。环肽药物的平均年销售额是线性肽药物的 **约2.5倍**。
+| Cyclization Method | Connection Sites | Experimental Difficulty | Yield | Suitable Scenarios |
+|--------------------|:---------------:|:---------------------:|:----:|:------------------:|
+| **Head-to-Tail Cyclization** | N-term ↔ C-term | Medium | 30–70% | General cyclic peptides |
+| **Side Chain-to-Side Chain Cyclization** | Side chain groups (Lys/Asp etc.) | Medium–High | 20–50% | Bridged cyclic peptides |
+| **Head-to-Side Chain Cyclization** | N-term ↔ Side chain (Lys side chain) | Medium | 30–60% | Selective cyclization |
+| **Side Chain-to-Tail Cyclization** | Side chain ↔ C-term | Medium | 25–55% | Protected side chain cyclization |
+| **Disulfide Bond Cyclization** | Cys–Cys disulfide bond | Low | 40–80% | Natural peptide mimicry |
+| **Click Chemistry Cyclization** | Azide-alkyne (CuAAC/SPAAC) | Medium | 50–90% | Orthogonal synthesis |
 
----
+### 2.2 Industrial Methods
 
-## 4. 治疗应用领域
+| Method | Equipment Requirements | Achievable Scale | Purity | Cost |
+|:------:|:---------------------:|:---------------:|:-----:|:----:|
+| On-Resin Cyclization | Standard SPPS synthesizer | mg–10 g | Medium | Medium |
+| Liquid-Phase Dilution Cyclization | Reaction vessel | 10 g–kg | High | Mid–High |
+| Pseudo-Dilution Continuous Flow | Continuous flow reactor | kg scale | Very High | High |
+| Enzymatic Cyclization | Enzyme reactor | mg–g | Very High | High |
 
-| 治疗领域 | 代表环肽 | 机制 | 阶段 |
-|---------|---------|------|:----:|
-| **免疫抑制** | 环孢素 A | 抑制钙调神经磷酸酶 | ✅ 已上市 |
-| **肿瘤学** | 卡非佐米、PDC环肽载体 | 蛋白酶体抑制/靶向递送 | ✅ 已上市+临床 |
-| **抗感染** | 万古霉素、达托霉素 | 细胞壁合成抑制/膜破坏 | ✅ 已上市 |
-| **内分泌** | 奥曲肽、兰瑞肽 | 生长抑素受体激动 | ✅ 已上市 |
-| **胃肠道** | 利那洛肽、普利环肽 | GC-C 受体激动 | ✅ 已上市 |
-| **代谢性疾病** | 新型 GLP-1 环肽（研发中） | GLP-1 受体激动 | 🔬 I–II期 |
-| **抗炎/自身免疫** | α-MSH 环肽模拟物 | MC1R 激动 | 🔬 II期 |
-| **疼痛管理** | κ-阿片受体环肽 | κ-阿片受体激动 | 🔬 II期 |
-| **罕见病** | 多种环肽靶向治疗 | 蛋白-蛋白相互作用抑制 | 🔬 I–II期 |
+!!! tip "Industrial Scale-Up Challenge"
+    Liquid-phase cyclization requires **high dilution** (typically <1 mM) to avoid intermolecular polymerization, which limits scale economics. Continuous flow reactors, through precise control of mixing and reaction time, can achieve high-concentration cyclization at **10–50 mM**, making them the ideal solution for industrialization.
 
 ---
 
-## 5. 研发前沿
+## 3. Key Marketed Cyclic Peptide Drugs
 
-| 前沿方向 | 技术要点 | 代表平台/公司 |
-|---------|---------|-------------|
-| **双环肽（Bicycles®）** | 含双环核心的合成环肽库，高亲和+高选择性 | Bicycle Therapeutics，~$5B 估值 |
-| **环肽-药物偶联物** | 环肽作为靶向载体，偶联细胞毒性药物 | Bicycle, 多家 |
-| **口服环肽设计** | N-甲基化+侧链修饰提升口服利用度 | 环孢素改造/新设计 |
-| **环肽噬菌体展示** | 构建大容量环肽库，筛选Hit与Lead | Dyax（Shire/武田） |
-| **mRNA 展示环肽库** | 体外超高通量筛选 | Ra Pharmaceuticals (UCB) |
-| **AI/MI 辅助环肽设计** | 预测环化倾向、构象稳定性和ADME | 多个团队 |
+| Drug (Brand Name) | Amino Acid Count | Cyclization Type | Indication | Company | 2024 Sales |
+|:-----------------:|:---------------:|:----------------:|:----------:|:------:|:----------:|
+| **Cyclosporine A** (Neoral®) | 11 aa | Head-to-tail cyclization | Immunosuppression | Novartis | ~$1.5B |
+| **Octreotide** (Sandostatin®) | 8 aa | Disulfide + cyclic | Acromegaly / NET | Novartis | ~$1.2B |
+| **Lanreotide** (Somatuline®) | 8 aa | Disulfide + cyclic | Acromegaly / NET | Ipsen | ~$1.0B |
+| **Carfilzomib** (Kyprolis®) | 4 aa | Epoxyketone cyclization | Multiple myeloma | Amgen | ~$1.3B |
+| **Tezacaftor** | Modified peptide | Multiple cyclization | Cystic fibrosis | Vertex | ~$1.2B |
+| **Vancomycin** | Cyclic glycopeptide | Multi-cross cyclization | Bacterial infection | Multiple | ~$1.5B |
+| **Polymyxin B/E** | Cyclic lipopeptide | Cyclization | Drug-resistant infection | Multiple | ~$0.5B |
+| **Daptomycin** | 13 aa cyclic lipopeptide | Cyclization | Drug-resistant infection | Merck | ~$1.0B |
+| **Linaclotide** (Linzess) | 14 aa | Disulfide cyclization | IBS-C / CIC | AbbVie | ~$1.0B+ |
+| **Plecanatide** (Trulance) | 16 aa | Disulfide cyclization | CIC | Bausch | ~$0.3B |
+| **Bicycle® Candidates** | 10–15 aa | Bicyclization | Oncology / Inflammation | Bicycle Tx | Clinical stage |
+
+!!! tip "Cyclic Peptide Drug Share"
+    As of 2025, of the approximately **80** marketed peptide drugs globally, about **30 (38%)** contain cyclic structures, contributing **~50%** of total peptide market revenue. The average annual sales of cyclic peptide drugs are approximately **2.5×** that of linear peptide drugs.
 
 ---
 
-> **🔬 环肽 CDMO 服务**：塞诺生物（SENO Biotechnology）具备从 mg 级环肽工艺开发到 kg 级 GMP 商业化生产的完整能力，涵盖头尾环化、二硫键环化、侧链环化及点击化学环化等多种方法。**SENO Biotechnology — 多肽研发与生产合作伙伴**，欢迎访问 [senopeptide.com](https://senopeptide.com) 了解环肽合成服务详情。
+## 4. Therapeutic Application Areas
+
+| Therapeutic Area | Representative Cyclic Peptide | Mechanism | Phase |
+|:----------------:|:-----------------------------:|:---------:|:----:|
+| **Immunosuppression** | Cyclosporine A | Calcineurin inhibition | ✅ Marketed |
+| **Oncology** | Carfilzomib, PDC cyclic peptide carriers | Proteasome inhibition / Targeted delivery | ✅ Marketed + Clinical |
+| **Anti-Infective** | Vancomycin, Daptomycin | Cell wall synthesis inhibition / Membrane disruption | ✅ Marketed |
+| **Endocrine** | Octreotide, Lanreotide | Somatostatin receptor agonism | ✅ Marketed |
+| **Gastrointestinal** | Linaclotide, Plecanatide | GC-C receptor agonism | ✅ Marketed |
+| **Metabolic Disease** | Novel GLP-1 cyclic peptides (in R&D) | GLP-1 receptor agonism | 🔬 Phase I–II |
+| **Anti-Inflammatory / Autoimmune** | α-MSH cyclic peptide mimetics | MC1R agonism | 🔬 Phase II |
+| **Pain Management** | κ-opioid receptor cyclic peptides | κ-opioid receptor agonism | 🔬 Phase II |
+| **Rare Diseases** | Various cyclic peptide targeted therapies | Protein-protein interaction inhibition | 🔬 Phase I–II |
+
+---
+
+## 5. R&D Frontiers
+
+| Frontier Direction | Technical Focus | Representative Platform/Company |
+|:------------------:|:---------------|:------------------------------:|
+| **Bicyclic Peptides (Bicycles®)** | Synthetic cyclic peptide libraries with dual ring cores, high affinity + high selectivity | Bicycle Therapeutics, ~$5B valuation |
+| **Cyclic Peptide-Drug Conjugates** | Cyclic peptides as targeting carriers conjugated to cytotoxic drugs | Bicycle, Multiple |
+| **Oral Cyclic Peptide Design** | N-methylation + side chain modification to improve oral bioavailability | Cyclosporine modification / novel design |
+| **Cyclic Peptide Phage Display** | Construction of large cyclic peptide libraries for hit and lead screening | Dyax (Shire/Takeda) |
+| **mRNA Display Cyclic Peptide Libraries** | In vitro ultra-high-throughput screening | Ra Pharmaceuticals (UCB) |
+| **AI/ML-Assisted Cyclic Peptide Design** | Prediction of cyclization propensity, conformational stability, and ADME | Multiple teams |
+
+---
+
+> **🔬 Cyclic Peptide CDMO Services**: SENO Biotechnology provides complete capabilities from mg-scale cyclic peptide process development to kg-scale GMP commercial production, covering head-to-tail cyclization, disulfide cyclization, side chain cyclization, and click chemistry cyclization methods. **SENO Biotechnology — Your Peptide R&D and Production Partner**, visit [senopeptide.com/platforms/](https://senopeptide.com/platforms/) for details on cyclic peptide synthesis services.

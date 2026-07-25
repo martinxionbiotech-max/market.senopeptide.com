@@ -1,148 +1,148 @@
-# 🧫 抗肿瘤多肽市场分析
+# 🧫 Anti-Tumor Peptide Market Analysis
 
-> **报告编号**：MKI-ATP-2026-001 | **发布日期**：2026年7月  
-> **覆盖范围**：肿瘤相关多肽药物、多肽疫苗、多肽偶联药物（PDC）
-
----
-
-## 一、市场概览
-
-抗肿瘤多肽是多肽药物领域仅次于GLP-1的第二大治疗应用方向。2024年全球抗肿瘤多肽药物市场规模约 **$5.8B**，预计2030年将达 **$12.0B**，CAGR约 **12.8%**。
-
-!!! tip "市场驱动因素"
-    - 免疫检查点抑制剂联合多肽疫苗方案增长
-    - 多肽偶联药物（PDC）作为ADC的替代/补充疗法
-    - 个性化肿瘤疫苗技术成熟
-    - 肿瘤精准医疗推动靶向多肽开发
+> **Report ID**: MKI-ATP-2026-001 | **Release Date**: July 2026  
+> **Coverage**: Tumor-related peptide drugs, peptide vaccines, peptide-drug conjugates (PDCs)
 
 ---
 
-## 二、市场细分与产品分类
+## 1. Market Overview
 
-### 2.1 按治疗机制分类
+Anti-tumor peptides represent the second largest therapeutic application area in the peptide drug field after GLP-1. In 2024, the global anti-tumor peptide drug market size was approximately **$5.8B**, projected to reach **$12.0B** by 2030, with a CAGR of approximately **12.8%**.
 
-| 类别 | 2024市场规模（$B） | 占比 | 增长CAGR | 代表药物 |
-|------|------------------|------|---------|---------|
-| **LHRH类似物**（内分泌治疗） | $2.8 | 48% | +5% | 亮丙瑞林、戈舍瑞林、曲普瑞林 |
-| **多肽偶联药物（PDC）** | $0.6 | 10% | +25% | Lutathera（β辐射）、PEP-010 |
-| **多肽肿瘤疫苗** | $0.5 | 9% | +18% | 个性化neoantigen疫苗 |
-| **肿瘤靶向肽** | $0.3 | 5% | +20% | 整合素靶向肽、RGD肽 |
-| **抗菌/抗病毒（肿瘤相关）** | $0.4 | 7% | +8% | 多黏菌素、抗感染辅助治疗 |
-| **其他治疗性多肽** | $1.2 | 21% | +10% | 多种机制 |
-
-### 2.2 LHRH类似物细分
-
-LHRH激动剂和拮抗剂是抗肿瘤多肽中最大的品类，主要用于前列腺癌和乳腺癌：
-
-| 药物 | 品牌 | 公司 | 2024全球销售（$B） | 主要适应证 |
-|------|------|------|------------------|-----------|
-| 亮丙瑞林 | Lupron/抑那通 | AbbVie/武田 | $1.2 | 前列腺癌、乳腺癌 |
-| 戈舍瑞林 | Zoladex/诺雷德 | AstraZeneca | $0.9 | 前列腺癌、乳腺癌 |
-| 曲普瑞林 | Decapeptyl | Ipsen | $0.5 | 前列腺癌 |
-| 地加瑞克 | Firmagon | Ferring | $0.2 | 前列腺癌 |
+!!! tip "Market Drivers"
+    - Growth of immune checkpoint inhibitor combination with peptide vaccine regimens
+    - Peptide-drug conjugates (PDCs) as alternative/complementary therapies to ADCs
+    - Personalized tumor vaccine technology maturing
+    - Precision oncology driving targeted peptide development
 
 ---
 
-## 三、多肽肿瘤疫苗
+## 2. Market Segmentation and Product Classification
 
-### 3.1 技术路线分类
+### 2.1 By Therapeutic Mechanism
 
-| 技术路线 | 代表企业 | 进展 | 特点 |
-|---------|---------|------|------|
-| 新抗原（Neoantigen）多肽疫苗 | BioNTech/Moderna/Gritstone | II-III期 | 个体化，mRNA+多肽组合 |
-| 共享抗原多肽疫苗 | ISA Pharmaceuticals | II期 | HPV16阳性肿瘤 |
-| 多肽脉冲DC疫苗 | 多家 | II期 | 体外加载多肽的树突状细胞回输 |
-| 多肽/佐剂联合疫苗 | 中国科学院/多家 | I-II期 | 与TLR激动剂等佐剂联用 |
+| Category | 2024 Market Size ($B) | Share | Growth CAGR | Representative Drugs |
+|----------|---------------------|-------|------------|---------------------|
+| **LHRH Analogs** (Endocrine Therapy) | $2.8 | 48% | +5% | Leuprolide, Goserelin, Triptorelin |
+| **Peptide-Drug Conjugates (PDCs)** | $0.6 | 10% | +25% | Lutathera (β-radiation), PEP-010 |
+| **Peptide Tumor Vaccines** | $0.5 | 9% | +18% | Personalized neoantigen vaccines |
+| **Tumor-Targeting Peptides** | $0.3 | 5% | +20% | Integrin-targeting peptides, RGD peptides |
+| **Antimicrobial/Antiviral (Tumor-Related)** | $0.4 | 7% | +8% | Polymyxins, anti-infective adjuvant therapy |
+| **Other Therapeutic Peptides** | $1.2 | 21% | +10% | Multiple mechanisms |
 
-### 3.2 关键临床进展
+### 2.2 LHRH Analog Segment
 
-| 品种 | 企业 | 适应证 | 临床阶段 | 近期数据 |
-|------|------|--------|---------|---------|
-| UV1多肽疫苗 | Ultimovacs | 黑色素瘤/NSCLC | III期 | II期OS获益趋势 |
-| PDS0101 | PDS Biotechnology | HPV16+口咽癌 | III期 | 联合Pembrolizumab ORR 44% |
-| NeoVax | 丹娜-法伯癌症研究所 | 黑色素瘤 | II期 | 长期OS获益 |
+LHRH agonists and antagonists are the largest category within anti-tumor peptides, primarily used for prostate cancer and breast cancer:
 
----
-
-## 四、多肽偶联药物（PDC）
-
-### 4.1 PDC vs ADC 对比
-
-| 特征 | PDC（多肽偶联药物） | ADC（抗体偶联药物） |
-|------|-------------------|-------------------|
-| 靶向载体 | 多肽（10-30个氨基酸） | 单克隆抗体（~150kDa） |
-| 分子量 | 1-5 kDa | ~150 kDa |
-| 肿瘤穿透性 | 高，易渗透肿瘤组织 | 受限，实体瘤穿透性一般 |
-| 免疫原性风险 | 低 | 中高 |
-| 合成难度 | 中等（固相合成） | 高（细胞培养） |
-| 生产成本 | 低 | 高 |
-| 已上市产品 | 1个（Lutathera） | 15+ |
-
-### 4.2 在研PDC管线
-
-| 药物 | 企业 | 靶点 | 载荷 | 适应证 | 阶段 |
-|------|------|------|------|--------|------|
-| Lutathera | Novartis/AAA | SSTR2 | ¹⁷⁷Lu-多肽 | 神经内分泌肿瘤 | ✅已上市 |
-| PEP-010 | 荷兰癌症研究所 | p53/Bcl-2 | 细胞穿透肽 | 实体瘤 | II期 |
-| CBX-12 | Cybrexa | PSMA | 多柔比星 | 前列腺癌 | I期 |
-| PHI-101 | Pi Health | 多靶点 | 化疗药 | 白血病 | I期 |
-| 188Re-P2045 | 多家 | SSTR2 | ¹⁸⁸Re | NET | I/II期 |
+| Drug | Brand | Company | 2024 Global Sales ($B) | Primary Indications |
+|------|-------|---------|----------------------|-------------------|
+| Leuprolide | Lupron/Enantone | AbbVie/Takeda | $1.2 | Prostate cancer, breast cancer |
+| Goserelin | Zoladex | AstraZeneca | $0.9 | Prostate cancer, breast cancer |
+| Triptorelin | Decapeptyl | Ipsen | $0.5 | Prostate cancer |
+| Degarelix | Firmagon | Ferring | $0.2 | Prostate cancer |
 
 ---
 
-## 五、肿瘤靶向肽
+## 3. Peptide Tumor Vaccines
 
-### 5.1 主要靶向机制
+### 3.1 Technology Route Classification
 
-| 靶向机制 | 靶点 | 应用方向 | 临床进展 |
-|---------|------|---------|---------|
-| 整合素靶向（RGD肽） | αvβ3/αvβ5 | 肿瘤血管靶向 | 已进入临床 |
-| 生长抑素类似物 | SSTR2/5 | NET显像+治疗 | 已上市（奥曲肽等） |
-| 胃泌素释放肽受体 | GRPR | 前列腺癌 | II期 |
-| 神经降压素受体 | NTR1 | 乳腺/结肠癌 | 临床前/I期 |
-| 特殊结构肽 | 多种 | 细胞穿透 | 临床前 |
+| Technology Route | Representative Companies | Progress | Characteristics |
+|-----------------|------------------------|----------|-----------------|
+| Neoantigen Peptide Vaccines | BioNTech/Moderna/Gritstone | Phase II-III | Personalized, mRNA + peptide combination |
+| Shared Antigen Peptide Vaccines | ISA Pharmaceuticals | Phase II | HPV16-positive tumors |
+| Peptide-Pulsed DC Vaccines | Multiple companies | Phase II | Ex vivo peptide-loaded dendritic cell reinfusion |
+| Peptide/Adjuvant Combination Vaccines | Chinese Academy of Sciences / Multiple | Phase I-II | Combined with TLR agonists and other adjuvants |
 
----
+### 3.2 Key Clinical Progress
 
-## 六、研发管线全景
-
-### 6.1 按临床阶段分布
-
-| 阶段 | 管线数量（全球） | 占比 |
-|------|----------------|------|
-| 已上市 | ~30 | 5% |
-| III期 | 20+ | 3% |
-| II期 | 80+ | 13% |
-| I期 | 200+ | 33% |
-| 临床前 | 280+ | 46% |
-
-### 6.2 中国抗肿瘤多肽管线
-
-| 企业 | 品种 | 类型 | 适应证 | 阶段 |
-|------|------|------|--------|------|
-| 恒瑞医药 | SHR-1701 | 双功能融合多肽 | 实体瘤 | II期 |
-| 信达生物 | IBI-188 | 多肽类似物 | 肿瘤 | I期 |
-| 海正药业 | 多肽类抗癌药物 | LHRH类似物 | 前列腺癌 | 已上市 |
-| 华海药业 | 多款仿制多肽 | LHRH类 | 乳腺癌/前列腺癌 | 已上市 |
+| Program | Company | Indication | Clinical Stage | Recent Data |
+|---------|---------|-----------|---------------|-------------|
+| UV1 Peptide Vaccine | Ultimovacs | Melanoma/NSCLC | Phase III | Phase II OS benefit trend |
+| PDS0101 | PDS Biotechnology | HPV16+ Oropharyngeal Cancer | Phase III | Combined with Pembrolizumab ORR 44% |
+| NeoVax | Dana-Farber Cancer Institute | Melanoma | Phase II | Long-term OS benefit |
 
 ---
 
-## 七、市场前景与展望
+## 4. Peptide-Drug Conjugates (PDCs)
 
-### 7.1 关键驱动力
+### 4.1 PDC vs ADC Comparison
 
-| 驱动因素 | 影响程度 | 说明 |
-|---------|---------|------|
-| 肿瘤精准医疗 | ★★★★★ | 个体化多肽肿瘤疫苗将成为精准医疗核心工具 |
-| PDC替代ADC | ★★★★☆ | PDC的肿瘤穿透性和成本优势在实体瘤中潜力大 |
-| 免疫治疗联合 | ★★★★☆ | 多肽疫苗+ICI联合方案提升ORR |
-| 老年肿瘤发病率上升 | ★★★★☆ | LHRH类似物长期需求稳定 |
-| 中国创新药出海 | ★★★☆☆ | 中国企业PDC管线加速 |
+| Feature | PDC (Peptide-Drug Conjugate) | ADC (Antibody-Drug Conjugate) |
+|---------|---------------------------|--------------------------|
+| Targeting Carrier | Peptide (10-30 amino acids) | Monoclonal antibody (~150 kDa) |
+| Molecular Weight | 1-5 kDa | ~150 kDa |
+| Tumor Penetration | High, easily penetrates tumor tissue | Limited, solid tumor penetration moderate |
+| Immunogenicity Risk | Low | Medium-High |
+| Synthesis Difficulty | Moderate (solid-phase synthesis) | High (cell culture) |
+| Production Cost | Low | High |
+| Marketed Products | 1 (Lutathera) | 15+ |
 
-### 7.2 市场规模预测
+### 4.2 PDC Pipeline in Development
 
-| 年份 | 全球市场（$B） | LHRH类（$B） | PDC（$B） | 多肽疫苗（$B） | 其他（$B） |
-|------|--------------|------------|----------|--------------|-----------|
+| Drug | Company | Target | Payload | Indication | Stage |
+|------|---------|--------|---------|-----------|-------|
+| Lutathera | Novartis/AAA | SSTR2 | ¹⁷⁷Lu-peptide | Neuroendocrine tumors | ✅ Marketed |
+| PEP-010 | Netherlands Cancer Institute | p53/Bcl-2 | Cell-penetrating peptide | Solid tumors | Phase II |
+| CBX-12 | Cybrexa | PSMA | Doxorubicin | Prostate cancer | Phase I |
+| PHI-101 | Pi Health | Multi-target | Chemotherapy drug | Leukemia | Phase I |
+| ¹⁸⁸Re-P2045 | Multiple | SSTR2 | ¹⁸⁸Re | NET | Phase I/II |
+
+---
+
+## 5. Tumor-Targeting Peptides
+
+### 5.1 Major Targeting Mechanisms
+
+| Targeting Mechanism | Target | Application Direction | Clinical Progress |
+|--------------------|--------|---------------------|------------------|
+| Integrin Targeting (RGD peptides) | αvβ3/αvβ5 | Tumor vascular targeting | Entered clinical trials |
+| Somatostatin Analogs | SSTR2/5 | NET imaging + therapy | Marketed (Octreotide, etc.) |
+| Gastrin-Releasing Peptide Receptor | GRPR | Prostate cancer | Phase II |
+| Neurotensin Receptor | NTR1 | Breast/colon cancer | Preclinical/Phase I |
+| Special Structure Peptides | Multiple | Cell penetration | Preclinical |
+
+---
+
+## 6. R&D Pipeline Panorama
+
+### 6.1 By Clinical Stage Distribution
+
+| Stage | Pipeline Count (Global) | Share |
+|-------|------------------------|-------|
+| Marketed | ~30 | 5% |
+| Phase III | 20+ | 3% |
+| Phase II | 80+ | 13% |
+| Phase I | 200+ | 33% |
+| Preclinical | 280+ | 46% |
+
+### 6.2 China Anti-Tumor Peptide Pipeline
+
+| Company | Program | Type | Indication | Stage |
+|---------|---------|------|-----------|-------|
+| Hengrui Medicine | SHR-1701 | Bifunctional fusion peptide | Solid tumors | Phase II |
+| Innovent Biologics | IBI-188 | Peptide analog | Oncology | Phase I |
+| Hisun Pharma | Peptide anticancer drug | LHRH analog | Prostate cancer | Marketed |
+| Huahai Pharma | Multiple generic peptides | LHRH class | Breast/prostate cancer | Marketed |
+
+---
+
+## 7. Market Outlook and Prospects
+
+### 7.1 Key Drivers
+
+| Driver | Impact Level | Description |
+|--------|-------------|-------------|
+| Precision Oncology | ★★★★★ | Personalized peptide tumor vaccines will become core precision medicine tools |
+| PDC Replacing ADC | ★★★★☆ | PDC tumor penetration and cost advantages hold great potential in solid tumors |
+| Immunotherapy Combinations | ★★★★☆ | Peptide vaccine + ICI combination regimens improving ORR |
+| Rising Geriatric Cancer Incidence | ★★★★☆ | Stable long-term demand for LHRH analogs |
+| Chinese Innovative Drug Going Global | ★★★☆☆ | Chinese companies accelerating PDC pipeline development |
+
+### 7.2 Market Size Forecast
+
+| Year | Global Market ($B) | LHRH Class ($B) | PDC ($B) | Peptide Vaccines ($B) | Others ($B) |
+|------|------------------|---------------|---------|---------------------|------------|
 | 2024 | $5.8 | $2.8 | $0.6 | $0.5 | $1.9 |
 | 2026E | $7.2 | $3.0 | $1.0 | $0.8 | $2.4 |
 | 2028E | $9.5 | $3.2 | $1.8 | $1.3 | $3.2 |
@@ -150,13 +150,13 @@ LHRH激动剂和拮抗剂是抗肿瘤多肽中最大的品类，主要用于前�
 
 ---
 
-## 结论
+## Conclusion
 
-抗肿瘤多肽是一个多样化、有深度的细分市场。LHRH类似物构成了稳定的基本盘，而PDC和多肽肿瘤疫苗代表了增长最快的新兴方向。随着肿瘤精准医疗的发展和PDC技术的成熟，抗肿瘤多肽市场将在2030年前实现翻倍增长。
+Anti-tumor peptides represent a diverse and deep niche market. LHRH analogs form a stable foundation, while PDCs and peptide tumor vaccines represent the fastest-growing emerging directions. With the development of precision oncology and maturation of PDC technology, the anti-tumor peptide market will double by 2030.
 
 ---
 
-!!! info "数据来源"
-    数据综合自Evaluate Pharma、PharmaProjects、各公司年报及ClinicalTrials.gov。
+!!! info "Data Sources"
+    Data compiled from Evaluate Pharma, Pharmaprojects, company annual reports, and ClinicalTrials.gov.
 
-    **抗肿瘤多肽CDMO服务 → [塞诺生物专业团队](https://senopeptide.com)**。SENO Biotechnology 提供抗肿瘤多肽原料药及中间体的定制合成、工艺开发与商业化生产服务，支持GMP级别生产，助您加速抗肿瘤多肽药物的研发与上市。
+    **Anti-Tumor Peptide CDMO Services → [SENO Biotechnology Professional Team](https://senopeptide.com/platforms/)**. SENO Biotechnology provides custom synthesis, process development, and commercial production services for anti-tumor peptide APIs and intermediates, supporting GMP-grade production to accelerate the R&D and market launch of anti-tumor peptide drugs.

@@ -1,200 +1,200 @@
-# 🧬 GLP-1研发管线全景分析
+# 🧬 GLP-1 R&D Pipeline Landscape Analysis
 
-> **报告编号**：MKI-GLP1PL-2026-001 | **发布日期**：2026年7月  
-> **覆盖范围**：全球GLP-1研发管线、多靶点激动剂、口服制剂、临床进展
-
----
-
-## 一、研发管线总览
-
-截至2026年中，全球GLP-1相关在研管线超过 **300条**，其中约 **60%** 处于临床前阶段，**25%** 处于I-II期临床，**10%** 处于III期/注册阶段，**5%** 已递交上市申请。
-
-!!! tip "管线趋势"
-    GLP-1研发正从"注射用单靶点"向"口服/长效+多靶点"快速演进。2025-2027年将是GLP-1管线的关键验证期，大量II期和III期数据将公布。
+> **Report ID**: MKI-GLP1PL-2026-001 | **Release Date**: July 2026  
+> **Coverage**: Global GLP-1 R&D pipeline, multi-target agonists, oral formulations, clinical progress
 
 ---
 
-## 二、药物靶点分类体系
+## 1. R&D Pipeline Overview
 
-GLP-1管线可按靶点机制分为以下几个主要类别：
+As of mid-2026, the global GLP-1-related R&D pipeline exceeds **300 programs**, of which approximately **60%** are in the preclinical stage, **25%** in Phase I-II clinical trials, **10%** in Phase III/registration stage, and **5%** have already submitted marketing applications.
 
-### 2.1 单靶点GLP-1受体激动剂
-
-| 分类 | 代表药物 | 公司 | 临床阶段 |
-|------|---------|------|---------|
-| 注射GLP-1（长效） | 司美格鲁肽2.4mg（Wegovy升级版） | Novo Nordisk | III期 |
-| 注射GLP-1（双周/月制剂） | NNC0190-2021（每月1次） | Novo Nordisk | II期 |
-| 口服GLP-1 | 口服司美格鲁肽50mg（减重剂量） | Novo Nordisk | III期（2025年已递交） |
-| 口服GLP-1 | 口服替尔泊肽 | Eli Lilly | III期 |
-| 口服小分子GLP-1 | Orforglipron | Eli Lilly | III期 |
-| 口服小分子GLP-1 | GSBR-1290 | Structure Therapeutics | II期 |
-| 口服小分子GLP-1 | EC5004 | 诚益生物（Eccogene） | I期 |
-
-### 2.2 GIP/GLP-1双靶点激动剂
-
-双靶机制通过同时激活GIP和GLP-1受体，实现更优的降糖和减重效果：
-
-| 药物 | 公司 | 给药方式 | 临床阶段 | 减重数据 |
-|------|------|---------|---------|---------|
-| 替尔泊肽 | Eli Lilly | 每周注射 | ✅已上市 | -22.5% @72周 |
-| 口服替尔泊肽 | Eli Lilly | 每日口服 | III期 | 期待数据 |
-| NNC0510-0411 | Novo Nordisk | 每周注射 | II期 | 早期数据 |
-
-### 2.3 GLP-1/GCG双靶点激动剂
-
-通过激活胰高血糖素受体（GCG）增加能量消耗，同时激活GLP-1受体抑制食欲：
-
-| 药物 | 公司 | 给药方式 | 临床阶段 | 减重数据 |
-|------|------|---------|---------|---------|
-| 玛仕度肽（Mazdutide） | 信达生物 | 每周注射 | NDA | -15.4% @48周 |
-| Pemvidutide | Altimmune | 每周注射 | II期 | -15.6% @48周 |
-| Survodutide（BI 456906） | 勃林格殷格翰/Zealand | 每周注射 | III期（MASH） | -14.9% @46周 |
-| NN1700 | Novo Nordisk | 每周注射 | II期 | 数据待公布 |
-
-### 2.4 GLP-1/GIP/GCG三靶点激动剂
-
-三靶点激动剂被视为GLP-1领域的"下一代重磅炸弹"：
-
-| 药物 | 公司 | 给药方式 | 临床阶段 | 减重数据 |
-|------|------|---------|---------|---------|
-| Retatrutide | Eli Lilly | 每周注射 | III期 | -24.2% @48周（II期） |
-| LY3437943（基础版） | Eli Lilly | 每周注射 | II期 | 期待数据 |
-| NNC0364-0433 | Novo Nordisk | 每周注射 | II期 | 期待数据 |
-| HM15211 | Hanmi Pharmaceuticals | 每周注射 | II期 | 期待数据 |
-
-!!! warning "Retatrutide值得关注"
-    礼来Retatrutide在II期临床中实现了 **24.2%** 的体重降幅，接近减重手术效果。若III期数据一致，2030年销售峰值可能达 **$30-40B**。
+!!! tip "Pipeline Trends"
+    GLP-1 R&D is rapidly evolving from "injectable mono-target" toward "oral/long-acting + multi-target." 2025-2027 will be the critical validation period for the GLP-1 pipeline, with substantial Phase II and Phase III data expected to be released.
 
 ---
 
-## 三、给药方式创新
+## 2. Drug Target Classification System
 
-### 3.1 口服制剂管线
+The GLP-1 pipeline can be categorized by target mechanism into the following main classes:
 
-口服GLP-1是解决注射顺应性问题的关键方向：
+### 2.1 Mono-Target GLP-1 Receptor Agonists
 
-| 技术路线 | 代表药物 | 公司 | 阶段 | 生物利用度 |
-|---------|---------|------|------|-----------|
-| SNAC吸收增强 | 口服司美格鲁肽 | Novo Nordisk | 已上市 | ~1% |
-| 新型递送技术 | 口服替尔泊肽 | Eli Lilly | III期 | 未公开 |
-| 小分子GLP-1 | Orforglipron | Eli Lilly | III期 | ~40-80%（口服） |
-| 小分子GLP-1 | GSBR-1290 | Structure Therapeutics | II期 | 未公开 |
-| 渗透增强 | NMB001 | 诺和诺德/合作伙伴 | I期 | 未公开 |
+| Classification | Representative Drug | Company | Clinical Stage |
+|---------------|-------------------|---------|---------------|
+| Injectable GLP-1 (long-acting) | Semaglutide 2.4mg (Wegovy upgrade) | Novo Nordisk | Phase III |
+| Injectable GLP-1 (biweekly/monthly) | NNC0190-2021 (once monthly) | Novo Nordisk | Phase II |
+| Oral GLP-1 | Oral semaglutide 50mg (weight loss dose) | Novo Nordisk | Phase III (filed 2025) |
+| Oral GLP-1 | Oral tirzepatide | Eli Lilly | Phase III |
+| Oral small molecule GLP-1 | Orforglipron | Eli Lilly | Phase III |
+| Oral small molecule GLP-1 | GSBR-1290 | Structure Therapeutics | Phase II |
+| Oral small molecule GLP-1 | EC5004 | Eccogene | Phase I |
 
-### 3.2 长效化制剂
+### 2.2 GIP/GLP-1 Dual-Target Agonists
 
-| 品种 | 给药频率 | 技术路线 | 阶段 |
-|------|---------|---------|------|
-| NNC0190-2021 | 每月1次 | 超长效GLP-1 | II期 |
-| 艾塞那肽微球（Bydureon BCise） | 每周1次 | PLGA微球 | 已上市 |
-| 聚乙二醇洛塞那肽 | 每周1次 | PEG化修饰 | 已上市（中国） |
-| LA-GLP-1（多种） | 每2周至每月 | 多种技术平台 | 多个I-II期 |
+The dual-target mechanism achieves superior glycemic control and weight loss by simultaneously activating GIP and GLP-1 receptors:
 
----
+| Drug | Company | Route | Clinical Stage | Weight Loss Data |
+|------|---------|-------|---------------|-----------------|
+| Tirzepatide | Eli Lilly | Weekly injection | ✅ Approved | -22.5% @ 72 weeks |
+| Oral tirzepatide | Eli Lilly | Daily oral | Phase III | Data pending |
+| NNC0510-0411 | Novo Nordisk | Weekly injection | Phase II | Early data |
 
-## 四、全球临床试验布局
+### 2.3 GLP-1/GCG Dual-Target Agonists
 
-### 4.1 按临床阶段分类
+Activation of the glucagon receptor (GCG) increases energy expenditure while GLP-1 receptor activation suppresses appetite:
 
-| 阶段 | 管线数量 | 占比 | 代表性品种 |
-|------|---------|------|-----------|
-| 已上市（2023-2026批准） | 6 | 2% | 替尔泊肽、口服司美格鲁肽 |
-| NDA/注册 | 8 | 3% | 玛仕度肽、口服替尔泊肽 |
-| III期 | 25+ | 8% | Retatrutide、Orforglipron、Survodutide |
-| II期 | 50+ | 17% | GSBR-1290、Pemvidutide |
-| I期 | 70+ | 23% | NNC0364-0433、EC5004 |
-| 临床前 | 150+ | 47% | 未公开品种 |
+| Drug | Company | Route | Clinical Stage | Weight Loss Data |
+|------|---------|-------|---------------|-----------------|
+| Mazdutide | Innovent Biologics | Weekly injection | NDA | -15.4% @ 48 weeks |
+| Pemvidutide | Altimmune | Weekly injection | Phase II | -15.6% @ 48 weeks |
+| Survodutide (BI 456906) | Boehringer Ingelheim/Zealand | Weekly injection | Phase III (MASH) | -14.9% @ 46 weeks |
+| NN1700 | Novo Nordisk | Weekly injection | Phase II | Data pending |
 
-### 4.2 按企业类型分类
+### 2.4 GLP-1/GIP/GCG Triple-Target Agonists
 
-| 企业类型 | 管线数量 | 成功率（估计） | 特点 |
-|---------|---------|-------------|------|
-| 大型药企（Novo/Lilly） | 30+ | 最高 | 自有技术+并购，覆盖全靶点 |
-| 中型biotech（Altimmune等） | 50+ | 中等 | 专注差异化靶点 |
-| 中国药企（信达/恒瑞等） | 80+ | 中等 | 侧重中国市场+global差异化 |
-| 学术/初创 | 150+ | 低 | 早期创新探索 |
+Triple-target agonists are regarded as the "next-generation blockbusters" in the GLP-1 field:
 
----
+| Drug | Company | Route | Clinical Stage | Weight Loss Data |
+|------|---------|-------|---------------|-----------------|
+| Retatrutide | Eli Lilly | Weekly injection | Phase III | -24.2% @ 48 weeks (Phase II) |
+| LY3437943 (base version) | Eli Lilly | Weekly injection | Phase II | Data pending |
+| NNC0364-0433 | Novo Nordisk | Weekly injection | Phase II | Data pending |
+| HM15211 | Hanmi Pharmaceuticals | Weekly injection | Phase II | Data pending |
 
-## 五、2025-2027年关键里程碑
-
-### 5.1 预计读出III期/II期数据的重磅品种
-
-| 时间 | 品种 | 公司 | 适应证 | 类型 |
-|------|------|------|--------|------|
-| 2025H2 | 玛仕度肽 | 信达生物 | T2D+肥胖 | GCG/GLP-1 |
-| 2025H2 | 口服司美格鲁肽50mg | Novo Nordisk | 肥胖 | 口服GLP-1 |
-| 2025H2 | Survodutide | BI/Zealand | MASH | GCG/GLP-1 |
-| 2026H1 | Orforglipron | Eli Lilly | T2D+肥胖 | 口服小分子 |
-| 2026H1 | Retatrutide | Eli Lilly | 肥胖 | 三靶点 |
-| 2026H2 | 口服替尔泊肽 | Eli Lilly | T2D+肥胖 | 口服双靶 |
-| 2026-2027 | GSBR-1290 | Structure | T2D+肥胖 | 口服小分子 |
-| 2027 | Pemvidutide | Altimmune | 肥胖+MASH | GCG/GLP-1 |
-
-### 5.2 关键适应证扩展里程碑
-
-| 适应证 | 关键品种 | 数据读出 | 预计获批 |
-|--------|---------|---------|---------|
-| MASH（NASH） | Survodutide | 2025III期 | 2027-2028 |
-| MASH（NASH） | Retatrutide | 2026III期 | 2028 |
-| CKD | 司美格鲁肽（FLOW） | 已阳性 | 2025已获批 |
-| HFpEF | 司美格鲁肽（STEP-HFpEF） | 已阳性 | 2025 |
-| 阻塞性睡眠呼吸暂停 | 替尔泊肽（SURMOUNT-OSA） | 已阳性 | 2025已获批 |
-| 阿尔茨海默病 | 司美格鲁肽（EVOKE） | 2026II期 | 2028+（如阳性） |
-| 外周动脉疾病 | 司美格鲁肽 | 2027II期 | 2029+ |
+!!! warning "Retatrutide Worth Watching"
+    Eli Lilly's Retatrutide achieved **24.2%** weight reduction in Phase II clinical trials, approaching bariatric surgery results. If Phase III data is consistent, peak sales by 2030 could reach **$30-40B**.
 
 ---
 
-## 六、中国GLP-1管线全景
+## 3. Drug Delivery Innovation
 
-### 6.1 中国在研GLP-1管线数量
+### 3.1 Oral Formulation Pipeline
 
-| 企业类型 | 管线数量 | 代表性企业 |
-|---------|---------|-----------|
-| 本土创新药企 | 25+ | 信达生物、恒瑞医药、甘李药业 |
-| 仿制药企 | 40+ | 九源基因、丽珠集团、石药集团、齐鲁制药 |
-| CDMO自研品种 | 10+ | 诺泰生物、圣诺生物 |
-| **合计** | **75+** | — |
+Oral GLP-1 is the key direction for addressing injection compliance issues:
 
-### 6.2 中国创新GLP-1管线的全球差异化
+| Technology Route | Representative Drug | Company | Stage | Bioavailability |
+|----------------|-------------------|---------|-------|----------------|
+| SNAC absorption enhancement | Oral semaglutide | Novo Nordisk | Marketed | ~1% |
+| Novel delivery technology | Oral tirzepatide | Eli Lilly | Phase III | Not disclosed |
+| Small molecule GLP-1 | Orforglipron | Eli Lilly | Phase III | ~40-80% (oral) |
+| Small molecule GLP-1 | GSBR-1290 | Structure Therapeutics | Phase II | Not disclosed |
+| Permeation enhancement | NMB001 | Novo Nordisk/Partner | Phase I | Not disclosed |
 
-| 差异化方向 | 代表企业 | 品种 |
-|-----------|---------|------|
-| GCG/GLP-1双靶（全球第一个NDA） | 信达生物 | 玛仕度肽 |
-| 每周口服GLP-1 | 恒瑞医药 | 口服GLP-1（I期） |
-| GLP-1长效融合蛋白 | 甘李药业 | GZR18 |
-| GLP-1+其他靶点的双特异性 | 豪森/翰森 | 未公开 |
+### 3.2 Long-Acting Formulations
 
----
-
-## 七、研发趋势总结
-
-### 7.1 未来5年关键趋势
-
-1. **口服化**：到2030年，口服GLP-1预计占市场 **20-25%**，小分子GLP-1将是最大增量
-2. **多靶点化**：三靶点激动剂（Retatrutide为代表）有望2030年后成为新标准
-3. **适应证扩展**：从代谢疾病向中枢神经系统、心血管、炎症等适应证的扩展将赋予GLP-1管线"长尾价值"
-4. **长效化**：双周/每月1次的GLP-1制剂将进一步提升依从性
-5. **AI辅助发现**：AI驱动的GLP-1类似物设计和口服小分子筛选加速管线推进
-
-### 7.2 风险关注
-
-| 风险 | 影响程度 | 说明 |
-|------|---------|------|
-| 安全性信号 | ★★★★☆ | 甲状腺C细胞肿瘤、胰腺炎等长期安全性需持续监测 |
-| III期数据不及预期 | ★★★☆☆ | Retatrutide等早期数据惊艳但III期可能不及预期 |
-| 监管收紧 | ★★★☆☆ | 肥胖药物安全性和依从性的监管审查趋严 |
-| 市场竞争加剧 | ★★★★☆ | 管线拥挤导致同类产品差异化难度增加 |
+| Product | Dosing Frequency | Technology Route | Stage |
+|---------|----------------|-----------------|-------|
+| NNC0190-2021 | Once monthly | Ultra-long-acting GLP-1 | Phase II |
+| Exenatide microspheres (Bydureon BCise) | Once weekly | PLGA microspheres | Marketed |
+| PEG-Loxenatide | Once weekly | PEGylation modification | Marketed (China) |
+| LA-GLP-1 (various) | Biweekly to monthly | Multiple technology platforms | Multiple Phase I-II |
 
 ---
 
-## 结论
+## 4. Global Clinical Trial Landscape
 
-GLP-1研发管线正处于"黄金时代"。多靶点激动剂（尤其是三靶点）、口服小分子GLP-1、以及适应证向MASH/AD/CKD等大市场的拓展，赋予这一赛道至少10年以上的高增长潜力。对于中国企业而言，玛仕度肽等差异化品种的全球上市将是验证中国多肽创新药研发能力的里程碑事件。
+### 4.1 By Clinical Stage
+
+| Stage | Pipeline Count | Share | Representative Programs |
+|-------|---------------|-------|----------------------|
+| Marketed (2023-2026 approvals) | 6 | 2% | Tirzepatide, Oral semaglutide |
+| NDA/Registration | 8 | 3% | Mazdutide, Oral tirzepatide |
+| Phase III | 25+ | 8% | Retatrutide, Orforglipron, Survodutide |
+| Phase II | 50+ | 17% | GSBR-1290, Pemvidutide |
+| Phase I | 70+ | 23% | NNC0364-0433, EC5004 |
+| Preclinical | 150+ | 47% | Undisclosed programs |
+
+### 4.2 By Company Type
+
+| Company Type | Pipeline Count | Success Rate (Est.) | Characteristics |
+|-------------|---------------|-------------------|-----------------|
+| Large pharma (Novo/Lilly) | 30+ | Highest | In-house tech + M&A, covering all targets |
+| Mid-sized biotech (Altimmune, etc.) | 50+ | Medium | Focus on differentiated targets |
+| Chinese pharma (Innovent/Hengrui, etc.) | 80+ | Medium | Focus on China market + global differentiation |
+| Academic/Startup | 150+ | Low | Early-stage innovation exploration |
 
 ---
 
-!!! info "管线数据来源"
-    本报告管线数据基于ClinicalTrials.gov、各公司公告及研发日资料整理。部分早期管线数据可能不完整。
+## 5. 2025-2027 Key Milestones
 
-    **了解更多多肽研发管线 → [访问塞诺生物官网](https://senopeptide.com)**。SENO Biotechnology 持续跟踪全球多肽研发动态，提供CDMO服务助力您的多肽创新药从发现到商业化的全流程加速。
+### 5.1 Expected Phase III/II Data Readouts for Key Programs
+
+| Date | Program | Company | Indication | Type |
+|------|---------|---------|-----------|------|
+| 2025 H2 | Mazdutide | Innovent | T2D+Obesity | GCG/GLP-1 |
+| 2025 H2 | Oral semaglutide 50mg | Novo Nordisk | Obesity | Oral GLP-1 |
+| 2025 H2 | Survodutide | BI/Zealand | MASH | GCG/GLP-1 |
+| 2026 H1 | Orforglipron | Eli Lilly | T2D+Obesity | Oral small molecule |
+| 2026 H1 | Retatrutide | Eli Lilly | Obesity | Triple target |
+| 2026 H2 | Oral tirzepatide | Eli Lilly | T2D+Obesity | Oral dual target |
+| 2026-2027 | GSBR-1290 | Structure Therapeutics | T2D+Obesity | Oral small molecule |
+| 2027 | Pemvidutide | Altimmune | Obesity+MASH | GCG/GLP-1 |
+
+### 5.2 Key Indication Expansion Milestones
+
+| Indication | Key Program | Data Readout | Expected Approval |
+|-----------|------------|-------------|-------------------|
+| MASH (NASH) | Survodutide | 2025 Phase III | 2027-2028 |
+| MASH (NASH) | Retatrutide | 2026 Phase III | 2028 |
+| CKD | Semaglutide (FLOW) | Positive | 2025 Approved |
+| HFpEF | Semaglutide (STEP-HFpEF) | Positive | 2025 |
+| Obstructive Sleep Apnea | Tirzepatide (SURMOUNT-OSA) | Positive | 2025 Approved |
+| Alzheimer's Disease | Semaglutide (EVOKE) | 2026 Phase II | 2028+ (if positive) |
+| Peripheral Artery Disease | Semaglutide | 2027 Phase II | 2029+ |
+
+---
+
+## 6. China GLP-1 Pipeline Panorama
+
+### 6.1 China GLP-1 Pipeline Count
+
+| Company Type | Pipeline Count | Representative Companies |
+|-------------|---------------|------------------------|
+| Domestic innovative pharma | 25+ | Innovent, Hengrui, Gan & Lee |
+| Generic pharma | 40+ | Jiuyuan Gene, Livzon, CSPC, Qilu Pharma |
+| CDMO proprietary programs | 10+ | Sinopeptide, Shengnuo Biotechnology |
+| **Total** | **75+** | — |
+
+### 6.2 Global Differentiation of China's Innovative GLP-1 Pipeline
+
+| Differentiation Direction | Representative Company | Program |
+|--------------------------|----------------------|---------|
+| GCG/GLP-1 dual target (global first NDA) | Innovent Biologics | Mazdutide |
+| Weekly oral GLP-1 | Hengrui Medicine | Oral GLP-1 (Phase I) |
+| GLP-1 long-acting fusion protein | Gan & Lee Pharma | GZR18 |
+| GLP-1 + other target bispecific | Hansoh Pharma | Undisclosed |
+
+---
+
+## 7. R&D Trend Summary
+
+### 7.1 Key Trends for the Next 5 Years
+
+1. **Oralization**: By 2030, oral GLP-1 expected to account for **20-25%** of the market; small molecule GLP-1 will be the largest incremental driver
+2. **Multi-Target**: Triple-target agonists (exemplified by Retatrutide) expected to become the new standard post-2030
+3. **Indication Expansion**: Extension from metabolic diseases to CNS, cardiovascular, inflammatory indications will give the GLP-1 pipeline "long-tail value"
+4. **Long-Acting**: Biweekly/monthly GLP-1 formulations will further improve compliance
+5. **AI-Assisted Discovery**: AI-driven GLP-1 analog design and oral small molecule screening accelerating pipeline advancement
+
+### 7.2 Risk Factors
+
+| Risk | Impact Level | Description |
+|------|-------------|-------------|
+| Safety signals | ★★★★☆ | Long-term safety of thyroid C-cell tumors, pancreatitis, etc. requires ongoing monitoring |
+| Phase III data misses expectations | ★★★☆☆ | Retatrutide early data impressive but Phase III may underperform |
+| Regulatory tightening | ★★★☆☆ | Regulatory scrutiny on obesity drug safety and compliance increasing |
+| Intensifying market competition | ★★★★☆ | Crowded pipeline making differentiation more difficult for me-too products |
+
+---
+
+## Conclusion
+
+The GLP-1 R&D pipeline is in a "golden age." Multi-target agonists (especially triple-target), oral small molecule GLP-1s, and indication expansion into large markets such as MASH/AD/CKD give this field at least 10+ years of high growth potential. For Chinese companies, the global launch of differentiated programs such as Mazdutide will be a milestone validating China's peptide innovative drug R&D capabilities.
+
+---
+
+!!! info "Pipeline Data Sources"
+    This report's pipeline data is compiled from ClinicalTrials.gov, company announcements, and R&D day materials. Some early-stage pipeline data may be incomplete.
+
+    **Learn more about peptide R&D pipelines → [Visit SENO Biotechnology Platforms](https://senopeptide.com/platforms/)**. SENO Biotechnology continuously tracks global peptide R&D developments, providing CDMO services to accelerate your peptide innovative drug from discovery to commercialization.

@@ -1,39 +1,39 @@
-# 🇨🇳 中国多肽市场深度分析（2020-2028）
+# 🇨🇳 China Peptide Market Deep Analysis (2020-2028)
 
-> **报告编号**：MKI-CN-2026-001 | **发布日期**：2026年7月  
-> **覆盖范围**：中国多肽药物、API原料药、美容肽、食品肽市场  
-> **数据截止**：2026年Q2
-
----
-
-## 一、中国市场概览
-
-中国在全球多肽产业链中扮演着"原料药生产中心 + 创新药研发新兴市场"的双重角色。2024年中国治疗性多肽药物市场规模约 **¥38B**（约$5.4B），API出口金额 **$1.8B**，CDMO服务收入 **¥8.5B**。
-
-!!! tip "核心判断"
-    中国多肽市场正处于"仿制药替代 → 创新药出海"的转型期。2025-2027年，国产GLP-1类药物将密集上市，推动市场规模加速增长。
+> **Report ID**: MKI-CN-2026-001 | **Release Date**: July 2026  
+> **Coverage**: China peptide drugs, API active pharmaceutical ingredients, cosmetic peptides, food peptide market  
+> **Data Cutoff**: 2026 Q2
 
 ---
 
-## 二、市场规模与增长轨迹
+## 1. China Market Overview
 
-### 2.1 中国治疗性多肽药物市场规模
+China plays a dual role in the global peptide industry chain as an "API production hub + emerging innovative drug R&D market." In 2024, China's therapeutic peptide drug market size was approximately **¥38B (~$5.4B)**, API exports reached **$1.8B**, and CDMO service revenue was **¥8.5B**.
 
-| 年份 | 市场规模（¥B） | 同比增长率 | 核心驱动事件 |
-|------|---------------|-----------|-------------|
-| 2020 | ¥24.5 | — | COVID-19冲击医院门诊量 |
-| 2021 | ¥26.8 | +9.4% | 集采后多肽仿制药以量换价 |
-| 2022 | ¥29.5 | +10.1% | GLP-1处方量快速增长 |
-| 2023 | ¥33.8 | +14.6% | 司美格鲁肽中国销售额¥5.2B |
-| 2024 | ¥38.0 | +12.4% | 替尔泊肽中国获批，诺和泰®放量 |
-| 2025E | ¥44.0 | +15.8% | 玛仕度肽/诺利糖肽获批预期 |
-| 2026E | ¥50.5 | +14.8% | 多款国产GLP-1上市放量 |
-| 2028E | ¥68.0 | — | GLP-1仿制药+口服制剂+多靶点药物 |
+!!! tip "Core Assessment"
+    China's peptide market is in a transition phase of "generic drug substitution → innovative drug going global." From 2025-2027, domestic GLP-1 drugs will launch intensively, driving accelerated market growth.
 
-### 2.2 中国多肽API市场
+---
 
-| 年份 | API市场规模（¥B） | 出口金额（$B） | CDMO收入（¥B） |
-|------|------------------|---------------|----------------|
+## 2. Market Size and Growth Trajectory
+
+### 2.1 China Therapeutic Peptide Drug Market Size
+
+| Year | Market Size (¥B) | YoY Growth | Key Driving Event |
+|------|-----------------|------------|-------------------|
+| 2020 | ¥24.5 | — | COVID-19 impacted hospital outpatient volume |
+| 2021 | ¥26.8 | +9.4% | Post-VBP peptide generics volume-for-value |
+| 2022 | ¥29.5 | +10.1% | GLP-1 prescription volume rapid growth |
+| 2023 | ¥33.8 | +14.6% | Semaglutide China sales ¥5.2B |
+| 2024 | ¥38.0 | +12.4% | Tirzepatide approved in China, NovoRapid® volume ramp |
+| 2025E | ¥44.0 | +15.8% | Mazdutide/Noliglipin expected approval |
+| 2026E | ¥50.5 | +14.8% | Multiple domestic GLP-1 launches and ramp |
+| 2028E | ¥68.0 | — | GLP-1 generics + oral + multi-target drugs |
+
+### 2.2 China Peptide API Market
+
+| Year | API Market Size (¥B) | Export Value ($B) | CDMO Revenue (¥B) |
+|------|--------------------|------------------|--------------------|
 | 2020 | ¥7.2 | $0.9 | ¥3.8 |
 | 2021 | ¥8.4 | $1.1 | ¥4.5 |
 | 2022 | ¥10.1 | $1.3 | ¥5.6 |
@@ -44,148 +44,148 @@
 
 ---
 
-## 三、政策驱动因素
+## 3. Policy Drivers
 
-### 3.1 "十四五"生物经济规划
+### 3.1 "14th Five-Year Plan" Bioeconomy Blueprint
 
-2022年国家发改委发布的《"十四五"生物经济发展规划》明确将多肽药物列为生物经济重点发展领域：
+The National Development and Reform Commission's 2022 "14th Five-Year Plan for Bioeconomy Development" explicitly designates peptide drugs as a key bioeconomy development area:
 
-| 政策要点 | 影响 |
-|----------|------|
-| 支持多肽创新药研发 | 纳入国家重大新药创制专项，研发经费补贴最高¥5000万 |
-| 鼓励原料药产业升级 | 对符合环保标准的API生产企业给予税收优惠 |
-| 推进生物制造产业链 | 苏州、南京、杭州等多肽产业聚集区获政策支持 |
-| 加强国际注册认证 | 支持企业通过FDA/EMA认证，出口退税优惠 |
+| Policy Point | Impact |
+|-------------|--------|
+| Support peptide innovative drug R&D | Included in National Major New Drug Creation Program, R&D funding subsidies up to ¥50M |
+| Encourage API industry upgrade | Tax incentives for API manufacturers meeting environmental standards |
+| Promote bio-manufacturing supply chain | Suzhou, Nanjing, Hangzhou peptide industry clusters receive policy support |
+| Strengthen international registration certification | Support enterprises in obtaining FDA/EMA certification, export tax rebate incentives |
 
-### 3.2 NMPA审评加速
+### 3.2 NMPA Review Acceleration
 
-- 2023年起，多肽创新药纳入优先审评审批
-- 2024年CDE发布《多肽药物药学研究指导原则》，明确质量要求
-- 国产GLP-1药物审评周期缩短至 **6-8个月**（历史上平均18个月）
+- From 2023, peptide innovative drugs included in priority review and approval
+- 2024 CDE released "Peptide Drug Pharmaceutical Research Guidelines," clarifying quality requirements
+- Domestic GLP-1 drug review cycle shortened to **6-8 months** (historically averaging 18 months)
 
-### 3.3 医保支付
+### 3.3 Medical Insurance Coverage
 
-| 药品 | 医保纳入年份 | 医保前年费用 | 医保后自付 |
-|------|-------------|-------------|-----------|
-| 司美格鲁肽注射液 | 2022 | ¥9,600 | ¥2,400 |
-| 利拉鲁肽注射液 | 2021 | ¥7,200 | ¥1,800 |
-| 度拉糖肽注射液 | 2023 | ¥8,400 | ¥2,100 |
-| 替尔泊肽注射液 | 2025E | ¥12,000 | ¥3,000 |
-
----
-
-## 四、进口替代趋势
-
-### 4.1 国产替代进程
-
-中国多肽市场的"进口替代"已从早期的仿制药替代进入"创新药替代"新阶段：
-
-| 产品类别 | 进口占比（2020） | 进口占比（2024） | 国产替代主力 |
-|----------|-----------------|-----------------|-------------|
-| GLP-1注射剂 | 95% | 70% | 仁会贝那鲁肽、豪森聚乙二醇洛塞那肽 |
-| 抗肿瘤多肽 | 60% | 45% | 国产亮丙瑞林微球、戈舍瑞林仿制 |
-| 美容肽原料 | 30% | 15% | 国产铜肽、乙酰基六肽-8 |
-| 食品肽原料 | 10% | 5% | 国产胶原蛋白肽、大豆肽 |
-
-### 4.2 国产GLP-1管线进展
-
-| 企业 | 药品 | 靶点 | 阶段 | 预计获批 |
-|------|------|------|------|---------|
-| 信达生物 | 玛仕度肽（Mazdutide） | GCG/GLP-1 | NDA审评 | 2025H2 |
-| 恒瑞医药 | 诺利糖肽（Noliglipin） | GLP-1 | III期 | 2026H1 |
-| 礼来/信达 | — | GIP/GLP-1 | III期 | 2026 |
-| 甘李药业 | GZR18 | GLP-1 | III期 | 2026-2027 |
-| 常山药业 | 艾本那肽 | GLP-1 | III期 | 2026 |
-| 翰宇药业 | 利拉鲁肽仿制 | GLP-1 | 获批 | 2025已获批 |
+| Drug | Insurance Inclusion Year | Pre-Insurance Annual Cost | Post-Insurance Out-of-Pocket |
+|------|------------------------|--------------------------|-----------------------------|
+| Semaglutide Injection | 2022 | ¥9,600 | ¥2,400 |
+| Liraglutide Injection | 2021 | ¥7,200 | ¥1,800 |
+| Dulaglutide Injection | 2023 | ¥8,400 | ¥2,100 |
+| Tirzepatide Injection | 2025E | ¥12,000 | ¥3,000 |
 
 ---
 
-## 五、区域产业集群
+## 4. Import Substitution Trends
 
-中国多肽产业形成了以长三角、珠三角为核心的区域集群：
+### 4.1 Domestic Substitution Progress
 
-### 5.1 主要产业集群
+China's "import substitution" in the peptide market has moved from early generic drug substitution into a new phase of "innovative drug substitution":
 
-| 集群 | 代表性企业 | 核心优势 | 全球占比 |
-|------|-----------|---------|---------|
-| **苏州** | 药明康德、信达生物、圣诺生物 | CDMO集中、创新药研发 | 全球多肽CDMO 12% |
-| **上海** | 诺泰生物、华海药业、恒瑞分部 | 研发总部、临床资源 | 创新药研发 18% |
-| **深圳** | 翰宇药业、深圳健元、新产业生物 | 原料药出口、器械结合 | 出口占比 15% |
-| **连云港** | 豪森药业（翰森）、正大天晴 | 多肽仿制药生产 | 仿制药 20% |
-| **杭州** | 杭州九源基因、贝达药业 | 创新药、医疗器械 | 新兴集群 |
-| **成都/重庆** | 成都圣诺、重庆莱美 | 西部CDMO产能 | 产能布局扩大中 |
+| Product Category | Import Share (2020) | Import Share (2024) | Domestic Substitution Leaders |
+|-----------------|--------------------|-------------------|------------------------------|
+| GLP-1 Injectables | 95% | 70% | Renhui Benaglutide, Hansoh PEG-Loxenatide |
+| Anti-Tumor Peptides | 60% | 45% | Domestic leuprolide microspheres, goserelin generics |
+| Cosmetic Peptide Raw Materials | 30% | 15% | Domestic copper peptide, Acetyl Hexapeptide-8 |
+| Food Peptide Raw Materials | 10% | 5% | Domestic collagen peptide, soy peptide |
 
----
+### 4.2 Domestic GLP-1 Pipeline Progress
 
-## 六、API出口数据分析
-
-中国多肽原料药出口持续增长，已成为全球多肽供应链的关键环节：
-
-### 6.1 出口金额趋势
-
-| 年份 | 出口金额（$B） | 同比增长 | 主要出口品类 |
-|------|---------------|---------|-------------|
-| 2020 | $0.9 | — | 利拉鲁肽、奥曲肽API |
-| 2021 | $1.1 | +22% | GLP-1 API中间体 |
-| 2022 | $1.3 | +18% | 司美格鲁肽API增长显著 |
-| 2023 | $1.6 | +23% | 司美格鲁肽、替尔泊肽API |
-| 2024 | $1.8 | +13% | GLP-1 API占比超40% |
-
-### 6.2 出口市场分布
-
-| 目标市场 | 出口占比 | 主要产品 | 增长趋势 |
-|----------|---------|----------|---------|
-| 美国 | 35% | GLP-1 API、中间体 | 持续增长 |
-| 欧盟 | 28% | 仿制药API、美容肽 | 稳定增长 |
-| 印度 | 12% | GLP-1中间体 | 快速增长 |
-| 日韩 | 8% | 美容肽、食品肽 | 稳定 |
-| 其他 | 17% | 综合性 | 增长中 |
+| Company | Drug | Target | Phase | Expected Approval |
+|---------|------|--------|-------|-------------------|
+| Innovent Biologics | Mazdutide | GCG/GLP-1 | NDA Review | 2025 H2 |
+| Hengrui Medicine | Noliglipin | GLP-1 | Phase III | 2026 H1 |
+| Eli Lilly/Innovent | — | GIP/GLP-1 | Phase III | 2026 |
+| Gan & Lee Pharmaceuticals | GZR18 | GLP-1 | Phase III | 2026-2027 |
+| Changshan Biochemical | Ebnbapitide | GLP-1 | Phase III | 2026 |
+| Hybio Pharmaceutical | Liraglutide Generic | GLP-1 | Approved | 2025 Approved |
 
 ---
 
-## 七、竞争格局（国内）
+## 5. Regional Industrial Clusters
 
-### 7.1 中国多肽企业营收排名（2024）
+China's peptide industry has formed regional clusters centered on the Yangtze River Delta and Pearl River Delta:
 
-| 排名 | 企业 | 多肽业务收入（¥B） | 核心产品 |
-|------|------|-------------------|----------|
-| 1 | 药明康德（WuXi TIDES） | ¥5.8 | CDMO服务 |
-| 2 | 诺泰生物 | ¥2.8 | GLP-1 API、CDMO |
-| 3 | 翰宇药业 | ¥2.1 | 利拉鲁肽API、注射剂 |
-| 4 | 圣诺生物 | ¥1.6 | 多肽仿制药、CDMO |
-| 5 | 豪森药业（翰森） | ¥1.5 | 聚乙二醇洛塞那肽 |
-| 6 | 凯莱英 | ¥1.2 | 多肽CDMO |
-| 7 | 九洲药业 | ¥0.9 | 多肽API |
+### 5.1 Major Industrial Clusters
 
----
-
-## 八、发展展望（2025-2028）
-
-### 8.1 关键判断
-
-1. **2025-2026年**：国产GLP-1创新药（玛仕度肽、诺利糖肽）获批，开启中国GLP-1市场新阶段
-2. **2026-2027年**：GLP-1仿制药（利拉鲁肽、司美格鲁肽仿制）集中上市，价格降幅 **30-50%**
-3. **2027-2028年**：中国多肽创新药开始出海，首个获FDA批准的中国多肽药有望出现
-4. **产能持续扩张**：中国多肽CDMO产能将从2024年约 **100,000L** 增至2028年 **200,000L**
-
-### 8.2 风险因素
-
-| 风险 | 影响程度 | 说明 |
-|------|---------|------|
-| 集采降价 | ★★★★☆ | GLP-1仿制药若纳入集采，价格降幅超50% |
-| 环保压力 | ★★★☆☆ | 多肽API生产废水处理成本上升 |
-| 地缘政治 | ★★★★☆ | 中美关系影响中国API出口 |
-| 原料药质量 | ★★★☆☆ | EPA/DPA杂质标准趋严，出口门槛提高 |
+| Cluster | Representative Companies | Core Advantages | Global Share |
+|---------|------------------------|-----------------|-------------|
+| **Suzhou** | WuXi AppTec, Innovent, Shengnuo Biotechnology | CDMO concentration, innovative drug R&D | Global peptide CDMO 12% |
+| **Shanghai** | Sinopeptide, Huahai Pharma, Hengrui Division | R&D headquarters, clinical resources | Innovative drug R&D 18% |
+| **Shenzhen** | Hybio, Shenzhen Jianyuan, Snibe | API export, device integration | Export share 15% |
+| **Lianyungang** | Hansoh Pharma, Chia Tai Tianqing | Peptide generic drug production | Generics 20% |
+| **Hangzhou** | Hangzhou Jiuyuan Gene, Betta Pharma | Innovative drugs, medical devices | Emerging cluster |
+| **Chengdu/Chongqing** | Chengdu Shengnuo, Chongqing Lummy | Western CDMO capacity | Capacity expansion in progress |
 
 ---
 
-## 结论
+## 6. API Export Data Analysis
 
-中国多肽市场正处于历史性增长窗口。GLP-1药物的爆发式增长、国产创新药的崛起、CDMO产能的全球扩张，共同推动中国市场进入 **¥100B** 量级倒计时。预计到2028年，中国将成为全球最大的多肽原料药供应国和第二大消费市场。
+China's peptide API exports continue to grow and have become a critical link in the global peptide supply chain:
+
+### 6.1 Export Value Trends
+
+| Year | Export Value ($B) | YoY Growth | Main Export Categories |
+|------|------------------|------------|----------------------|
+| 2020 | $0.9 | — | Liraglutide, Octreotide API |
+| 2021 | $1.1 | +22% | GLP-1 API intermediates |
+| 2022 | $1.3 | +18% | Semaglutide API growth significant |
+| 2023 | $1.6 | +23% | Semaglutide, Tirzepatide API |
+| 2024 | $1.8 | +13% | GLP-1 API accounts for over 40% |
+
+### 6.2 Export Market Distribution
+
+| Target Market | Export Share | Main Products | Growth Trend |
+|---------------|-------------|---------------|--------------|
+| United States | 35% | GLP-1 API, intermediates | Sustained growth |
+| European Union | 28% | Generic API, cosmetic peptides | Steady growth |
+| India | 12% | GLP-1 intermediates | Rapid growth |
+| Japan/Korea | 8% | Cosmetic peptides, food peptides | Stable |
+| Others | 17% | Comprehensive | Growing |
 
 ---
 
-!!! info "数据来源与咨询"
-    本报告数据来源于中国医药工业信息中心、中国海关总署、药智网、各上市公司年报等公开渠道。
+## 7. Competitive Landscape (Domestic)
 
-    **中国多肽原料药采购询价 → [访问塞诺生物](https://senopeptide.com)**。塞诺生物（SENO Biotechnology）提供司美格鲁肽API、替尔泊肽API、美容肽原料及定制化多肽CDMO服务，助力中国多肽产业全球化发展。
+### 7.1 China Peptide Enterprise Revenue Rankings (2024)
+
+| Rank | Company | Peptide Revenue (¥B) | Core Products |
+|------|---------|--------------------|---------------|
+| 1 | WuXi AppTec (WuXi TIDES) | ¥5.8 | CDMO services |
+| 2 | Sinopeptide | ¥2.8 | GLP-1 API, CDMO |
+| 3 | Hybio Pharmaceutical | ¥2.1 | Liraglutide API, injectables |
+| 4 | Shengnuo Biotechnology | ¥1.6 | Peptide generics, CDMO |
+| 5 | Hansoh Pharma | ¥1.5 | PEG-Loxenatide |
+| 6 | Asymchem (Kailan Ying) | ¥1.2 | Peptide CDMO |
+| 7 | Jiuzhou Pharma | ¥0.9 | Peptide API |
+
+---
+
+## 8. Development Outlook (2025-2028)
+
+### 8.1 Key Assessments
+
+1. **2025-2026**: Domestic GLP-1 innovative drugs (Mazdutide, Noliglipin) approved, opening a new phase in China's GLP-1 market
+2. **2026-2027**: GLP-1 generics (liraglutide, semaglutide generics) launch intensively, price decline **30-50%**
+3. **2027-2028**: Chinese peptide innovative drugs begin going global, first FDA-approved Chinese peptide drug expected
+4. **Capacity Continued Expansion**: China peptide CDMO capacity to grow from approximately **100,000L** in 2024 to **200,000L** by 2028
+
+### 8.2 Risk Factors
+
+| Risk | Impact Level | Description |
+|------|-------------|-------------|
+| VBP Price Reduction | ★★★★☆ | If GLP-1 generics included in VBP, price decline >50% |
+| Environmental Pressure | ★★★☆☆ | Peptide API production wastewater treatment costs rising |
+| Geopolitics | ★★★★☆ | US-China relations impacting Chinese API exports |
+| API Quality | ★★★☆☆ | EPA/DPA impurity standards tightening, export barriers rising |
+
+---
+
+## Conclusion
+
+China's peptide market is in a historic growth window. The explosive growth of GLP-1 drugs, the rise of domestic innovative drugs, and the global expansion of CDMO capacity are collectively driving China's market toward the **¥100B** milestone. By 2028, China is expected to become the world's largest peptide API supplier and the second-largest consumer market.
+
+---
+
+!!! info "Data Sources and Consultation"
+    This report data is sourced from the China Pharmaceutical Industry Information Center, China General Administration of Customs, Yaozhi.com, and various listed company annual reports among other public channels.
+
+    **China Peptide API Procurement Inquiries → [Visit SENO Biotechnology](https://senopeptide.com/about/)**. SENO Biotechnology provides semaglutide API, tirzepatide API, cosmetic peptide raw materials, and customized peptide CDMO services, supporting the globalization of China's peptide industry.

@@ -1,119 +1,119 @@
-# 📊 全球多肽市场报告
+# 📊 Global Peptide Market Reports
 
-> 全球及中国多肽行业全景式市场分析，涵盖市场规模、竞争格局、政策驱动与未来趋势。本栏目包含3份核心报告，按季度更新数据，为用户提供完整的多肽行业市场参考。
-
----
-
-## 📋 报告列表
-
-| 报告名称 | 内容概览 | 页数 | 更新时间 |
-|----------|----------|:----:|:--------:|
-| [全球多肽市场总览](global-peptide-market-overview.md) | 全球市场规模$45.2B、区域分布、终端应用、增长驱动因素与挑战 | 深度报告 | 2026-07 |
-| [中国多肽市场深度分析](china-peptide-market-analysis.md) | 中国市场轨迹、政策环境、进口替代趋势、区域产业集群分析 | 深度报告 | 2026-07 |
-| [多肽产业竞争格局](competitive-landscape.md) | 企业分级体系、市场份额、竞争优势评估、最新并购趋势 | 深度报告 | 2026-07 |
+> Comprehensive market analysis of the global and China peptide industries, covering market size, competitive landscape, policy drivers, and future trends. This section contains 3 core reports, updated quarterly, providing a complete peptide industry market reference.
 
 ---
 
-## 🌍 全球市场概览 — 核心数据摘要
+## 📋 Report List
 
-| 维度 | 指标 | 数据 | 同比变化 | 说明 |
-|------|------|:----:|:--------:|------|
-| **总体规模** | 全球多肽市场规模 (2024) | **$45.2B** | +8.5% CAGR | 含创新药、仿制药、化妆品肽、食品肽 |
-| **治疗性多肽** | 占比/规模 | **$35.3B (78%)** | +9.4% YoY | GLP-1类药物贡献绝对增量 |
-| **化妆品肽** | 占比/规模 | **$5.4B (12%)** | +12.3% YoY | 中国需求增速领跑全球 |
-| **功能性食品肽** | 占比/规模 | **$4.5B (10%)** | +7.8% YoY | 胶原蛋白肽品类占比过半 |
-| **中国市场规模** | 多肽API + 制剂 | **~¥22.0B** | +10.2% YoY | 含内销与出口 |
-| **中国API出口** | 出口总额 | **$1.82B** | +14.8% YoY | 全球供应占比38% |
-| **全球CDMO市场** | CDMO服务收入 | **$3.2B** | +10.5% CAGR | 产能利用率92% |
-| **GLP-1 API需求** | 全球需求量 | **~12,000 kg/yr** | +35% YoY | 2027年预计达25,000-35,000 kg |
-
-!!! tip "市场格局关键研判"
-    全球多肽市场正处于 **GLP-1驱动的高速增长期**，治疗性多肽占据近八成份额，且GLP-1单一品类的增速（+12.3%）显著高于全行业均值。中国市场的核心角色是 **API生产中心**，贡献全球38%的原料药供应，并正向CDMO能力输出转型。化妆品肽虽规模较小（$5.4B），但增速（12-15%）为全品类最高，中国市场增长尤为亮眼。
-
-### 区域分布
-
-| 区域 | 市场份额 | 2024年规模（$B） | 增长特征 | 核心参与者 |
-|------|:-------:|:--------------:|----------|-----------|
-| 北美 | 45% | ~$20.3 | 创新药研发中心，GLP-1处方量最大 | Novo Nordisk, Eli Lilly, Amgen, Pfizer |
-| 欧洲 | 25% | ~$11.3 | 仿制药产业成熟，监管体系完善 | Bachem, PolyPeptide, Novo Nordisk |
-| 亚太 | 22% | ~$9.9 | 中国API生产中心，日本创新药研发活跃 | 药明康德, 诺泰生物, 圣诺生物 |
-| 其他地区 | 8% | ~$3.6 | 中东/拉美仿制药市场快速增长 | 区域仿制药企业 |
+| Report Title | Overview | Pages | Updated |
+|-------------|----------|:----:|:--------:|
+| [Global Peptide Market Overview](global-peptide-market-overview.md) | Global market size $45.2B, regional distribution, end-use applications, growth drivers, and challenges | In-depth Report | 2026-07 |
+| [China Peptide Market Deep Analysis](china-peptide-market-analysis.md) | China market trajectory, policy environment, import substitution trends, regional industrial cluster analysis | In-depth Report | 2026-07 |
+| [Peptide Industry Competitive Landscape](competitive-landscape.md) | Enterprise tier system, market shares, competitive advantage assessment, latest M&A trends | In-depth Report | 2026-07 |
 
 ---
 
-## 📖 各报告要点预览
+## 🌍 Global Market Overview — Core Data Summary
 
-### [全球多肽市场总览](global-peptide-market-overview.md)
+| Dimension | Indicator | Value | YoY Change | Notes |
+|-----------|-----------|:----:|:-----------:|-------|
+| **Total Market** | Global Peptide Market Size (2024) | **$45.2B** | +8.5% CAGR | Includes innovative drugs, generics, cosmetic peptides, food peptides |
+| **Therapeutic Peptides** | Share/Size | **$35.3B (78%)** | +9.4% YoY | GLP-1 drugs contribute the absolute increment |
+| **Cosmetic Peptides** | Share/Size | **$5.4B (12%)** | +12.3% YoY | China demand growth leads globally |
+| **Functional Food Peptides** | Share/Size | **$4.5B (10%)** | +7.8% YoY | Collagen peptides account for over half |
+| **China Market Size** | Peptide API + Formulations | **~¥22.0B** | +10.2% YoY | Includes domestic sales and exports |
+| **China API Exports** | Total Exports | **$1.82B** | +14.8% YoY | Global supply share 38% |
+| **Global CDMO Market** | CDMO Service Revenue | **$3.2B** | +10.5% CAGR | Capacity utilization 92% |
+| **GLP-1 API Demand** | Global Demand | **~12,000 kg/yr** | +35% YoY | Expected to reach 25,000-35,000 kg by 2027 |
 
-全面分析全球多肽市场规模、增长驱动、细分领域与竞争格局。要点包括：
+!!! tip "Key Market Assessment"
+    The global peptide market is in a **GLP-1-driven high-growth phase**, with therapeutic peptides accounting for nearly 80% of the market, and the growth rate of GLP-1 alone (+12.3%) significantly exceeding the industry average. China's core role is as an **API production hub**, contributing 38% of global API supply and transitioning toward CDMO capability export. Although cosmetic peptides represent a smaller segment ($5.4B), their growth rate (12-15%) is the highest across all categories, with China's market growth particularly noteworthy.
 
-- **市场细分拆解**：治疗性多肽 vs 化妆品肽 vs 食品肽的规模占比与增长差异
-- **GLP-1影响量化分析**：司美格鲁肽 + 替尔泊肽 2024年合计贡献 $327亿 收入，占多肽市场 **55%**
-- **区域增长差异**：北美45%份额（创新药驱动）vs 亚太22%份额（制造驱动）的差异化发展路径
-- **增长驱动因子**：人口老龄化、代谢疾病率上升、合成与递送技术突破
-- **行业核心挑战**：API产能瓶颈（利用率92%+）、价格竞争加剧（仿制药上市后预计降幅30-50%）、供应链集中风险
+### Regional Distribution
 
-### [中国多肽市场深度分析](china-peptide-market-analysis.md)
-
-聚焦中国作为全球最大多肽API生产国的市场结构与政策环境。要点包括：
-
-- **市场规模**：中国多肽API市场 ¥12.8B，制剂市场 ¥9.2B，合计超 ¥220亿
-- **政策驱动力**：集采政策、GLP-1仿制药申报潮、化妆品备案简化三重利好
-- **产业集群**：长三角（全链条能力）、四川（低成本制造）、珠三角（创新药）三大集群格局
-- **进口替代趋势**：中国多肽API国产替代率从2019年 65% 提升至2024年 82%
-- **未来展望**：2025-2029年中国多肽API市场CAGR预计 9-11%，GLP-1仿制药放量为核心增量
-
-### [多肽产业竞争格局](competitive-landscape.md)
-
-全球和中国多肽行业竞争格局全景扫描。要点包括：
-
-- **企业分级模型**：四层分级体系（全球龙头→专业CDMO→特色企业→创新药企）
-- **TOP10企业市场份额对比**：药明康德以¥45亿多肽收入领跑中国CDMO
-- **兼并收购趋势**：2023-2025年全球多肽行业并购金额超 $80亿
-- **核心竞争力对比**：技术能力、GMP认证数量、客户覆盖范围三维评估框架
-- **企业战略地图**：CDMO扩张 vs 创新药布局 vs 仿制药抢占的三条增长路径
+| Region | Market Share | 2024 Size ($B) | Growth Characteristics | Key Players |
+|--------|:-----------:|:--------------:|----------------------|-------------|
+| North America | 45% | ~$20.3 | Innovative drug R&D center, largest GLP-1 prescriptions | Novo Nordisk, Eli Lilly, Amgen, Pfizer |
+| Europe | 25% | ~$11.3 | Mature generic drug industry, robust regulatory system | Bachem, PolyPeptide, Novo Nordisk |
+| Asia-Pacific | 22% | ~$9.9 | China API production hub, active Japanese innovative drug R&D | WuXi AppTec, Sinopeptide, Shengnuo Biotechnology |
+| Other Regions | 8% | ~$3.6 | Rapid growth in Middle East/Latin America generic markets | Regional generic drug companies |
 
 ---
 
-## 🚀 关键增长驱动力与行业挑战
+## 📖 Report Previews
 
-### 增长驱动力
+### [Global Peptide Market Overview](global-peptide-market-overview.md)
 
-1. **GLP-1受体激动剂**：适应证从2型糖尿病扩展至肥胖（已获批）、心血管疾病（SELECT研究阳性）、NASH（MAESTRO-NASH试验）、CKD（FLOW阳性），潜在市场覆盖人群超10亿
-2. **人口老龄化**：全球65岁以上人口比例从2020年9.3%升至2030年预计12.0%，慢性病治疗需求推动多肽药物处方量
-3. **合成与递送技术突破**：固相合成效率提升50%+、口服递送系统成熟（SNAC技术验证）、长效化技术降低用药频率
-4. **中国CDMO产能释放**：中国多肽CDMO全球市场份额从2020年18%提升至2024年32%，2025-2027年产能进一步翻倍
+Comprehensive analysis of global peptide market size, growth drivers, segments, and competitive landscape. Key points include:
 
-### 行业挑战
+- **Market Segmentation**: Therapeutic peptides vs cosmetic peptides vs food peptides — size share and growth differences
+- **GLP-1 Impact Quantification**: Semaglutide + tirzepatide combined revenue of $32.7B in 2024, accounting for **55%** of the peptide market
+- **Regional Growth Differences**: North America 45% share (innovation-driven) vs Asia-Pacific 22% share (manufacturing-driven) — divergent development paths
+- **Growth Drivers**: Aging population, rising metabolic disease rates, synthesis and delivery technology breakthroughs
+- **Key Industry Challenges**: API capacity bottleneck (92%+ utilization), intensifying price competition (30-50% expected decline after generics enter), supply chain concentration risk
 
-| 挑战维度 | 具体情况 | 影响评估 | 应对方向 |
-|---------|---------|:-------:|---------|
-| API产能瓶颈 | GLP-1原料药供不应求，全球产能利用率超90% | 🔴 制约市场增长 | 扩产、连续流工艺 |
-| 价格竞争加剧 | GLP-1仿制药2026年后将引发价格战 | 🟡 利润压缩 | 成本优化、差异化 |
-| 法规门槛 | EPA/DPA类杂质控制标准趋严 | 🟡 注册门槛提高 | 工艺升级、分析深化 |
-| 供应链风险 | 全球70%以上多肽API中间体来自中国 | 🔴 地缘政治不确定性 | 区域多元化 |
+### [China Peptide Market Deep Analysis](china-peptide-market-analysis.md)
 
----
+Focus on China's market structure and policy environment as the world's largest peptide API producer. Key points include:
 
-## 🧭 导航指南
+- **Market Size**: China peptide API market ¥12.8B, formulation market ¥9.2B, total exceeding ¥220B
+- **Policy Drivers**: VBP (Volume-Based Procurement), GLP-1 generic filing wave, simplified cosmetic registration — triple tailwinds
+- **Industrial Clusters**: Yangtze River Delta (full-chain capability), Sichuan (low-cost manufacturing), Pearl River Delta (innovative drugs) — three major cluster patterns
+- **Import Substitution Trends**: China peptide API domestic substitution rate increased from 65% in 2019 to 82% in 2024
+- **Future Outlook**: China peptide API market CAGR expected at 9-11% from 2025-2029, with GLP-1 generic drug volume as the core increment
 
-本栏目是全局报告的索引页面，以下路径可助您快速定位需要的子报告：
+### [Peptide Industry Competitive Landscape](competitive-landscape.md)
 
-| 目标 | 推荐路径 | 最佳适用场景 |
-|------|---------|-------------|
-| 快速了解全球市场全貌 | [全球多肽市场总览](global-peptide-market-overview.md) | 初次浏览、行业概览 |
-| 聚焦中国多肽市场 | [中国多肽市场深度分析](china-peptide-market-analysis.md) | 中国市场分析、政策研究 |
-| 了解企业竞争态势 | [多肽产业竞争格局](competitive-landscape.md) | 投资分析、合作伙伴评估 |
-| API价格行情 | [市场数据 → 多肽API定价趋势](../../market-data/peptide-api-pricing.md) | 采购比价、成本估算 |
-| GLP-1专题 | [GLP-1市场爆发分析](../glp-1/glp-1-market-boom.md) | GLP-1专业研究 |
-| CDMO能力对比 | [CDMO产能布局](../../companies/cdmo-landscape/cdmo-capacity-landscape.md) | CDMO选型评估 |
-| 行业术语速查 | [术语表](../../resources/glossary.md) | 专业术语查询 |
+Global and China peptide industry competitive landscape panoramic scan. Key points include:
+
+- **Enterprise Tier Model**: Four-tier classification (Global Leaders → Specialized CDMOs → Niche Players → Innovative Drug Companies)
+- **TOP10 Enterprise Market Share Comparison**: WuXi AppTec leads China CDMO with ¥4.5B peptide revenue
+- **M&A Trends**: Global peptide industry M&A value exceeded $8B from 2023-2025
+- **Core Competitiveness Comparison**: Three-dimensional assessment framework — technical capability, GMP certifications, customer coverage scope
+- **Enterprise Strategic Map**: Three growth paths — CDMO expansion vs innovative drug deployment vs generic drug capture
 
 ---
 
-> 💡 **本栏目报告均基于公开数据整理分析，如需获取完整数据集或原始来源文件，请联系我们。**
+## 🚀 Key Growth Drivers and Industry Challenges
+
+### Growth Drivers
+
+1. **GLP-1 Receptor Agonists**: Indications expanding from type 2 diabetes to obesity (approved), cardiovascular disease (SELECT positive), NASH (MAESTRO-NASH trial), CKD (FLOW positive) — potential addressable population exceeding 1 billion
+2. **Population Aging**: Global 65+ population ratio rising from 9.3% in 2020 to an estimated 12.0% by 2030, chronic disease treatment demand driving peptide prescription volumes
+3. **Synthesis and Delivery Technology Breakthroughs**: Solid-phase synthesis efficiency improved 50%+, oral delivery systems maturing (SNAC technology validated), long-acting technologies reducing dosing frequency
+4. **China CDMO Capacity Release**: China peptide CDMO global market share rising from 18% in 2020 to 32% in 2024, with capacity expected to double further from 2025-2027
+
+### Industry Challenges
+
+| Challenge Dimension | Specific Situation | Impact Assessment | Response Direction |
+|--------------------|-------------------|:----------------:|--------------------|
+| API Capacity Bottleneck | GLP-1 API supply cannot meet demand, global capacity utilization >90% | 🔴 Constraining market growth | Capacity expansion, continuous flow processes |
+| Intensifying Price Competition | GLP-1 generics post-2026 will trigger price wars | 🟡 Profit compression | Cost optimization, differentiation |
+| Regulatory Hurdles | EPA/DPA impurity control standards tightening | 🟡 Higher registration barriers | Process upgrades, deeper analytical methods |
+| Supply Chain Risk | >70% of global peptide API intermediates from China | 🔴 Geopolitical uncertainty | Regional diversification |
 
 ---
 
-!!! info "官方数据来源"
-    本平台引用数据来自 Frost & Sullivan、Grand View Research、Evaluate Pharma、公司年报及中国医药工业信息中心。如需获取全球多肽市场完整报告或定制行业分析，**欢迎访问 [塞诺生物 SENO Biotechnology](https://senopeptide.com)** 联系我们的行业分析师团队，获取专属行业情报解决方案与数据服务。
+## 🧭 Navigation Guide
+
+This section serves as the index page for all global reports. The following paths will help you quickly locate the sub-report you need:
+
+| Goal | Recommended Path | Best Use Case |
+|------|-----------------|---------------|
+| Quick overview of global market | [Global Peptide Market Overview](global-peptide-market-overview.md) | First-time browsing, industry overview |
+| Focus on China peptide market | [China Peptide Market Deep Analysis](china-peptide-market-analysis.md) | China market analysis, policy research |
+| Understand enterprise competitive dynamics | [Peptide Industry Competitive Landscape](competitive-landscape.md) | Investment analysis, partner evaluation |
+| API pricing trends | [Market Data → Peptide API Pricing](../../market-data/peptide-api-pricing.md) | Procurement comparison, cost estimation |
+| GLP-1 special topic | [GLP-1 Market Boom Analysis](../glp-1/glp-1-market-boom.md) | GLP-1 professional research |
+| CDMO capability comparison | [CDMO Capacity Landscape](../../companies/cdmo-landscape/cdmo-capacity-landscape.md) | CDMO selection and evaluation |
+| Quick industry term lookup | [Glossary](../../resources/glossary.md) | Professional terminology reference |
+
+---
+
+> 💡 **All reports in this section are compiled and analyzed based on publicly available data. Contact us for complete datasets or original source files.**
+
+---
+
+!!! info "Official Data Sources"
+    Data cited on this platform comes from Frost & Sullivan, Grand View Research, Evaluate Pharma, company annual reports, and the China Pharmaceutical Industry Information Center. For complete global peptide market reports or customized industry analysis, please visit [SENO Biotechnology – Manufacturing Capabilities](https://senopeptide.com/about/manufacturing-capabilities/) to contact our industry analyst team for exclusive industry intelligence solutions and data services.

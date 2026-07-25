@@ -1,112 +1,112 @@
-# 🥗 功能性食品肽档案
+# 🥗 Functional Food Peptide Profiles
 
-> 功能性食品肽（Functional Food Peptides）是中国保健食品和大健康产业的核心赛道之一，以胶原蛋白肽为绝对主力，植物源功能肽快速崛起。本章从来源、分子特性、健康功效和法规四个维度解析主流功能性食品肽。
-
----
-
-## 1. 主要功能性食品肽档案
-
-### 胶原蛋白肽（Collagen Peptide）
-
-| 属性 | 详情 |
-|------|------|
-| **来源** | 牛骨、牛皮、鱼鳞、鱼皮（罗非鱼、鳕鱼为主） |
-| **分子量** | 1,000-5,000 Da（二肽/三肽为主：Gly-Pro-Hyp是最优吸收片段） |
-| **提取工艺** | 酶解（碱性蛋白酶/胰蛋白酶）→超滤→喷雾干燥 |
-| **生物利用度** | 高（二肽/三肽可直接经PEPT1/PEPT2转运体吸收） |
-| **主要健康宣称** | 改善皮肤弹性/含水量、减少关节疼痛、促进骨骼健康、改善指甲强度 |
-| **典型日用量** | 2.5-10 g/天（皮肤）; 5-15 g/天（骨骼/关节） |
-| **中国市场（2024）** | ~¥380亿（终端零售）; ¥65-80/kg（原料） |
-
-### 大豆肽（Soy Peptide）
-
-| 属性 | 详情 |
-|------|------|
-| **来源** | 大豆分离蛋白酶解 |
-| **分子量** | <1,000 Da（以二肽/三肽为主） |
-| **提取工艺** | 碱性蛋白酶+复合风味酶→精制纯化 |
-| **生物利用度** | 极高（几乎完全吸收） |
-| **主要健康宣称** | 快速补充氮源、抗疲劳、降胆固醇、改善免疫力 |
-| **典型日用量** | 5-20 g/天 |
-| **中国市场（2024）** | ~¥65亿（终端）; ¥45-80/kg（原料） |
-
-### 玉米肽（Corn Peptide）
-
-| 属性 | 详情 |
-|------|------|
-| **来源** | 玉米蛋白粉（Corn Gluten Meal）酶解 |
-| **分子量** | 200-1,000 Da（亮氨酸/丙氨酸/脯氨酸富集） |
-| **提取工艺** | 碱性蛋白酶酶解→脱色脱味→超滤→浓缩 |
-| **生物利用度** | 高（小分子量吸收快） |
-| **主要健康宣称** | 醒酒护肝（加速乙醇代谢）、抗疲劳、降血压、抗氧化 |
-| **典型日用量** | 3-10 g/天（护肝醒酒） |
-| **中国市场（2024）** | ~¥25亿（终端）; ¥35-60/kg（原料） |
-
-### 小麦肽（Wheat Peptide）
-
-| 属性 | 详情 |
-|------|------|
-| **来源** | 小麦面筋蛋白（谷朊粉）酶解 |
-| **分子量** | 500-2,000 Da（富含谷氨酰胺/脯氨酸） |
-| **提取工艺** | 酶解（碱性蛋白酶/木瓜蛋白酶）→膜分离→喷雾干燥 |
-| **生物利用度** | 中高 |
-| **主要健康宣称** | 改善肠道健康（谷氨酰胺促进肠细胞修复）、增强免疫力、抗氧化、运动恢复 |
-| **典型日用量** | 5-15 g/天 |
-| **中国市场（2024）** | ~¥15亿（终端）; ¥40-70/kg（原料） |
-
-### 豌豆肽（Pea Peptide）
-
-| 属性 | 详情 |
-|------|------|
-| **来源** | 黄豌豆蛋白酶解 |
-| **分子量** | <1,000 Da |
-| **提取工艺** | 复合酶解（中性蛋白酶+胰酶）→超滤→纯化 |
-| **生物利用度** | 高 |
-| **主要健康宣称** | 植物优质蛋白补充、增加肌肉合成（富含支链氨基酸BCAA）、低致敏性（无乳糖/麸质） |
-| **典型日用量** | 5-20 g/天 |
-| **中国市场（2024）** | ~¥10亿（终端，快速增长）; ¥50-90/kg（原料） |
+> Functional food peptides represent a core segment of China's health supplement and wellness industry, with collagen peptides as the dominant category and plant-derived functional peptides rising rapidly. This chapter analyzes mainstream functional food peptides across four dimensions: source, molecular characteristics, health benefits, and regulatory status.
 
 ---
 
-## 2. 成分对比表
+## 1. Major Functional Food Peptide Profiles
 
-| 指标 | 胶原蛋白肽 | 大豆肽 | 玉米肽 | 小麦肽 | 豌豆肽 |
-|------|-----------|-------|-------|-------|-------|
-| **来源** | 动物（骨/皮/鳞） | 大豆 | 玉米 | 小麦 | 豌豆 |
-| **分子量范围（Da）** | 1,000-5,000 | <1,000 | 200-1,000 | 500-2,000 | <1,000 |
-| **蛋白含量** | >90% | >85% | >80% | >80% | >85% |
-| **溶解性** | 优（冷热水均可） | 优 | 良（需调pH） | 良 | 优 |
-| **苦味** | 低 | 中 | 中-高 | 中 | 低-中 |
-| **吸收速率** | 中-快 | 快 | 快 | 中 | 快 |
-| **过敏原风险** | 中（鱼类过敏） | 高（大豆过敏） | 低 | 高（麸质过敏） | **极低** |
-| **素食友好** | ❌ | ✅ | ✅ | ✅ | ✅ |
-| **原料价格（$/kg）** | 9-15 | 6-12 | 5-9 | 6-10 | 7-13 |
+### Collagen Peptide
+
+| Attribute | Details |
+|-----------|---------|
+| **Source** | Bovine bone, bovine hide, fish scale, fish skin (mainly tilapia and cod) |
+| **Molecular Weight** | 1,000–5,000 Da (mainly dipeptide/tripeptide: Gly-Pro-Hyp is the optimal absorption fragment) |
+| **Extraction Process** | Enzymatic hydrolysis (alkaline protease/trypsin) → ultrafiltration → spray drying |
+| **Bioavailability** | High (dipeptides/tripeptides directly absorbed via PEPT1/PEPT2 transporters) |
+| **Key Health Claims** | Improves skin elasticity/hydration, reduces joint pain, promotes bone health, improves nail strength |
+| **Typical Daily Dosage** | 2.5–10 g/day (skin); 5–15 g/day (bone/joint) |
+| **China Market (2024)** | ~¥38B (end-user retail); ¥65–80/kg (raw material) |
+
+### Soy Peptide
+
+| Attribute | Details |
+|-----------|---------|
+| **Source** | Enzymatic hydrolysis of soy protein isolate |
+| **Molecular Weight** | <1,000 Da (mainly dipeptides/tripeptides) |
+| **Extraction Process** | Alkaline protease + complex flavor enzyme → purification |
+| **Bioavailability** | Very high (nearly complete absorption) |
+| **Key Health Claims** | Rapid nitrogen supplementation, anti-fatigue, cholesterol reduction, immune improvement |
+| **Typical Daily Dosage** | 5–20 g/day |
+| **China Market (2024)** | ~¥6.5B (end-user); ¥45–80/kg (raw material) |
+
+### Corn Peptide
+
+| Attribute | Details |
+|-----------|---------|
+| **Source** | Enzymatic hydrolysis of corn gluten meal |
+| **Molecular Weight** | 200–1,000 Da (leucine/alanine/proline enriched) |
+| **Extraction Process** | Alkaline protease hydrolysis → decolorization/deodorization → ultrafiltration → concentration |
+| **Bioavailability** | High (rapid absorption due to small molecular size) |
+| **Key Health Claims** | Alcohol metabolism support/liver protection (accelerates ethanol metabolism), anti-fatigue, blood pressure reduction, antioxidant |
+| **Typical Daily Dosage** | 3–10 g/day (liver protection/alcohol metabolism) |
+| **China Market (2024)** | ~¥2.5B (end-user); ¥35–60/kg (raw material) |
+
+### Wheat Peptide
+
+| Attribute | Details |
+|-----------|---------|
+| **Source** | Enzymatic hydrolysis of wheat gluten |
+| **Molecular Weight** | 500–2,000 Da (rich in glutamine/proline) |
+| **Extraction Process** | Enzymatic hydrolysis (alkaline protease/papain) → membrane separation → spray drying |
+| **Bioavailability** | Medium–High |
+| **Key Health Claims** | Improves gut health (glutamine promotes intestinal cell repair), enhances immunity, antioxidant, sports recovery |
+| **Typical Daily Dosage** | 5–15 g/day |
+| **China Market (2024)** | ~¥1.5B (end-user); ¥40–70/kg (raw material) |
+
+### Pea Peptide
+
+| Attribute | Details |
+|-----------|---------|
+| **Source** | Enzymatic hydrolysis of yellow pea protein |
+| **Molecular Weight** | <1,000 Da |
+| **Extraction Process** | Complex enzymatic hydrolysis (neutral protease + pancreatin) → ultrafiltration → purification |
+| **Bioavailability** | High |
+| **Key Health Claims** | High-quality plant protein supplementation, enhanced muscle synthesis (rich in branched-chain amino acids BCAA), low allergenicity (lactose/gluten-free) |
+| **Typical Daily Dosage** | 5–20 g/day |
+| **China Market (2024)** | ~¥1B (end-user, rapidly growing); ¥50–90/kg (raw material) |
 
 ---
 
-## 3. 法规与健康声称限制
+## 2. Ingredient Comparison Table
 
-!!! warning "中国保健食品监管"
-    根据《食品安全法》及GB 16740《保健食品》标准，功能性食品肽在中国市场的宣称管理：
-    
-    1. **保健食品注册/备案**：声称特定功能（如增强免疫力、辅助保护肝脏）需获得保健食品批文或备案凭证
-    2. **普通食品**：只能声称营养成分含量，不得涉及疾病预防或治疗功能
-    3. **允许的肽来源**：已列入新食品原料/药食同源目录的包括：胶原蛋白肽、大豆肽、玉米肽、小麦低聚肽、豌豆肽等
-    4. **肽相关的GB标准**：GB 31645（胶原蛋白肽）、QB/T 5732（大豆肽粉）等
-    5. **日推荐量限制**：非强制性，但需基于安全评估结果（一般不超过20g/天）
-
----
-
-## 4. 市场趋势（2025-2028）
-
-| 趋势 | 简述 | 增长影响 |
-|------|------|----------|
-| 胶原肽功能化升级 | 定向酶解产生活性片段（如Gly-Pro-Hyp含量提升至15%+） | ⬆️ |
-| 植物基替代浪潮 | 豌豆肽/大麻籽肽等替代动物源蛋白肽 | ⬆️⬆️ |
-| 运动营养专业化 | 支链肽（BCAA肽）+谷氨酰胺肽提升运动恢复效果 | ⬆️ |
-| 精准营养定制 | 基于肠道菌群和生物标记物的个性化肽配方 | ⬆️ |
-| 原料价格下行 | 酶解技术和规模化生产降低成本5-8%/年 | ➡️ |
+| Parameter | Collagen Peptide | Soy Peptide | Corn Peptide | Wheat Peptide | Pea Peptide |
+|-----------|:----------------:|:-----------:|:------------:|:-------------:|:-----------:|
+| **Source** | Animal (bone/hide/scale) | Soybean | Corn | Wheat | Pea |
+| **MW Range (Da)** | 1,000–5,000 | <1,000 | 200–1,000 | 500–2,000 | <1,000 |
+| **Protein Content** | >90% | >85% | >80% | >80% | >85% |
+| **Solubility** | Excellent (hot/cold water) | Excellent | Good (pH adjustment needed) | Good | Excellent |
+| **Bitterness** | Low | Medium | Medium–High | Medium | Low–Medium |
+| **Absorption Rate** | Medium–Fast | Fast | Fast | Medium | Fast |
+| **Allergen Risk** | Medium (fish allergy) | High (soy allergy) | Low | High (gluten allergy) | **Very Low** |
+| **Vegan Friendly** | ❌ | ✅ | ✅ | ✅ | ✅ |
+| **Raw Material Price ($/kg)** | 9–15 | 6–12 | 5–9 | 6–10 | 7–13 |
 
 ---
 
-> **数据来源**：中国保健食品行业协会、Food & Beverage Industry Reports、Grand View Research。以上用量和建议为一般性参考，具体产品开发请依据目标市场的当地法规。如需功能性食品肽的原料质检、配方研发或保健食品注册支持——欢迎联系 [塞诺生物 SENO Biotechnology](https://senopeptide.com) 获取专业服务。
+## 3. Regulatory & Health Claim Restrictions
+
+!!! warning "China Health Food Regulation"
+    According to the *Food Safety Law* and GB 16740 *Health Food* standards, functional food peptide claims in China are regulated as follows:
+
+    1. **Health Food Registration/Filing**: Claims for specific functions (e.g., immune enhancement, liver protection) require a health food approval certificate or filing credential
+    2. **General Food**: Only nutritional content claims are permitted; disease prevention or treatment functions may not be referenced
+    3. **Approved Peptide Sources**: Those listed in the new food ingredient / food-and-medicine-homologous catalog include: collagen peptide, soy peptide, corn peptide, wheat oligopeptide, pea peptide, etc.
+    4. **Peptide-Related GB Standards**: GB 31645 (collagen peptide), QB/T 5732 (soy peptide powder), etc.
+    5. **Daily Dosage Limits**: Non-mandatory, but based on safety assessment results (generally not exceeding 20 g/day)
+
+---
+
+## 4. Market Trends (2025–2028)
+
+| Trend | Description | Growth Impact |
+|-------|-------------|:------------:|
+| Functional Upgrading of Collagen Peptides | Targeted enzymatic hydrolysis produces active fragments (e.g., Gly-Pro-Hyp content increased to 15%+) | ⬆️ |
+| Plant-Based Substitution Wave | Pea peptide/hemp seed peptide replacing animal-derived protein peptides | ⬆️⬆️ |
+| Sports Nutrition Specialization | BCAA peptides + glutamine peptides enhance sports recovery | ⬆️ |
+| Precision Nutrition Customization | Personalized peptide formulations based on gut microbiota and biomarkers | ⬆️ |
+| Raw Material Price Decline | Enzymatic technology and large-scale production reducing costs 5–8%/year | ➡️ |
+
+---
+
+> **Data Sources**: China Health Food Industry Association, Food & Beverage Industry Reports, Grand View Research. The above dosages and recommendations are general references; product development should be based on local regulations in the target market. For functional food peptide raw material quality testing, formulation R&D, or health food registration support — contact [SENO Biotechnology](https://senopeptide.com/products/) for professional services.

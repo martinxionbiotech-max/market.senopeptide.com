@@ -1,114 +1,114 @@
-# 📈 市场数据 — Market Data
+# 📈 Market Data
 
-> 多肽（肽类）原料药与中间体市场行情数据库，涵盖价格走势、供需分析、进出口贸易与企业财务对标。数据来源于海关总署、行业协会及上市公司公告，按月/季更新。
-
----
-
-## 📋 数据板块一览
-
-| 板块名称 | 核心内容 | 更新时间 | 数据覆盖 |
-|----------|----------|:--------:|:--------:|
-| [多肽API原料药定价趋势](peptide-api-pricing.md) | 按肽链长度（短/中/长）分类定价、纯度分级、历史价格对比 | 季度更新 | 2022-2026 |
-| [供需动态分析](supply-demand-analysis.md) | 产能利用率、需求增速、GLP-1驱动下的供给紧张分析 | 半年度更新 | 2020-2026 |
-| [进出口贸易数据](import-export-data.md) | 中国多肽API进出口额、目的地分布、贸易政策影响 | 年度更新 | 2020-2024 |
-| [企业营收对标](company-revenue-benchmark.md) | 头部多肽企业财务指标对标（营收、毛利、研发费用、市值） | 年度更新 | FY2024 |
+> A pricing and market intelligence database for peptide (peptide-based) APIs and intermediates, covering price trends, supply-demand analysis, import-export trade data, and corporate financial benchmarking. Data is sourced from the General Administration of Customs, industry associations, and publicly listed company filings, updated monthly/quarterly.
 
 ---
 
-## 🔑 关键定价基准概要
+## 📋 Data Sections Overview
 
-### 按肽链长度的API价格基准（2024-2025年均值）
-
-| 肽链分类 | 氨基酸范围 | Research Grade &lt;95% | GMP Grade ≥95% | GMP Grade ≥98% | 近6月趋势 |
-|----------|:---------:|:---------------------:|:--------------:|:--------------:|:---------:|
-| **短链肽** | 3–10 aa | $850–1,200/kg | $2,500–4,000/kg | $5,000–8,000/kg | ⬇️ 下行 |
-| **中链肽** | 10–30 aa | $5,000–8,000/kg | $8,000–15,000/kg | $15,000–25,000/kg | ➡️ 平稳 |
-| **长链肽** | 30–50 aa | $20,000–35,000/kg | $45,000–80,000/kg | $80,000–150,000/kg | ⬆️ 上行 |
-| **超长链肽** | >50 aa | $80,000–150,000/kg | $150,000–300,000/kg | $300,000+/kg | ⬆️ 上行 |
-
-### GLP-1 API 专项价格参考（2025 Q2）
-
-| API品种 | 纯度规格 | 参考价格范围 | 趋势 | 主要供应商 |
-|---------|:-------:|:-----------:|:----:|-----------|
-| 司美格鲁肽中间体 (7.1-7.2 aa) | 工业级 | $8,000–12,000/kg | ➡️ 稳定 | 诺泰生物、翰宇药业 |
-| 司美格鲁肽 API (≥99%) | GMP | $180,000–250,000/kg | ⬇️ 走低 | 诺泰生物、药明康德 |
-| 替尔泊肽 API (≥99%) | GMP | $200,000–300,000/kg | ➡️ 高位 | 药明康德、凯莱英 |
-| 利拉鲁肽 API (≥99%) | GMP | $5,000–10,000/kg | ⬇️ 下降 | 多家国产供应商 |
-
-!!! tip "GLP-1 API 价格趋势研判"
-    司美格鲁肽API自2024年Q4以来持续降价（从$300,000+/kg下降至$180,000–250,000/kg），主要驱动力为：(1) 中国CDMO产能释放带来供给增加；(2) 多家企业完成工艺优化降低生产成本；(3) 仿制药企业提前锁定产能协议的规模效应。预计2026-2027年随专利到期与新产能投产，价格将进一步下降30-50%。
+| Section | Core Content | Update Frequency | Data Coverage |
+|---------|-------------|:----------------:|:-------------:|
+| [Peptide API Pricing Trends](peptide-api-pricing.md) | Pricing by chain length (short/medium/long), purity grades, historical price comparisons | Quarterly | 2022–2026 |
+| [Supply-Demand Dynamics](supply-demand-analysis.md) | Capacity utilization, demand growth, GLP-1-driven supply tightness | Semi-annual | 2020–2026 |
+| [Import-Export Data](import-export-data.md) | China peptide API trade values, destination distribution, trade policy impacts | Annual | 2020–2024 |
+| [Company Revenue Benchmarking](company-revenue-benchmark.md) | Financial metrics for leading peptide companies (revenue, gross margin, R&D, market cap) | Annual | FY2024 |
 
 ---
 
-## 📊 市场数据概览 — 快速参考
+## 🔑 Key Pricing Benchmark Summary
 
-### 全球多肽API市场关键指标
+### API Price Benchmarks by Peptide Chain Length (2024–2025 Average)
 
-| 指标 | 最新值 | 2023年 | 2024年 | 2025E | 趋势 |
-|------|:-----:|:-----:|:-----:|:-----:|:----:|
-| 全球多肽API市场规模（$B） | ~$15.0 | $13.2 | $15.0 | $17.5 | ⬆️ 增长 |
-| 中国多肽API市场规模（¥B） | ~¥12.8 | ¥11.7 | ¥12.8 | ¥14.2 | ⬆️ 增长 |
-| 中国API出口总额（$B） | $1.82 (2024) | $1.58 | $1.82 | $2.05E | ⬆️ 增长 |
-| 全球API产能利用率 | ~92% | 88% | 92% | 95%+E | ⬆️ 紧张 |
-| 中国API产能占全球比 | ~38% | 36% | 38% | 40%+E | ⬆️ 提升 |
+| Peptide Category | Amino Acid Range | Research Grade <95% | GMP Grade ≥95% | GMP Grade ≥98% | 6-Month Trend |
+|-----------------|:----------------:|:-------------------:|:---------------:|:---------------:|:-------------:|
+| **Short-Chain** | 3–10 aa | $850–1,200/kg | $2,500–4,000/kg | $5,000–8,000/kg | ⬇️ Declining |
+| **Medium-Chain** | 10–30 aa | $5,000–8,000/kg | $8,000–15,000/kg | $15,000–25,000/kg | ➡️ Stable |
+| **Long-Chain** | 30–50 aa | $20,000–35,000/kg | $45,000–80,000/kg | $80,000–150,000/kg | ⬆️ Rising |
+| **Extra-Long Chain** | >50 aa | $80,000–150,000/kg | $150,000–300,000/kg | $300,000+/kg | ⬆️ Rising |
 
-### 中国多肽API出口目的地分布（2024）
+### GLP-1 API Special Pricing Reference (2025 Q2)
 
-| 目的地 | 出口占比 | 出口金额（$M） | 同比变化 | 主要品种 |
-|:------:|:-------:|:------------:|:--------:|---------|
-| 北美（美国+加拿大） | 35% | ~$637 | +18% YoY | GLP-1 API、美容肽 |
-| 欧洲（EU+UK+瑞士） | 28% | ~$510 | +12% YoY | 仿制药API、美容肽 |
-| 东南亚+印度 | 15% | ~$273 | +22% YoY | 短链肽、利拉鲁肽API |
-| 日韩 | 10% | ~$182 | +8% YoY | 高纯度定制肽 |
-| 其他地区 | 12% | ~$218 | +15% YoY | 多样化 |
+| API Product | Purity Specification | Reference Price Range | Trend | Key Suppliers |
+|-------------|:-------------------:|:--------------------:|:-----:|--------------|
+| Semaglutide Intermediate (7.1–7.2 aa) | Industrial Grade | $8,000–12,000/kg | ➡️ Stable | Sinopeptide, Hybio |
+| Semaglutide API (≥99%) | GMP | $180,000–250,000/kg | ⬇️ Declining | Sinopeptide, WuXi AppTec |
+| Tirzepatide API (≥99%) | GMP | $200,000–300,000/kg | ➡️ Elevated | WuXi AppTec, Asymchem |
+| Liraglutide API (≥99%) | GMP | $5,000–10,000/kg | ⬇️ Declining | Multiple domestic suppliers |
 
-### 全球CDMO产能利用率与布局
-
-| CDMO企业 | 固相合成产能 | 2025计划产能 | 产能利用率 | GMP认证 | 国家 |
-|---------|:----------:|:----------:|:---------:|:------:|:----:|
-| 药明康德 | 40,000L → 60,000L | 60,000L | >95% | FDA, EU, NMPA, PMDA | 中国 |
-| Bachem | ~30,000L | 35,000L | >90% | FDA, EU | 瑞士 |
-| PolyPeptide | ~25,000L | 28,000L | >85% | FDA, EU | 比利时 |
-| 诺泰生物 | 2,000 kg/yr → 5,000 kg/yr | 5,000 kg/yr | >95% | NMPA, FDA | 中国 |
-| 圣诺生物 | 1,500 kg/yr | 2,500 kg/yr | >85% | NMPA | 中国 |
-| 凯莱英 | ~5,000L | 8,000L | >90% | NMPA | 中国 |
+!!! tip "GLP-1 API Pricing Outlook"
+    Semaglutide API has been declining since Q4 2024 (from $300,000+/kg down to $180,000–250,000/kg). Key drivers: (1) increased supply from China CDMO capacity additions; (2) process optimization reducing production costs at multiple firms; (3) scale effects from early capacity lock-in agreements by generic manufacturers. A further 30–50% decline is expected by 2026–2027 as patents expire and new capacity comes online.
 
 ---
 
-## 📊 数据来源与方法论
+## 📊 Market Data Overview — Quick Reference
 
-!!! note "数据采集说明"
-    本板块所有价格数据采集自：
-    - **公开询价平台**：药智网、Chemical Book、Guidechem 的中位数报价
-    - **企业年报**：上市公司公告中API业务分部的收入与销量数据倒推
-    - **海关数据**：中国海关总署HS编码2937（多肽激素类）、2934（其他多肽）进出口统计
-    - **行业报告**：Frost & Sullivan、Grand View Research 多肽API专项报告
-    - **CDMO报价**：头部CDMO的公开报价单与RFP反馈数据
+### Global Peptide API Market Key Indicators
 
-    价格区间为 **各档位成交价中位数±20%范围**，非某一时点报价，仅供参考。如需实时报价，请直接联系供应商。数据更新频率为季度，下一次全面更新为2026年10月。
+| Metric | Latest Value | 2023 | 2024 | 2025E | Trend |
+|--------|:------------:|:----:|:----:|:-----:|:-----:|
+| Global Peptide API Market Size ($B) | ~$15.0 | $13.2 | $15.0 | $17.5 | ⬆️ Growth |
+| China Peptide API Market Size (¥B) | ~¥12.8 | ¥11.7 | ¥12.8 | ¥14.2 | ⬆️ Growth |
+| China API Export Total ($B) | $1.82 (2024) | $1.58 | $1.82 | $2.05E | ⬆️ Growth |
+| Global API Capacity Utilization | ~92% | 88% | 92% | 95%+E | ⬆️ Tightening |
+| China API Share of Global Capacity | ~38% | 36% | 38% | 40%+E | ⬆️ Rising |
 
-### 定价影响因素
+### China Peptide API Export Destination Breakdown (2024)
 
-| 因素 | 对价格的影响 | 说明 |
-|------|:----------:|------|
-| 肽链长度 | ⬆️ 正相关 | 每增加10 aa，合成难度与成本约增加3-5倍 |
-| 纯度要求 | ⬆️ 正相关 | 95%→98%纯度通常加价50-100% |
-| GMP等级 | ⬆️ 正相关 | GMP级较科研级溢价通常为2-5倍 |
-| 序列复杂性 | ⬆️ 正相关 | D-氨基酸、非天然AA、环化结构增加难度 |
-| 采购批量 | ⬇️ 负相关 | kg级较g级单价降低40-70% |
-| 供需平衡 | ⬆️⬇️ 双向 | GLP-1 API因供不应求溢价显著 |
+| Destination | Export Share | Export Value ($M) | YoY Change | Key Product Types |
+|:-----------:|:-----------:|:-----------------:|:----------:|-------------------|
+| North America (US + Canada) | 35% | ~$637 | +18% YoY | GLP-1 APIs, Cosmetic Peptides |
+| Europe (EU + UK + Switzerland) | 28% | ~$510 | +12% YoY | Generic APIs, Cosmetic Peptides |
+| Southeast Asia + India | 15% | ~$273 | +22% YoY | Short-Chain Peptides, Liraglutide API |
+| Japan + South Korea | 10% | ~$182 | +8% YoY | High-Purity Custom Peptides |
+| Other Regions | 12% | ~$218 | +15% YoY | Diversified |
+
+### Global CDMO Capacity Utilization and Expansion
+
+| CDMO | SPPS Capacity | 2025 Planned Capacity | Utilization Rate | GMP Certifications | Country |
+|------|:------------:|:--------------------:|:---------------:|:-----------------:|:-------:|
+| WuXi AppTec | 40,000L → 60,000L | 60,000L | >95% | FDA, EU, NMPA, PMDA | China |
+| Bachem | ~30,000L | 35,000L | >90% | FDA, EU | Switzerland |
+| PolyPeptide | ~25,000L | 28,000L | >85% | FDA, EU | Belgium |
+| Sinopeptide | 2,000 kg/yr → 5,000 kg/yr | 5,000 kg/yr | >95% | NMPA, FDA | China |
+| Shenggene | 1,500 kg/yr | 2,500 kg/yr | >85% | NMPA | China |
+| Asymchem | ~5,000L | 8,000L | >90% | NMPA | China |
 
 ---
 
-## 🧭 相关导航
+## 📊 Data Sources and Methodology
 
-| 导航目标 | 推荐页面 | 说明 |
-|---------|---------|------|
-| 全球市场总览 | [全球多肽市场总览](../reports/global-market/global-peptide-market-overview.md) | 全球市场规模与格局 |
-| GLP-1 API供应 | [GLP-1原料药供应链分析](../reports/glp-1/glp-1-api-supply-chain.md) | GLP-1 API产能深度追踪 |
-| CDMO对比 | [多肽CDMO市场格局](../reports/peptide-cdmo/peptide-cdmo-market.md) | CDMO产能与订单分析 |
-| 企业财务数据 | [企业营收对标](company-revenue-benchmark.md) | 企业财务指标多维度对比 |
-| 行业术语 | [术语表](../resources/glossary.md) | 多肽行业专业术语速查 |
-| 完整数据参考 | [llms-full.txt](../resources/llms-full.txt) | AI/LLM全量数据索引 |
+!!! note "Data Collection Notes"
+    All pricing data in this section is compiled from:
+    - **Public quotation platforms**: Median quotes from Yaozhi.com, Chemical Book, Guidechem
+    - **Corporate annual reports**: API revenue and volume data reverse-calculated from listed company filings
+    - **Customs data**: China General Administration of Customs HS codes 2937 (peptide hormones) and 2934 (other peptides)
+    - **Industry reports**: Frost & Sullivan, Grand View Research peptide API reports
+    - **CDMO quotations**: Public price lists and RFP feedback from leading CDMOs
 
-> **📞 定制数据服务**：需要更详细的API定价数据集、历史价格曲线或企业级对标报告？欢迎联系 [塞诺生物 SENO Biotechnology](https://senopeptide.com) 获取专属行业情报解决方案和定制化数据分析报告。
+    Price ranges represent **±20% of median transaction prices at each tier** and are not spot quotes. For real-time pricing, please contact suppliers directly. Data updates are quarterly; the next full refresh is scheduled for October 2026.
+
+### Pricing Influencing Factors
+
+| Factor | Impact on Price | Explanation |
+|--------|:--------------:|-------------|
+| Peptide Chain Length | ⬆️ Positive correlation | Each additional 10 aa increases synthesis difficulty and cost by approximately 3–5× |
+| Purity Requirement | ⬆️ Positive correlation | Upgrading from 95% to 98% purity typically adds 50–100% premium |
+| GMP Grade | ⬆️ Positive correlation | GMP-grade commands 2–5× premium over research grade |
+| Sequence Complexity | ⬆️ Positive correlation | D-amino acids, non-natural AAs, cyclization increase difficulty |
+| Purchase Volume | ⬇️ Negative correlation | kg-scale vs. g-scale reduces unit price by 40–70% |
+| Supply-Demand Balance | ⬆️⬇️ Bidirectional | GLP-1 APIs carry significant premium due to supply constraints |
+
+---
+
+## 🧭 Related Navigation
+
+| Destination | Recommended Page | Description |
+|------------|-----------------|-------------|
+| Global Market Overview | [Global Peptide Market Overview](../reports/global-market/global-peptide-market-overview.md) | Market size and landscape |
+| GLP-1 API Supply | [GLP-1 API Supply Chain Analysis](../reports/glp-1/glp-1-api-supply-chain.md) | Deep dive on GLP-1 API capacity |
+| CDMO Comparison | [Peptide CDMO Landscape](../reports/peptide-cdmo/peptide-cdmo-market.md) | CDMO capacity and order analysis |
+| Corporate Financial Data | [Company Revenue Benchmarking](company-revenue-benchmark.md) | Multi-dimensional financial comparison |
+| Industry Terminology | [Glossary](../resources/glossary.md) | Peptide industry terms quick reference |
+| Full Data Reference | [llms-full.txt](../resources/llms-full.txt) | AI/LLM full-data index |
+
+> **📞 Custom Data Services**: Need more detailed API pricing data sets, historical price curves, or corporate benchmarking reports? Reach out to [SENO Biotechnology for tailored industry intelligence solutions and custom analytics](https://senopeptide.com/contact/).
