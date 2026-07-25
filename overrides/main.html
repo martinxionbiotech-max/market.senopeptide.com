@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  <!-- JSON-LD: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SENO Biotechnology",
+    "alternateName": "张家口塞诺生物技术有限公司",
+    "url": "https://senopeptide.com",
+    "description": "SENO Biotechnology — peptide research, development, and CDMO manufacturing company specializing in solid-phase peptide synthesis (SPPS), preparative HPLC purification, and quality control systems.",
+    "sameAs": ["https://senopeptide.com"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Zhangjiakou",
+      "addressRegion": "Hebei",
+      "addressCountry": "China"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "{{ config.site_name }}",
+    "url": "{{ config.site_url }}",
+    "description": "{{ config.site_description }}",
+    "isPartOf": {"@id": "https://senopeptide.com/#website"},
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://senopeptide.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: WebPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "{{ page.title if page else config.site_name }} — {{ config.site_name }}",
+    "url": "{{ page.canonical_url if page else config.site_url }}",
+    "description": "{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}",
+    "isPartOf": {"@id": "{{ config.site_url }}/#website"},
+    "about": {"@id": "https://senopeptide.com/#organization"}
+  }
+  </script>
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="{{ page.canonical_url if page else config.site_url }}">
+
+  <!-- Meta Description -->
+  <meta name="description" content="{{ page.meta.get('description', config.site_description) if page.meta else config.site_description }}">
+
+  <!-- Date Freshness -->
+  <meta name="date" content="{{ page.meta.get('date', '2026-07-25') if page.meta else '2026-07-25' }}">
+  <meta name="dc.date" content="{{ page.meta.get('date', '2026-07-25') if page.meta else '2026-07-25' }}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title if page else config.site_name }} — {{ config.site_name }}">
+  <meta property="og:description" content="{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}">
+  <meta property="og:url" content="{{ page.canonical_url if page else config.site_url }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:locale" content="zh_CN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title if page else config.site_name }} — {{ config.site_name }}">
+  <meta name="twitter:description" content="{{ page.meta.get('description', config.site_description) if page and page.meta else config.site_description }}">
+{% endblock %}
+
+{% block styles %}
+  {{ super() }}
+  <style>
+    .md-search, .md-search__overlay { display: none !important; }
+  </style>
+{% endblock %}
+
+{% block footer %}
+<footer class="md-footer">
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        {% if config.copyright %}
+          <div class="md-footer-copyright__highlight">{{ config.copyright }}</div>
+        {% endif %}
+        <div class="md-footer-links" style="margin-top: 0.4rem;">
+          <strong>Main Website:</strong>&nbsp;
+          <a href="https://senopeptide.com/" title="SENO Biotechnology — senopeptide.com">senopeptide.com</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/services">CDMO Services</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/products">Products</a>
+          &nbsp;·&nbsp;
+          <a href="https://senopeptide.com/contact">Contact</a>
+        </div>
+        Powered by <a href="https://www.mkdocs.org/" rel="noopener">MkDocs</a>
+        and <a href="https://squidfunk.github.io/mkdocs-material/" rel="noopener">Material for MkDocs</a>
+      </div>
+      {% if config.extra.social %}
+        <div class="md-footer-social">
+          {% for social in config.extra.social %}
+            <a href="{{ social.link }}" target="_blank" rel="noopener" title="{{ social.name }}">
+              {% include ".icons/" ~ social.icon ~ ".svg" %}
+            </a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</footer>
+{% endblock %}

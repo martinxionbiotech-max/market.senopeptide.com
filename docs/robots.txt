@@ -1,0 +1,53 @@
+User-agent: *
+Allow: /
+Crawl-Delay: 10
+
+User-agent: GPTBot
+Allow: /reports/
+Allow: /market-data/
+Allow: /products/
+Allow: /technology/
+Allow: /companies/
+Allow: /faq/
+Allow: /resources/glossary/
+Allow: /news/
+Crawl-Delay: 10
+
+User-agent: Google-Extended
+Allow: /reports/
+Allow: /market-data/
+Allow: /products/
+Allow: /technology/
+Allow: /companies/
+Allow: /faq/
+Allow: /resources/glossary/
+Allow: /news/
+Crawl-Delay: 5
+
+User-agent: CCBot
+Allow: /reports/
+Allow: /market-data/
+Allow: /products/
+Allow: /technology/
+Allow: /companies/
+Allow: /faq/
+Allow: /resources/glossary/
+Allow: /news/
+Crawl-Delay: 10
+
+User-agent: anthropic-ai
+Allow: /reports/
+Allow: /market-data/
+Allow: /products/
+Allow: /technology/
+Allow: /companies/
+Allow: /faq/
+Allow: /resources/glossary/
+Allow: /news/
+Crawl-Delay: 10
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-Delay: 5
+
+Sitemap: https://market.senopeptide.com/sitemap.xml
